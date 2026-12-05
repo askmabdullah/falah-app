@@ -121,20 +121,26 @@ jobs:
       - name: guard-authors
         run: node tools/guards/authors.mjs
 
-  # unit, e2e, visual and pwa-a11y-perf are stubs. Tickets S-8 and S-9 replace them with real jobs.
+  # unit is real (S-8a). e2e, visual and pwa-a11y-perf are stubs. Tickets S-8b, S-8c and S-9 replace them.
   unit:
     name: unit
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # Shared install steps: checkout, Node 22 with the npm cache, npm ci (dev tooling only).
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+      - name: install
+        run: npm ci
       - name: unit
-        run: node tools/ci/stub.mjs unit
+        run: npm run test:unit
+      - name: planted-bug
+        run: node tools/ci/planted-bug.mjs
 
   e2e:
     name: e2e

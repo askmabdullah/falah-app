@@ -1,0 +1,355 @@
+[
+ {
+  "id": "PK-lahore",
+  "kind": "regression",
+  "city": "Lahore",
+  "lat": 31.5204,
+  "lng": 74.3587,
+  "tz": 5,
+  "date": "2026-03-15",
+  "code": "PK",
+  "method": {
+   "fajr": 18,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 4.867,
+   "sunrise": 6.217,
+   "dhuhr": 12.217,
+   "asr": 16.483,
+   "maghrib": 18.167,
+   "isha": 19.517
+  }
+ },
+ {
+  "id": "IN-delhi",
+  "kind": "regression",
+  "city": "Delhi",
+  "lat": 28.6139,
+  "lng": 77.209,
+  "tz": 5.5,
+  "date": "2026-03-15",
+  "code": "IN",
+  "method": {
+   "fajr": 18,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 5.217,
+   "sunrise": 6.517,
+   "dhuhr": 12.517,
+   "asr": 16.8,
+   "maghrib": 18.483,
+   "isha": 19.8
+  }
+ },
+ {
+  "id": "BD-dhaka",
+  "kind": "regression",
+  "city": "Dhaka",
+  "lat": 23.8103,
+  "lng": 90.4125,
+  "tz": 6,
+  "date": "2026-03-15",
+  "code": "BD",
+  "method": {
+   "fajr": 18,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 4.883,
+   "sunrise": 6.133,
+   "dhuhr": 12.133,
+   "asr": 16.45,
+   "maghrib": 18.117,
+   "isha": 19.383
+  }
+ },
+ {
+  "id": "SA-riyadh",
+  "kind": "regression",
+  "city": "Riyadh",
+  "lat": 24.7136,
+  "lng": 46.6753,
+  "tz": 3,
+  "date": "2026-03-15",
+  "code": "SA",
+  "method": {
+   "fajr": 18.5,
+   "ishaMin": 90
+  },
+  "expected": {
+   "fajr": 4.75,
+   "sunrise": 6.05,
+   "dhuhr": 12.033,
+   "asr": 16.367,
+   "maghrib": 18.033,
+   "isha": 19.533
+  }
+ },
+ {
+  "id": "EG-cairo",
+  "kind": "regression",
+  "city": "Cairo",
+  "lat": 30.0444,
+  "lng": 31.2357,
+  "tz": 2,
+  "date": "2026-03-15",
+  "code": "EG",
+  "method": {
+   "fajr": 19.5,
+   "isha": 17.5
+  },
+  "expected": {
+   "fajr": 4.65,
+   "sunrise": 6.083,
+   "dhuhr": 12.083,
+   "asr": 16.367,
+   "maghrib": 18.05,
+   "isha": 19.35
+  }
+ },
+ {
+  "id": "MY-kl",
+  "kind": "regression",
+  "city": "Kuala Lumpur",
+  "lat": 3.139,
+  "lng": 101.6869,
+  "tz": 8,
+  "date": "2026-03-15",
+  "code": "MY",
+  "method": {
+   "fajr": 20,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 6.05,
+   "sunrise": 7.333,
+   "dhuhr": 13.4,
+   "asr": 17.667,
+   "maghrib": 19.433,
+   "isha": 20.567
+  }
+ },
+ {
+  "id": "US-newyork",
+  "kind": "regression",
+  "city": "New York",
+  "lat": 40.7128,
+  "lng": -74.006,
+  "tz": -4,
+  "date": "2026-03-15",
+  "code": "US",
+  "method": {
+   "fajr": 15,
+   "isha": 15
+  },
+  "expected": {
+   "fajr": 5.867,
+   "sunrise": 7.133,
+   "dhuhr": 13.1,
+   "asr": 17.283,
+   "maghrib": 19.05,
+   "isha": 20.3
+  }
+ },
+ {
+  "id": "TR-istanbul",
+  "kind": "regression",
+  "city": "Istanbul",
+  "lat": 41.0082,
+  "lng": 28.9784,
+  "tz": 3,
+  "date": "2026-03-15",
+  "code": "TR",
+  "method": {
+   "fajr": 18,
+   "isha": 17
+  },
+  "expected": {
+   "fajr": 5.75,
+   "sunrise": 7.15,
+   "dhuhr": 13.3,
+   "asr": 17.467,
+   "maghrib": 19.3,
+   "isha": 20.617
+  }
+ },
+ {
+  "id": "GB-london",
+  "kind": "regression",
+  "city": "London",
+  "lat": 51.5074,
+  "lng": -0.1278,
+  "tz": 0,
+  "date": "2026-03-15",
+  "code": "GB",
+  "method": {
+   "fajr": 18,
+   "isha": 17
+  },
+  "expected": {
+   "fajr": 4.517,
+   "sunrise": 6.25,
+   "dhuhr": 12.167,
+   "asr": 16.15,
+   "maghrib": 18.083,
+   "isha": 19.817
+  }
+ },
+ {
+  "id": "MA-casablanca",
+  "kind": "regression",
+  "city": "Casablanca",
+  "lat": 33.5731,
+  "lng": -7.5898,
+  "tz": 0,
+  "date": "2026-03-15",
+  "code": "MA",
+  "method": {
+   "fajr": 18,
+   "isha": 17
+  },
+  "expected": {
+   "fajr": 5.3,
+   "sunrise": 6.683,
+   "dhuhr": 12.667,
+   "asr": 16.933,
+   "maghrib": 18.633,
+   "isha": 19.933
+  }
+ },
+ {
+  "id": "IR-tehran",
+  "kind": "regression",
+  "city": "Tehran",
+  "lat": 35.6892,
+  "lng": 51.389,
+  "tz": 3.5,
+  "date": "2026-03-15",
+  "code": "IR",
+  "method": {
+   "fajr": 17.7,
+   "isha": 14,
+   "maghrib": 4.5
+  },
+  "expected": {
+   "fajr": 4.867,
+   "sunrise": 6.267,
+   "dhuhr": 12.217,
+   "asr": 16.467,
+   "maghrib": 18.5,
+   "isha": 19.283
+  }
+ },
+ {
+  "id": "ID-jakarta-angles",
+  "kind": "regression",
+  "city": "Jakarta",
+  "lat": -6.2088,
+  "lng": 106.8456,
+  "tz": 7,
+  "date": "2026-03-15",
+  "code": "ID",
+  "method": {
+   "fajr": 20,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 4.667,
+   "sunrise": 5.95,
+   "dhuhr": 12.033,
+   "asr": 16.317,
+   "maghrib": 18.1,
+   "isha": 19.25
+  }
+ },
+ {
+  "id": "IN-delhi-year-end",
+  "kind": "regression",
+  "city": "Delhi",
+  "lat": 28.6139,
+  "lng": 77.209,
+  "tz": 5.5,
+  "date": "2026-12-31",
+  "code": "IN",
+  "method": {
+   "fajr": 18,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 5.817,
+   "sunrise": 7.233,
+   "dhuhr": 12.417,
+   "asr": 15.967,
+   "maghrib": 17.583,
+   "isha": 18.983
+  }
+ },
+ {
+  "id": "IN-delhi-year-start",
+  "kind": "regression",
+  "city": "Delhi",
+  "lat": 28.6139,
+  "lng": 77.209,
+  "tz": 5.5,
+  "date": "2027-01-01",
+  "code": "IN",
+  "method": {
+   "fajr": 18,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 5.833,
+   "sunrise": 7.233,
+   "dhuhr": 12.433,
+   "asr": 15.983,
+   "maghrib": 17.583,
+   "isha": 18.983
+  }
+ },
+ {
+  "id": "PK-lahore-month-end",
+  "kind": "regression",
+  "city": "Lahore",
+  "lat": 31.5204,
+  "lng": 74.3587,
+  "tz": 5,
+  "date": "2026-02-28",
+  "code": "PK",
+  "method": {
+   "fajr": 18,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 5.167,
+   "sunrise": 6.517,
+   "dhuhr": 12.267,
+   "asr": 16.333,
+   "maghrib": 18,
+   "isha": 19.35
+  }
+ },
+ {
+  "id": "PK-lahore-month-start",
+  "kind": "regression",
+  "city": "Lahore",
+  "lat": 31.5204,
+  "lng": 74.3587,
+  "tz": 5,
+  "date": "2026-03-01",
+  "code": "PK",
+  "method": {
+   "fajr": 18,
+   "isha": 18
+  },
+  "expected": {
+   "fajr": 5.15,
+   "sunrise": 6.5,
+   "dhuhr": 12.267,
+   "asr": 16.35,
+   "maghrib": 18,
+   "isha": 19.35
+  }
+ }
+]
