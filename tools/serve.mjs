@@ -7,7 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const port = +(process.argv[2] || process.env.PORT || 5173);
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8',
   '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8' };
-const BLOCK = ['tools', 'design-source', 'screenshots', 'node_modules'];
+const BLOCK = ['tools', 'design-source', 'screenshots', 'node_modules', '_old', 'redesign'];
 export function start(p = port) {
   const server = http.createServer((req, res) => {
     let u = decodeURIComponent(new URL(req.url, 'http://x').pathname);
