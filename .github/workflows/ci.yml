@@ -123,11 +123,16 @@ jobs:
 
   # unit is real (S-8a). e2e, visual and pwa-a11y-perf are stubs. Tickets S-8b, S-8c and S-9 replace them.
   unit:
-    name: unit
+    name: unit (${{ matrix.tz }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        tz: [Asia/Karachi, America/Los_Angeles, Pacific/Kiritimati]
+    env:
+      TZ: ${{ matrix.tz }}
     steps:
-      # Shared install steps: checkout, Node 22 with the npm cache, npm ci (dev tooling only).
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0

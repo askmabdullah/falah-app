@@ -9,6 +9,7 @@ const times = ctx.Falah.times;
 const adhan = ctx.adhan;
 const cases = JSON.parse(readFileSync(join(root, 'evals/prayer-times.json'), 'utf8'));
 const ORDER = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'];
+const ALL = [...ORDER, 'sunset'];
 const TOL = 0.002;
 
 // Same shape as method() in js/onboarding.js: Object.assign({}, c.m, {asr: 2 (hanafi), code})
@@ -59,11 +60,20 @@ test('returned object is a copy', () => {
   assert.notEqual(run(c).asr, 0);
 });
 
-test('caching returns equal values', () => {
-  const c = cases[3];
-  assert.deepEqual(run(c), run(c));
-  const first = run(c);
-  assert.deepEqual(first, run(c));
+test('caching: an identical call does not construct PrayerTimes again, a different date does', () => {
+  const c = loadTimes();
+  let built = 0;
+  const real = c.adhan.PrayerTimes;
+  c.adhan = { ...c.adhan, PrayerTimes: class extends real { constructor(...a) { built++; super(...a); } } };
+  const k = cases[3];
+  const first = c.Falah.times(k.lat, k.lng, k.tz, dt(k), arg(k));
+  assert.equal(built, 1);
+  const second = c.Falah.times(k.lat, k.lng, k.tz, dt(k), arg(k));
+  assert.equal(built, 1, 'second identical call must come from the cache');
+  assert.deepEqual(JSON.parse(JSON.stringify(second)), JSON.parse(JSON.stringify(first)));
+  const other = { ...dt(k), d: dt(k).d === 1 ? 2 : dt(k).d - 1 };
+  c.Falah.times(k.lat, k.lng, k.tz, other, arg(k));
+  assert.equal(built, 2, 'a different date must compute again');
 });
 
 test('different method code gives a different cache entry', () => {
@@ -76,10 +86,12 @@ test('different method code gives a different cache entry', () => {
 test('month and year boundary: day-change dates are one day apart', () => {
   const byId = Object.fromEntries(cases.map((c) => [c.id, c]));
   const end = run(byId['IN-delhi-year-end']), start = run(byId['IN-delhi-year-start']);
-  // Same clock hour, within a few minutes day to day.
-  for (const k of ORDER) assert.ok(Math.abs(end[k] - start[k]) < 0.1, k);
+  // adhan rounds every time to a whole minute, and these times move by at most one minute per day,
+  // so one day apart means a difference of at most 1 minute (1/60 h). A tighter bound would fail on rounding.
+  const ONE_MIN = 1 / 60 + 1e-9;
+  for (const k of ORDER) assert.ok(Math.abs(end[k] - start[k]) <= ONE_MIN, `Delhi ${k}: ${end[k]} vs ${start[k]}`);
   const a = run(byId['PK-lahore-month-end']), b = run(byId['PK-lahore-month-start']);
-  for (const k of ORDER) assert.ok(Math.abs(a[k] - b[k]) < 0.3, k);
+  for (const k of ORDER) assert.ok(Math.abs(a[k] - b[k]) <= ONE_MIN, `Lahore ${k}: ${a[k]} vs ${b[k]}`);
 });
 
 test('half hour offsets (India +5.5, Iran +3.5) give a plausible local clock', () => {
@@ -90,14 +102,13 @@ test('half hour offsets (India +5.5, Iran +3.5) give a plausible local clock', (
   assert.ok(t.dhuhr > 12 && t.dhuhr < 12.6, `Tehran dhuhr ${t.dhuhr}`);
 });
 
-// Nepal (+5.75) is not a country in the app's C table, so a quarter-hour offset case is skipped.
-// The function only adds `tz` as a number, so the offset is exercised directly instead.
-test('quarter hour offset is applied linearly (Nepal is not in the app, so this uses Kathmandu coordinates directly)', () => {
+// Nepal (+5.75) is not a country in the app's C table, so there is no app case for it.
+// This is a structural test: the offset is only added, so every field must move by exactly 0.25 h.
+test('structural: quarter hour offset (Kathmandu coordinates, +5.75 vs +5.5) shifts every field by exactly 0.25 h', () => {
   const o = { fajr: 18, isha: 18, asr: 2, code: 'PK' };
   const a = times(27.7172, 85.324, 5.75, { y: 2026, m: 3, d: 15 }, o);
   const b = times(27.7172, 85.324, 5.5, { y: 2026, m: 3, d: 15 }, o);
-  assert.ok(Math.abs(a.dhuhr - b.dhuhr - 0.25) < 1e-9);
-  assert.ok(a.dhuhr > 11.5 && a.dhuhr < 12.5);
+  for (const k of ALL) assert.ok(Math.abs(a[k] - b[k] - 0.25) < 1e-9, `${k}: ${a[k]} - ${b[k]}`);
 });
 
 test('high latitude (Oslo, Reykjavik, June and December) is finite', () => {
@@ -105,8 +116,7 @@ test('high latitude (Oslo, Reykjavik, June and December) is finite', () => {
   for (const [name, lat, lng, tzs] of places) {
     for (const m of [6, 12]) {
       const t = times(lat, lng, tzs[m], { y: 2026, m, d: 21 }, { fajr: 18, isha: 17, asr: 2, code: 'GB' });
-      for (const k of ORDER) assert.ok(Number.isFinite(t[k]), `${name} ${m} ${k} = ${t[k]}`);
-      assert.ok(Number.isFinite(t.fajr) && Number.isFinite(t.isha));
+      for (const k of ALL) assert.ok(Number.isFinite(t[k]), `${name} ${m} ${k} = ${t[k]}`);
     }
   }
 });
