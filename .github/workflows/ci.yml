@@ -1,0 +1,208 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main, production]
+  push:
+    branches: [main, production]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+# PR context for the guards. Passed as env, never put into a shell command line.
+env:
+  BASE_SHA: ${{ github.event.pull_request.base.sha }}
+  BASE_REF: ${{ github.base_ref }}
+  HEAD_REF: ${{ github.head_ref }}
+  PR_TITLE: ${{ github.event.pull_request.title }}
+
+jobs:
+  guard-strings:
+    name: guard-strings
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: guard-strings
+        run: node tools/guards/strings.mjs
+
+  guard-locks:
+    name: guard-locks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: guard-locks
+        run: node tools/guards/locks.mjs
+
+  guard-files:
+    name: guard-files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: guard-files
+        run: node tools/guards/files.mjs
+
+  guard-version:
+    name: guard-version
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: guard-version
+        run: node tools/guards/version.mjs
+
+  guard-tests:
+    name: guard-tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: guard-tests
+        run: node tools/guards/tests.mjs
+
+  guard-globals:
+    name: guard-globals
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: guard-globals
+        run: node tools/guards/globals.mjs
+
+  guard-authors:
+    name: guard-authors
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: guard-authors
+        run: node tools/guards/authors.mjs
+
+  # unit, e2e, visual and pwa-a11y-perf are stubs. Tickets S-8 and S-9 replace them with real jobs.
+  unit:
+    name: unit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: unit
+        run: node tools/ci/stub.mjs unit
+
+  e2e:
+    name: e2e
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: e2e
+        run: node tools/ci/stub.mjs e2e
+
+  visual:
+    name: visual
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: visual
+        run: node tools/ci/stub.mjs visual
+
+  pwa-a11y-perf:
+    name: pwa-a11y-perf
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: pwa-a11y-perf
+        run: node tools/ci/stub.mjs pwa-a11y-perf
+
+  # The secrets half is real. The console half is a stub until e2e exists.
+  console-and-secrets:
+    name: console-and-secrets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: console-and-secrets
+        run: node tools/guards/secrets.mjs
+
+  pr-title:
+    name: pr-title
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: pr-title
+        if: github.event_name == 'pull_request'
+        run: node tools/guards/pr-title.mjs
+
+  production-source:
+    name: production-source
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: production-source
+        if: github.event_name == 'pull_request' && github.base_ref == 'production'
+        run: node tools/guards/production-source.mjs

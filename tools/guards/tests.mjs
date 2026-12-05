@@ -1,0 +1,25 @@
+// guard-tests: no skipped or focused tests, and no weakened tests next to product changes.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { git, gitLines, gitTracked, isDeployPath, repoRoot, finish } from './lib.mjs';
+
+// xit( and xdescribe( must be whole words, so process.exit( is not a hit.
+const BANNED = [/\.skip\(/, /\.only\(/, /\.fixme\(/, /(^|[^\w.])xit\(/, /(^|[^\w.])xdescribe\(/, /describe\.skip/, /test\.skip/, /it\.skip/];
+const isTest = (p) => !p.includes('node_modules/') && (p.startsWith('tests/') || /\.(test|spec)\.mjs$/.test(p) || /\.spec\.js$/.test(p) || p === 'tools/test.mjs' || p === 'tools/smoke.mjs');
+
+const bad = [];
+for (const p of gitTracked().filter(isTest)) {
+  readFileSync(join(repoRoot, p), 'utf8').split('\n').forEach((line, i) => {
+    for (const b of BANNED) if (b.test(line)) bad.push(`${p}:${i + 1} contains a skipped or focused test (${b.source})`);
+  });
+}
+
+const base = process.env.BASE_SHA;
+if (base) {
+  // --name-status gives "M\tpath", "D\tpath", "A\tpath", "R100\told\tnew"
+  const rows = gitLines(['diff', '--name-status', '--no-renames', `${base}...HEAD`]).map((l) => l.split('\t'));
+  const weakened = rows.filter(([s, p]) => (s === 'M' || s === 'D') && isTest(p)).map(([, p]) => p);
+  const product = rows.filter(([, p]) => isDeployPath(p)).map(([, p]) => p);
+  if (weakened.length && product.length) bad.push(`test files modified or deleted (${weakened.join(', ')}) in the same diff as product files (${product.join(', ')})`);
+}
+finish('tests', bad);

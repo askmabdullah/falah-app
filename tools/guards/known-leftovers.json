@@ -1,0 +1,68 @@
+[
+ {
+  "file": "css/onboarding.css",
+  "text": "prototype",
+  "count": 1,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "index.html",
+  "text": "ahmed",
+  "count": 1,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "js/app.js",
+  "text": "ST.sim",
+  "count": 6,
+  "reason": "banned string used by app code today; not in the S-6 list, Lead to decide"
+ },
+ {
+  "file": "js/app.js",
+  "text": "prototype",
+  "count": 4,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "js/app.js",
+  "text": "ahmed",
+  "count": 1,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "js/onboarding.js",
+  "text": "prototype",
+  "count": 5,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "js/onboarding.js",
+  "text": "000000",
+  "count": 3,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "js/onboarding.js",
+  "text": "ahmed",
+  "count": 2,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "js/screens.js",
+  "text": "prototype",
+  "count": 1,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "js/screens.js",
+  "text": "ahmed",
+  "count": 2,
+  "reason": "owner decision 3 pending"
+ },
+ {
+  "file": "js/store.js",
+  "text": "prototype",
+  "count": 1,
+  "reason": "owner decision 3 pending"
+ }
+]
