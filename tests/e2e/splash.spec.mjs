@@ -1,10 +1,10 @@
 import { test, expect } from '../helpers/fixtures.mjs';
 import { BASE, seedState, readState } from '../helpers/app.mjs';
 
-/** Milliseconds from navigation start until the splash is removed from the layout. */
-async function splashLength(page) {
+/** Milliseconds from just before the navigation (goto or reload) until the splash is removed from the layout. */
+async function splashLength(page, navigate) {
   const t0 = Date.now();
-  await page.goto(BASE + '/');
+  await navigate();
   await expect(page.locator('#splash.off')).toHaveCount(1, { timeout: 8000 });
   return Date.now() - t0;
 }
@@ -27,14 +27,23 @@ test.describe('splash', () => {
   });
 
   test('second open: short splash, finishes sooner, lands on Today', async ({ page }) => {
-    const full = await splashLength(page); // nothing stored yet: full splash
+    const full = await splashLength(page, () => page.goto(BASE + '/')); // nothing stored yet: full splash
     await page.evaluate(() => localStorage.clear());
     await seedState(page);
-    await page.reload();
-    const t0 = Date.now();
-    await expect(page.locator('#splash')).toHaveClass(/\bfast\b/);
-    await expect(page.locator('#splash.off')).toHaveCount(1, { timeout: 8000 });
-    const short = Date.now() - t0;
+    // Same starting point as the full one: the moment the navigation is requested.
+    // The `fast` class is dropped when the splash ends, so record that it appeared.
+    await page.addInitScript(() => {
+      const watch = () => {
+        const el = document.getElementById('splash');
+        if (!el) return false;
+        if (el.classList.contains('fast')) window.__sawFast = true;
+        new MutationObserver(() => { if (el.classList.contains('fast')) window.__sawFast = true; }).observe(el, { attributes: true, attributeFilter: ['class'] });
+        return true;
+      };
+      if (!watch()) new MutationObserver((_, o) => { if (watch()) o.disconnect(); }).observe(document, { childList: true, subtree: true });
+    });
+    const short = await splashLength(page, () => page.reload());
+    expect(await page.evaluate(() => window.__sawFast === true || document.getElementById('splash').classList.contains('fast'))).toBe(true);
     expect(short).toBeLessThan(full);
     await expect(page.locator('#fx.on')).toHaveCount(1);
     await expect(page.locator('#fx .scr[data-id="today"]')).toBeVisible();

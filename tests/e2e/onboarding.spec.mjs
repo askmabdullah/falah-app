@@ -96,7 +96,7 @@ test.describe('onboarding', () => {
     expect(SCENES).toHaveLength(12);
   });
 
-  test('a wrong-length code is not accepted and the user stays on the code step', async ({ page }) => {
+  test('the length rule: a 5-digit code is not accepted (localhost refuses only non-6-digit codes)', async ({ page }) => {
     await walkTo(page, expect, 11);
     await typeCode(page, expect, '12345');
     await expect(page.locator('#otp.ok')).toHaveCount(0);

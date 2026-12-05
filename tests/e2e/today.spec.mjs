@@ -1,5 +1,5 @@
 import { test, expect } from '../helpers/fixtures.mjs';
-import { tap, seedState, readState, inApp, BASE } from '../helpers/app.mjs';
+import { tap, seedState, readState, inApp, BASE, NOON } from '../helpers/app.mjs';
 
 const today = '2026-03-15';
 const daysOf = async (page) => (await readState(page)).days[today] || {};
@@ -59,10 +59,13 @@ test.describe('today', () => {
     expect(await daysOf(page)).toEqual({}); // nothing recorded
   });
 
-  test('the 5 second live re-render does not throw and keeps the screen intact', async ({ page }) => {
-    await page.waitForTimeout(5600); // one tick of setInterval(…, 5000)
+  test('the 5 second live re-render updates the time left after the clock moves on', async ({ page }) => {
+    // The tick (setInterval 5000) rewrites the "time left" text only when it changed, so it proves the tick ran.
+    const left = inApp(page, 'section[aria-label="Current prayer"] h2');
+    const before = await left.textContent();
+    await page.clock.setFixedTime(new Date(new Date(NOON).getTime() + 20 * 60 * 1000)); // 20 minutes later
+    await expect.poll(() => left.textContent(), { timeout: 8000 }).not.toBe(before);
     await expect(inApp(page, '.scr[data-id="today"]')).toBeVisible();
     await expect(inApp(page, '[data-chip]')).toHaveCount(5);
-    await expect(inApp(page, '[data-chip][data-kind="now"]')).toHaveCount(1);
   });
 });

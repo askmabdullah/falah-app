@@ -39,7 +39,7 @@ export function collectConsole(page) {
 
 export const NOON = '2026-03-15T13:00:00+05:00'; // Dhuhr is the current prayer, Fajr is missed
 export const MORNING = '2026-03-15T09:00:00+05:00'; // between Fajr and Dhuhr: no prayer is current
-export const BASE = 'http://localhost:5198';
+export const BASE = `http://localhost:${process.env.PW_PORT || '5198'}`;
 
 /** Scene ids in onboarding order, step 0 to 11. */
 export const SCENES = ['s0', 's1', 's2', 's3', 's4', 'sCity', 's5', 'sHab', 'sRem', 's6', 'sAcc', 'sCode'];
