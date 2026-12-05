@@ -1,0 +1,44 @@
+[
+  {
+    "screen": "s0",
+    "selector": "back",
+    "rule": "tab-reaches-inactive-scene",
+    "count": 1,
+    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
+  },
+  {
+    "screen": "s0",
+    "selector": "name",
+    "rule": "tab-reaches-inactive-scene",
+    "count": 1,
+    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
+  },
+  {
+    "screen": "s0",
+    "selector": "m",
+    "rule": "tab-reaches-inactive-scene",
+    "count": 1,
+    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
+  },
+  {
+    "screen": "s0",
+    "selector": "f",
+    "rule": "tab-reaches-inactive-scene",
+    "count": 1,
+    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
+  },
+  {
+    "screen": "s0",
+    "selector": "tokD",
+    "rule": "tab-reaches-inactive-scene",
+    "count": 1,
+    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
+  },
+  {
+    "screen": "s0",
+    "selector": "tokM",
+    "rule": "tab-reaches-inactive-scene",
+    "count": 1,
+    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
+  }
+]

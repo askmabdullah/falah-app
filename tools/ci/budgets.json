@@ -1,0 +1,8 @@
+{
+  "note": "Cold load of index.html until Welcome, from tests/pwa/perf.spec.mjs. Each value is the measured number plus 10 percent. Regenerate with UPDATE_BUDGETS=1.",
+  "totalBytes": 2036302,
+  "requests": 19,
+  "jsBytes": 1572682,
+  "cssBytes": 64830,
+  "fontBytes": 343642
+}
