@@ -1,74 +1,39 @@
-/* Falah service worker. Bump VERSION on every release so phones pick up the new shell.
-   HTML: network first, falls back to cache (works offline).
-   Everything else same-origin: cache first, then network (and cache it). */
-var VERSION = 'falah-v1.1.0';
-var SHELL = [
-  './',
-  'index.html',
-  'manifest.json',
-  'css/app.css',
-  'css/fonts.css',
-  'js/vendor/adhan-4.4.3.umd.min.js',
-  'js/store.js',
-  'js/prayer.js',
-  'js/content.js',
-  'js/auth.js',
-  'js/onboard.js',
-  'js/notifications.js',
-  'js/app.js',
-  'icons/favicon.svg',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'icons/maskable-192.png',
-  'icons/maskable-512.png',
-  'icons/apple-touch-icon.png',
-  'fonts/Geist-latin-e09adc.woff2',
-  'fonts/Geist-latin-ext-e2aaf8.woff2',
-  'fonts/GeistMono-latin-b291d8.woff2',
-  'fonts/GeistMono-latin-ext-d09800.woff2',
-  'fonts/NotoNastaliqUrdu-arabic-c1303a.woff2',
-  'fonts/NotoNastaliqUrdu-latin-8bce10.woff2',
-  'fonts/NotoNastaliqUrdu-latin-ext-b2ee47.woff2',
-  'fonts/Amiri-arabic-1bb639.woff2',
-  'fonts/Amiri-arabic-5c7846.woff2',
-  'fonts/Amiri-latin-67f373.woff2',
-  'fonts/Amiri-latin-d1c56a.woff2',
-  'fonts/Amiri-latin-ext-2130cd.woff2',
-  'fonts/Amiri-latin-ext-b2c304.woff2'
-];
+/* Falah service worker. tools/stamp.mjs sets VERSION and the ?v= on every asset in
+   index.html, so a new release never mixes old and new files.
+   Pages: network first, cache when offline. Versioned files: cache first. */
+var VERSION = '2.0.0-1';
+var V = '?v=' + VERSION;
+var SHELL = ['./', 'manifest.json',
+  'css/fonts.css', 'css/onboarding.css', 'css/app.css',
+  'js/vendor/adhan-4.4.3.umd.min.js', 'js/times.js', 'js/auth.js', 'js/store.js', 'js/land.js',
+  'js/screens.js', 'js/onboarding.js', 'js/app.js', 'js/boot.js'].map(function (f) { return /\.(css|js)$/.test(f) ? f + V : f; })
+  .concat(['icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
+  'fonts/Geist-latin-e09adc.woff2', 'fonts/InstrumentSerif-latin-2d243d.woff2', 'fonts/InstrumentSerif-latin-52a6c2.woff2']);
+var CACHE = 'falah-' + VERSION;
 
 self.addEventListener('install', function (e) {
-  e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
+  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
 });
-
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
-
 self.addEventListener('fetch', function (e) {
-  var req = e.request;
-  if (req.method !== 'GET') return;
-  var url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
-  var isHTML = req.mode === 'navigate' || (req.headers.get('accept') || '').indexOf('text/html') >= 0;
-  if (isHTML) {
-    e.respondWith(fetch(req).then(function (res) {
-      var copy = res.clone();
-      caches.open(VERSION).then(function (c) { c.put('index.html', copy); });
-      return res;
-    }).catch(function () {
-      return caches.match('index.html').then(function (r) { return r || caches.match('./'); });
-    }));
+  var r = e.request;
+  if (r.method !== 'GET') return;
+  var u = new URL(r.url);
+  if (u.origin !== location.origin) return;
+  if (r.mode === 'navigate') {
+    e.respondWith(fetch(r).then(function (res) {
+      var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put('./', copy); }); return res;
+    }).catch(function () { return caches.match('./'); }));
     return;
   }
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then(function (hit) {
-    return hit || fetch(req).then(function (res) {
-      if (res && res.ok) { var copy = res.clone(); caches.open(VERSION).then(function (c) { c.put(req, copy); }); }
+  e.respondWith(caches.match(r).then(function (hit) {
+    return hit || fetch(r).then(function (res) {
+      if (res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(r, copy); }); }
       return res;
     });
   }));
 });
-
-/* Phase 2: 'push' and 'notificationclick' handlers go here (see js/notifications.js). */
