@@ -1,6 +1,6 @@
 # Falah: PLAN.md
 
-Version 0.4 (after two attack rounds by a second model; v0.4 adds P3-13 and the final setup status), 5 Dec 2026, night. Owner: Muhammad Abdullah. Written by the Lead (Grok Bot). Structure follows PLAYBOOK 5.3. Times are Asia/Karachi. Every estimate is marked (est.). Things not yet proven are marked UNVERIFIED.
+Version 0.4 (after two attack rounds by a second model; v0.4 adds P3-13 and the final setup status), 6 Dec 2026, early morning Asia/Karachi. Owner: Muhammad Abdullah. Written by the Lead (Grok Bot). Structure follows PLAYBOOK 5.3. Times are Asia/Karachi. Every estimate is marked (est.). Things not yet proven are marked UNVERIFIED.
 
 ## Khulasa (Roman Urdu)
 1. Phase 1 aur 2 (foundation, splash, onboarding, Today) laptop par bane hue hain. Ab unhe GitHub par, CI aur tests ke saath pakka karenge.
@@ -139,7 +139,7 @@ Decided on 5 Dec 2026 (docs/decisions 001): repo public; the Claude account `wan
 | 10 | all | Full run | All screens | Lighthouse, reduced motion, accessibility |
 Rules: the builder also drives the real UI and attaches screenshots. A planted bug must turn each gate red (built locally for unit, e2e, pwa and locks; UNVERIFIED on GitHub until CI runs). The suite stays under 10 minutes. No test is skipped or weakened.
 
-## 7. Setup status on 5 Dec 2026, night (evidence: proof files on the Lead's computer; branch and commit named in SUMMARY.md)
+## 7. Setup status on 6 Dec 2026, early morning (evidence: proof files on the Lead's computer; branch and commit named in SUMMARY.md)
 On GitHub today: only the baseline on `main` and `production`, and the laptop branch `laptop-phase-1-2`. Everything else below is local commits, not pushed, and CI has never run on GitHub.
 | Ticket | State |
 |---|---|
