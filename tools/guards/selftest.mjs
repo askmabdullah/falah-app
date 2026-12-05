@@ -4,11 +4,11 @@ import { mkdtempSync, writeFileSync, readFileSync, rmSync, mkdirSync, copyFileSy
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { repoRoot, git, gitLines } from './lib.mjs';
+import { repoRoot, gitLines } from './lib.mjs';
 
 const tmp = mkdtempSync(join(tmpdir(), 'falah-selftest-'));
 const sh = (args, env = {}) => spawnSync('git', args, { cwd: tmp, encoding: 'utf8', env: { ...process.env, ...env } });
-const files = gitLines(['ls-files', '--cached', '--others', '--exclude-standard']);
+const files = gitLines(['ls-files']); // git-tracked files only, never untracked ones
 for (const f of files) { mkdirSync(dirname(join(tmp, f)), { recursive: true }); copyFileSync(join(repoRoot, f), join(tmp, f)); }
 sh(['init', '-q', '-b', 'main']);
 sh(['config', 'user.name', 'askmabdullah']); sh(['config', 'user.email', 'askmabdullah@users.noreply.github.com']);
@@ -18,7 +18,14 @@ const BASE = sh(['rev-parse', 'HEAD']).stdout.trim();
 const read = (f) => readFileSync(join(tmp, f), 'utf8');
 const write = (f, s) => { mkdirSync(dirname(join(tmp, f)), { recursive: true }); writeFileSync(join(tmp, f), s); sh(['add', f]); }; // staged, so guards that read git see it
 const edit = (f, fn) => write(f, fn(read(f)));
-const run = (guard, env = {}) => spawnSync('node', [join(tmp, 'tools/guards', guard + '.mjs')], { cwd: tmp, encoding: 'utf8', env: { ...process.env, BASE_SHA: '', BASE_REF: '', HEAD_REF: '', PR_TITLE: '', ...env } }).status;
+const run = (guard, env = {}) => {
+  const r = spawnSync('node', [join(tmp, 'tools/guards', guard + '.mjs')], { cwd: tmp, encoding: 'utf8', env: { ...process.env, BASE_SHA: '', BASE_REF: '', HEAD_REF: '', HEAD_SHA: '', PR_TITLE: '', GITHUB_EVENT_PATH: '', GITHUB_REPOSITORY: '', ...env } });
+  return { status: r.status, out: r.stdout + r.stderr };
+};
+const EV = join(tmp, 'event.json'); // untracked, removed by the reset between cases
+const event = (head) => writeFileSync(EV, JSON.stringify({ pull_request: { head: { repo: head }, base: { repo: { full_name: 'o/r' } } } }));
+const push = (name, email) => { write(name, name); sh(['add', '-A']); sh(['commit', '-q', '-m', 'x'], email ? { GIT_AUTHOR_EMAIL: email } : {}); };
+const prod = { BASE_REF: 'production', HEAD_REF: 'main', GITHUB_EVENT_PATH: EV, GITHUB_REPOSITORY: 'o/r' };
 const stampAll = (v) => { // what a version PR does
   edit('sw.js', (s) => s.replace(/^var VERSION = '[^']*';$/m, `var VERSION = '${v}';`));
   edit('index.html', (s) => s.replace(/\?v=[^"']+/g, '?v=' + v));
@@ -26,7 +33,7 @@ const stampAll = (v) => { // what a version PR does
 };
 const commit = (msg) => { sh(['add', '-A']); sh(['commit', '-q', '-m', msg]); };
 
-// [label, guard, expected exit, mutate(), env]
+// [label, guard, expected exit, mutate(), env, text the output must contain, text it must not contain]
 const cases = [
   ['clean tree', 'strings', 0, () => {}], ['clean tree', 'locks', 0, () => {}], ['clean tree', 'version', 0, () => {}],
   ['clean tree', 'tests', 0, () => {}], ['clean tree', 'globals', 0, () => {}], ['clean tree', 'secrets', 0, () => {}],
@@ -49,19 +56,45 @@ const cases = [
   ['edit a test and a product file together', 'tests', 1, () => { edit('tools/test.mjs', (s) => s + '\n'); edit('js/boot.js', (s) => s + '\n'); commit('x'); }, { BASE_SHA: BASE }],
   ['Co-authored-by in a commit', 'authors', 1, () => { write('a.txt', 'a'); sh(['add', '-A']); sh(['commit', '-q', '-m', 'x\n\nCo-authored-by: Someone <s@example.com>']); }, { BASE_SHA: BASE }],
   ['commit by another author email', 'authors', 1, () => { write('a.txt', 'a'); sh(['add', '-A']); sh(['commit', '-q', '-m', 'x'], { GIT_AUTHOR_EMAIL: 'x@example.com' }); }, { BASE_SHA: BASE }],
+  // fix round 1 cases
+  ['\\u{2014} escape with braces', 'strings', 1, () => edit('js/boot.js', (s) => s + '\nvar a="\\u{002014}";\n')],
+  ['&#8212 without semicolon', 'strings', 1, () => edit('index.html', (s) => s.replace('<body', '<!-- &#8212 --><body'))],
+  ['&#X2014; upper case', 'strings', 1, () => edit('index.html', (s) => s.replace('<body', '<!-- &#X2014; --><body'))],
+  ['top-level window["X"]=', 'globals', 1, () => edit('js/boot.js', (s) => s + "\nwindow['Zed']=1;\n")],
+  ['top-level window.X=', 'globals', 1, () => edit('js/boot.js', (s) => s + '\nwindow.Zed=1;\n')],
+  ['top-level globalThis.X=', 'globals', 1, () => edit('js/boot.js', (s) => s + '\nglobalThis.Zed=1;\n')],
+  ['top-level self.X=', 'globals', 1, () => edit('js/boot.js', (s) => s + '\nself.Zed=1;\n')],
+  ['window.addEventListener is allowed', 'globals', 0, () => edit('js/boot.js', (s) => s + "\nwindow.addEventListener('x',function(){});\n")],
+  ['.todo( in a test file', 'tests', 1, () => write('tests/a.test.mjs', "test.todo('x');\n")],
+  ['describe.only in a test file', 'tests', 1, () => write('tests/a.test.mjs', "test.describe.only('x', () => {});\n")],
+  ['renamed test file beside a product file', 'tests', 1, () => { sh(['mv', 'tools/test.mjs', 'tools/test2.spec.mjs']); edit('js/boot.js', (s) => s + '\n'); commit('x'); }, { BASE_SHA: BASE }],
+  ['new script tag with current stamp, not a version change', 'version', 0, () => { edit('index.html', (s) => s.replace('<body', '<script src="js/boot.js?v=2.0.0-1"></script><body')); commit('x'); }, { BASE_SHA: BASE, PR_TITLE: 'feat: x' }],
+  ['merge commit by another email is not checked', 'authors', 0, () => {
+    sh(['checkout', '-q', '-b', 'side']); push('s.txt'); sh(['checkout', '-q', 'main']); push('m.txt');
+    sh(['merge', '-q', '--no-ff', '-m', 'merge', 'side'], { GIT_AUTHOR_EMAIL: 'x@example.com', GIT_COMMITTER_EMAIL: 'x@example.com' });
+  }, { BASE_SHA: BASE }],
+  ['bad commit above HEAD_SHA is not checked', 'authors', 0, () => { push('a.txt'); const good = sh(['rev-parse', 'HEAD']).stdout.trim(); push('b.txt', 'x@example.com'); writeFileSync(join(tmp, 'sha'), good); }, { BASE_SHA: BASE, get HEAD_SHA() { return readFileSync(join(tmp, 'sha'), 'utf8'); } }],
+  ['root HANDOFF.md tracked', 'files', 1, () => write('HANDOFF.md', 'x'), {}, 'tracked handoff file: HANDOFF.md'],
+  ['root prototype/ tracked', 'files', 1, () => write('prototype/a.txt', 'x'), {}, 'tracked handoff file: prototype/a.txt'],
+  ['_old/HANDOFF.md and HANDOFF-BUILD.md alone are fine', 'files', 1, () => {}, {}, '', 'tracked handoff file'],
+  ['production PR, same repo, from main', 'production-source', 0, () => event({ full_name: 'o/r' }), prod],
+  ['production PR from a fork', 'production-source', 1, () => event({ full_name: 'f/r' }), prod],
+  ['production PR, head repo null', 'production-source', 1, () => event(null), prod],
+  ['production PR, event file unreadable', 'production-source', 1, () => {}, { ...prod, GITHUB_EVENT_PATH: join(tmp, 'nope.json') }],
+  ['non-production PR, no event file', 'production-source', 0, () => {}, { BASE_REF: 'main', HEAD_REF: 'feat/x' }],
   ['PR title not conventional', 'pr-title', 1, () => {}, { PR_TITLE: 'Update stuff' }],
   ['PR title conventional', 'pr-title', 0, () => {}, { PR_TITLE: 'fix(app): stuff' }],
   ['production PR from a feature branch', 'production-source', 1, () => {}, { BASE_REF: 'production', HEAD_REF: 'feat/x' }],
-  ['production PR from main', 'production-source', 0, () => {}, { BASE_REF: 'production', HEAD_REF: 'main' }],
 ];
 
 let failed = 0;
 console.log('result  exit  want  guard              case');
-for (const [label, guard, want, mutate, env] of cases) {
-  sh(['reset', '-q', '--hard', BASE]); sh(['clean', '-qfd']);
+for (const [label, guard, want, mutate, env, mustHave, mustNot] of cases) {
+  sh(['checkout', '-q', '-f', 'main']); sh(['reset', '-q', '--hard', BASE]); sh(['clean', '-qfd']);
   mutate();
-  const got = run(guard, env);
-  const pass = got === want; if (!pass) failed++;
+  const r = run(guard, env);
+  const got = r.status;
+  const pass = got === want && (!mustHave || r.out.includes(mustHave)) && (!mustNot || !r.out.includes(mustNot)); if (!pass) failed++;
   console.log(`${pass ? 'PASS' : 'FAIL'}    ${String(got).padEnd(5)} ${String(want).padEnd(5)} ${guard.padEnd(18)} ${label}`);
 }
 rmSync(tmp, { recursive: true, force: true });

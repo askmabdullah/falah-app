@@ -15,7 +15,7 @@
   "file": "js/app.js",
   "text": "ST.sim",
   "count": 6,
-  "reason": "banned string used by app code today; not in the S-6 list, Lead to decide"
+  "reason": "dead prototype branch, cleanup is Polish-phase task (HANDOFF-BUILD section 7 item 10); Lead decision 5 Dec 2026"
  },
  {
   "file": "js/app.js",

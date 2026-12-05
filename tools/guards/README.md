@@ -17,4 +17,8 @@ Each prints `OK <name>` and exits 0, or lists every problem and exits 1.
 | production-source.mjs | production-source | PRs into production come from main |
 
 `lib.mjs` holds the shared helpers and the deploy set. `selftest.mjs` plants bugs in a temp copy and checks each guard.
-PR context comes from env: `BASE_SHA`, `BASE_REF`, `HEAD_REF`, `PR_TITLE`.
+PR context comes from env: `BASE_SHA`, `BASE_REF`, `HEAD_REF`, `HEAD_SHA`, `PR_TITLE`.
+
+## Why a PR author cannot weaken the guards
+
+The guard scripts, their data files (`known-leftovers.json`, `globals.allow.json`), `locks/` and `.github/` are locked paths. CODEOWNERS makes the approver the owner of them (ticket S-10), so any change to them needs the approver's approval and a decision file.

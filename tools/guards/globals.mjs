@@ -13,7 +13,7 @@ const ID_START = /[A-Za-z_$\u0080-￿]/, ID_PART = /[\w$\u0080-￿]/;
 export function tokenize(src, start = 0, inTpl = false) {
   const toks = []; let i = start, depth = 0, nl = false;
   const prev = () => toks[toks.length - 1];
-  const push = (t, v) => { toks.push({ t, v, d: depth, nl }); nl = false; };
+  const push = (t, v, text) => { toks.push({ t, v, d: depth, nl, text }); nl = false; };
   const skipTemplate = () => { // i is just after the opening backtick
     while (i < src.length) {
       const c = src[i];
@@ -29,7 +29,7 @@ export function tokenize(src, start = 0, inTpl = false) {
     if (/\s/.test(c)) { i++; continue; }
     if (c === '/' && src[i + 1] === '/') { while (i < src.length && src[i] !== '\n') i++; continue; }
     if (c === '/' && src[i + 1] === '*') { const e = src.indexOf('*/', i + 2); const body = src.slice(i, e < 0 ? src.length : e); if (body.includes('\n')) nl = true; i = e < 0 ? src.length : e + 2; continue; }
-    if (c === '"' || c === "'") { const q = c; i++; while (i < src.length && src[i] !== q) i += src[i] === '\\' ? 2 : 1; i++; push('s', q); continue; }
+    if (c === '"' || c === "'") { const q = c; i++; const s0 = i; while (i < src.length && src[i] !== q) i += src[i] === '\\' ? 2 : 1; push('s', q, src.slice(s0, i)); i++; continue; }
     if (c === '`') { i++; skipTemplate(); push('s', '`'); continue; }
     if (c === '/') {
       const p = prev();
@@ -60,7 +60,13 @@ export function topLevel(src) {
   for (let k = 0; k < toks.length; k++) {
     const t = toks[k], p = toks[k - 1];
     if (t.d !== 0) continue;
-    if (t.t === 'id' && t.v === 'window' && toks[k + 1]?.v === '.' && toks[k + 2]?.t === 'id' && toks[k + 3]?.v === '=' && toks[k + 4]?.v !== '=') windowSets.push(toks[k + 2].v);
+    if (t.t === 'id' && ['window', 'globalThis', 'self'].includes(t.v) && !(p && p.v === '.')) {
+      let target = null, e = k + 1;
+      if (toks[e]?.v === '.' && toks[e + 1]?.t === 'id') { target = toks[e + 1].v; e += 2; }
+      else if (toks[e]?.v === '[' && toks[e + 1]?.t === 's' && toks[e + 2]?.v === ']') { target = toks[e + 1].text; e += 3; }
+      // plain or compound assignment (=, ||=, +=, ...) but not == or ===
+      if (target !== null && toks[e]?.t === 'p' && toks[e + 1]?.v !== '=' && (toks[e].v === '=' || (/^[|&+\-*\/?]$/.test(toks[e].v) && toks[e + 1]?.v === '=' && toks[e + 2]?.v !== '='))) windowSets.push(`${t.v}.${target}`);
+    }
     if (t.t !== 'id') continue;
     if (['function', 'class'].includes(t.v) || (t.v === 'async' && toks[k + 1]?.v === 'function')) {
       const f = t.v === 'async' ? k + 1 : k; const q = toks[(t.v === 'async' ? k : f) - 1];
@@ -131,7 +137,7 @@ for (const f in found) {
     owner[n] = f;
     if (!(allow.names[f] || []).includes(n)) bad.push(`${f}: new top-level name "${n}" (put new code under Falah.<module>)`);
   }
-  for (const w of windowSets[f]) if (w !== 'Falah') bad.push(`${f}: top-level window.${w} = ... (only window.Falah is allowed)`);
+  for (const w of windowSets[f]) if (w !== 'window.Falah') bad.push(`${f}: top-level ${w} = ... (only window.Falah is allowed)`);
 }
 const summary = Object.keys(found).map((f) => `  ${f}: ${found[f].length} names`).join('\n');
 finish('globals', bad, process.argv.includes('--verbose') ? summary : undefined);

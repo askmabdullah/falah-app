@@ -2,7 +2,9 @@
 import { gitLines, git, finish } from './lib.mjs';
 
 const base = process.env.BASE_SHA;
-const range = base ? [`${base}..HEAD`] : ['-n', '20', 'HEAD'];
+const head = process.env.HEAD_SHA || 'HEAD';
+// --no-merges: GitHub's synthetic merge commit of a PR is not a real commit of the author.
+const range = base ? ['--no-merges', `${base}..${head}`] : ['--no-merges', '-n', '20', head];
 const bad = [];
 for (const h of gitLines(['rev-list', ...range])) {
   const email = git(['show', '-s', '--format=%ae', h]).trim();

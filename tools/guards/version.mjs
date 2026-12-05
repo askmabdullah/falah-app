@@ -17,14 +17,16 @@ if (appV.length > 1) bad.push(`js/app.js has ${appV.length} css/app.css?v= links
 for (const v of htmlV) if (v !== VERSION) bad.push(`index.html has ?v=${v}, VERSION is ${VERSION}`);
 for (const v of appV) if (v !== VERSION) bad.push(`js/app.js has css/app.css?v=${v}, VERSION is ${VERSION}`);
 
+// Compare the SET of distinct values, so a new script tag with the current stamp is not a version change.
+const sameSet = (a, b) => JSON.stringify([...new Set(a)].sort()) === JSON.stringify([...new Set(b)].sort());
 const base = process.env.BASE_SHA;
 if (base) {
   const show = (f) => { try { return git(['show', `${base}:${f}`]).replace(/\r\n/g, '\n'); } catch { return ''; } };
   const baseSw = show('sw.js').match(/^var VERSION = '([^']*)';$/m);
   const baseVersion = baseSw ? baseSw[1] : null;
   const changed = baseVersion !== VERSION
-    || JSON.stringify(vOf(show('index.html'), /\?v=([^"'&\s<>]+)/g)) !== JSON.stringify(htmlV)
-    || JSON.stringify(vOf(show('js/app.js'), /css\/app\.css\?v=([^"'&\s<>]+)/g)) !== JSON.stringify(appV);
+    || sameSet(vOf(show('index.html'), /\?v=([^"'&\s<>]+)/g), htmlV) === false
+    || sameSet(vOf(show('js/app.js'), /css\/app\.css\?v=([^"'&\s<>]+)/g), appV) === false;
   if (changed && !(process.env.PR_TITLE || '').startsWith('chore(version): ')) bad.push('version lines changed, but the PR title does not start with "chore(version): " (only a version PR may change version lines)');
   if (process.env.BASE_REF === 'production') {
     if (VERSION === baseVersion) bad.push(`production PR must bump VERSION (still ${VERSION})`);

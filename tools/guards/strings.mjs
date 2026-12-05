@@ -2,12 +2,13 @@
 import { listDeploySet, isTextFile, readText, finish, repoRoot } from './lib.mjs';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const name = 'strings';
 // [label, regex]. The label is what known-leftovers.json calls "text".
 const RULES = [
-  ['em dash', /—/g], ['&mdash;', /&mdash;/g], ['&#8212;', /&#8212;/g],
-  ['&#x2014;', /&#x2014;/gi], ['\\u2014', /\\u2014/gi],
+  ['em dash', /—/g], ['&mdash;', /&mdash;/g], ['&#8212;', /&#8212/g],
+  ['&#x2014;', /&#x2014/gi], ['\\u2014', /\\u2014/gi], ['\\u{2014}', /\\u\{0*2014\}/gi],
   ['Prototype tools', /Prototype tools/g], ['Sample data', /Sample data/g],
   ['__NOW', /__NOW/g], ['__fx', /__fx/g], ['__NOFX', /__NOFX/g], ['ST.sim', /ST\.sim/g],
   ['That was the onboarding', /That was the onboarding/g],
@@ -28,7 +29,7 @@ export function scan() {
   return found;
 }
 
-if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop())) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   if (process.argv.includes('--print')) { console.log(JSON.stringify(scan().map(({ file, text, count }) => ({ file, text, count })), null, 1)); process.exit(0); }
   const known = JSON.parse(readFileSync(join(repoRoot, 'tools/guards/known-leftovers.json'), 'utf8'));
   const bad = []; const notes = [];

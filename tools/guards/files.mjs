@@ -7,9 +7,14 @@ import { git, gitLines, gitTracked, listDeploySet, repoRoot, finish } from './li
 const bad = [];
 const tracked = gitTracked();
 
-// 1. handoff material must never be tracked.
+// 1. handoff material (folders falah-handoff*, root HANDOFF.md, PROMPT.md, prototype/, screens/) must never be tracked.
 for (const p of tracked) {
-  if (p.split('/').some((seg) => ['falah-handoff', 'falah-handoff-ref', 'handoff.md'].includes(seg.toLowerCase()))) bad.push(`tracked handoff file: ${p}`);
+  const segs = p.split('/');
+  const anywhere = segs.some((s) => ['falah-handoff', 'falah-handoff-ref'].includes(s.toLowerCase()));
+  // Root level only: _old/HANDOFF.md (old v1.1 note) and root HANDOFF-BUILD.md are fine.
+  const root = ['handoff.md', 'prompt.md'].includes(segs[0].toLowerCase()) && segs.length === 1
+    || (segs.length > 1 && ['prototype', 'screens'].includes(segs[0].toLowerCase()));
+  if (anywhere || root) bad.push(`tracked handoff file: ${p}`);
 }
 
 // 2. .vercelignore must start with /*
