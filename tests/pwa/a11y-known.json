@@ -1,44 +1,299 @@
-[
-  {
-    "screen": "s0",
-    "selector": "back",
-    "rule": "tab-reaches-inactive-scene",
-    "count": 1,
-    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
-  },
-  {
-    "screen": "s0",
-    "selector": "name",
-    "rule": "tab-reaches-inactive-scene",
-    "count": 1,
-    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
-  },
-  {
-    "screen": "s0",
-    "selector": "m",
-    "rule": "tab-reaches-inactive-scene",
-    "count": 1,
-    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
-  },
-  {
-    "screen": "s0",
-    "selector": "f",
-    "rule": "tab-reaches-inactive-scene",
-    "count": 1,
-    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
-  },
-  {
-    "screen": "s0",
-    "selector": "tokD",
-    "rule": "tab-reaches-inactive-scene",
-    "count": 1,
-    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
-  },
-  {
-    "screen": "s0",
-    "selector": "tokM",
-    "rule": "tab-reaches-inactive-scene",
-    "count": 1,
-    "reason": "Tab on the Welcome screen also lands on a control that belongs to a scene that is not on screen (inactive scenes stay focusable)."
-  }
-]
+{
+  "max": 42,
+  "entries": [
+    {
+      "screen": "s0",
+      "selector": "back",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "name",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "m",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "f",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "tokD",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "tokM",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "tokY",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "go3",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "bnext",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "drD",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "chg",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "go4",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "loc",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Lahore",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Karachi",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Islamabad",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Rawalpindi",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Faisalabad",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Multan",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Peshawar",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Quetta",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "goCity",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "HanafiImam A",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Coming soonS",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Coming soonM",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Coming soonH",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Coming soonJ",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "go5",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "all",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "some",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "new",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "When each pr",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "20 min befor",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "goRem",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "skipRem",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "go6",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Email",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "Phone",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "aemail",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "codchg",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "code",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    },
+    {
+      "screen": "s0",
+      "selector": "FalahCome to",
+      "rule": "tab-reaches-inactive-scene",
+      "count": 1,
+      "reason": "Real product leak: on Welcome, Tab reaches this control of a scene that is not on screen."
+    }
+  ]
+}

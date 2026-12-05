@@ -11,12 +11,14 @@ const MARGIN = 1.1;
 
 test.describe('performance budgets', () => {
   test('cold load to Welcome: bytes and requests within budget, no long task', async ({ page }) => {
-    const seen = [];
-    page.on('response', async (res) => {
-      try {
-        const sizes = await res.request().sizes();
-        seen.push({ url: res.url(), type: res.request().resourceType(), bytes: sizes.responseBodySize + sizes.responseHeadersSize });
-      } catch { /* a response that was aborted has no size */ }
+    // Every request must end (finished) and get a size. Failed or unsized requests fail the test.
+    let requestCount = 0;
+    const sizePromises = [];
+    const failed = [];
+    page.on('request', () => { requestCount++; });
+    page.on('requestfailed', (r) => failed.push(r.url()));
+    page.on('requestfinished', (req) => {
+      sizePromises.push(req.sizes().then((s) => ({ url: req.url(), type: req.resourceType(), bytes: s.responseBodySize + s.responseHeadersSize })));
     });
     await page.addInitScript(() => {
       window.__longtasks = [];
@@ -29,6 +31,10 @@ test.describe('performance budgets', () => {
     const toWelcome = await page.evaluate(() => Math.round(performance.now()));
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(500);
+
+    const seen = await Promise.all(sizePromises);
+    expect(failed, 'requests that failed').toEqual([]);
+    expect(seen.length, 'sized requests equal all requests').toBe(requestCount);
 
     const ext = (u) => new URL(u).pathname.split('.').pop();
     const sum = (f) => seen.filter(f).reduce((a, r) => a + r.bytes, 0);

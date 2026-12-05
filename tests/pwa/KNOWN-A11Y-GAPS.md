@@ -2,7 +2,11 @@
 
 `a11y-known.json` is the allowlist the a11y test compares against. The test fails on a new
 violation or on more of an old kind. Product code was not changed. Remove an entry when the
-product is fixed (the test does not fail on fewer).
+product is fixed: a stale entry fails the test until it is deleted and "max" is lowered.
+
+## Tab leaks (product accessibility bug)
+
+Tab can reach controls of scenes that are not on screen (`back`, `name`, `m`, `f`, `tokD`, `tokM`, `tokY`, `go3`, `bnext`, `drD`, `chg`, `go4`, `loc`, `Lahore`, `Karachi`, `Islamabad`, `Rawalpindi`, `Faisalabad`, `Multan`, `Peshawar`, `Quetta`, `goCity`, `HanafiImam A`, `Coming soonS`, `Coming soonM`, `Coming soonH`, `Coming soonJ`, `go5`, `all`, `some`, `new`, `When each pr`, `20 min befor`, `goRem`, `skipRem`, `go6`, `Email`, `Phone`, `aemail`, `codchg`, `code`, `FalahCome to`). This is a product accessibility bug for the owner to decide; the allowlist may only shrink; growing it needs the max number changed in the diff.
 
 ## Findings today
 
@@ -12,7 +16,7 @@ product is fixed (the test does not fail on fewer).
 | `img` without alt or presentation role | 0 |
 | Duplicate ids (light DOM and `#fx` shadow root) | 0 |
 | Welcome reachable with Tab: language buttons, prayer chips, Continue | all reached |
-| Tab reaches controls of scenes that are not on screen (Welcome: `back`, `name`, gender `m` and `f`, `tokD`, `tokM`) | 6, allowlisted |
+| Tab reaches controls of scenes that are not on screen (Welcome, 42, listed above) | 42, allowlisted, product bug |
 | Visible `h1` | Welcome 2 (the splash "Falah" and the hero), steps 1 each, Today 3 (the light DOM scene stays under the app). Recorded, not asserted: the design decides. |
 | Text fields | `#aemail` type email, autocomplete email, inputmode email. `#code` autocomplete one-time-code, inputmode numeric. `#name` autocomplete given-name, no inputmode (fine for a name). |
 

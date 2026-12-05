@@ -9,7 +9,7 @@ test.describe('reduced motion', () => {
   test('the CSS has at least one prefers-reduced-motion rule', () => {
     const hits = {};
     for (const f of readdirSync(join(root, 'css')).filter((n) => n.endsWith('.css'))) {
-      hits['css/' + f] = (readFileSync(join(root, 'css', f), 'utf8').match(/prefers-reduced-motion/g) || []).length;
+      hits['css/' + f] = (readFileSync(join(root, 'css', f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').match(/prefers-reduced-motion/g) || []).length;
     }
     console.log('prefers-reduced-motion rules per css file:', JSON.stringify(hits));
     expect(Object.values(hits).reduce((a, b) => a + b, 0)).toBeGreaterThan(0);

@@ -9,11 +9,12 @@ import { tap, closeDobSheet, walkTo, seedState, BASE, SCENES } from '../helpers/
 import { auditInPage } from './a11y-lib.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const known = JSON.parse(readFileSync(join(here, 'a11y-known.json'), 'utf8')); // [{ screen, selector, rule, count, reason }]
+const knownFile = JSON.parse(readFileSync(join(here, 'a11y-known.json'), 'utf8')); // { max, entries: [{ screen, selector, rule, count, reason }] }
+const known = knownFile.entries;
 
 const keyOf = (screen, v) => `${screen} | ${v.rule} | ${v.selector}`;
 
-function compareToKnown(results) {
+function compareToKnown(results, { onlyScreens } = {}) {
   const have = new Map();
   for (const [screen, r] of Object.entries(results)) for (const v of r.violations) have.set(keyOf(screen, v), (have.get(keyOf(screen, v)) || 0) + 1);
   const allowed = new Map(known.map((k) => [keyOf(k.screen, k), k.count ?? 1]));
@@ -22,10 +23,19 @@ function compareToKnown(results) {
     if (!allowed.has(k)) problems.push(`NEW violation: ${k} (x${n})`);
     else if (n > allowed.get(k)) problems.push(`MORE violations of a known kind: ${k} (${n} > ${allowed.get(k)})`);
   }
+  // A stale entry (nothing in this run matches it) must be deleted, so the list can only shrink by itself.
+  for (const k of known) {
+    if (onlyScreens && !onlyScreens.includes(k.screen)) continue;
+    if (!have.has(keyOf(k.screen, k))) problems.push(`STALE allowlist entry, it no longer occurs: ${keyOf(k.screen, k)}. Delete it from a11y-known.json and lower "max".`);
+  }
   return problems;
 }
 
 test.describe('accessibility (structural)', () => {
+  test('the allowlist did not grow', () => {
+    expect(known.length, 'a11y-known.json has more entries than "max". Fix the product, or raise "max" on purpose so the diff shows it.').toBeLessThanOrEqual(knownFile.max);
+  });
+
   test('Welcome, every onboarding step and Today: names, alt, unique ids, no new violations', async ({ page }, info) => {
     const results = {};
     const snap = async (step) => {
@@ -69,7 +79,8 @@ test.describe('accessibility (structural)', () => {
     console.log('text fields:', JSON.stringify(results.sAcc.fields));
     console.log('violations found:', Object.values(results).reduce((n, r) => n + r.violations.length, 0), 'allowlisted entries:', known.length);
 
-    expect(compareToKnown(results)).toEqual([]);
+    // Tab-reach entries are checked by the Tab test below.
+    expect(compareToKnown(results, { onlyScreens: Object.keys(results) }).filter((x) => !x.includes('tab-reaches-inactive-scene'))).toEqual([]);
 
     // The email and code fields have the right input hints.
     const f = Object.fromEntries(results.sAcc.fields.map((x) => [x.selector, x]));
@@ -88,14 +99,29 @@ test.describe('accessibility (structural)', () => {
     })()`);
     expect(wanted.length, 'Welcome has focusable controls').toBeGreaterThan(0);
     const reached = [];
-    for (let i = 0; i < wanted.length + 6; i++) {
+    const leaks = known.filter((k) => k.screen === 's0' && k.rule === 'tab-reaches-inactive-scene').map((k) => k.selector);
+    // Press at least visible + known leaks + 10 times, and keep going until the cycle has wrapped, then one more
+    // full cycle to prove it repeats (so a leak beyond the known list cannot hide). Hard cap 400.
+    const minPresses = wanted.length + leaks.length + 10;
+    let cycle = 0;
+    for (let i = 0; i < 400; i++) {
       await page.keyboard.press('Tab');
       reached.push(await page.evaluate(`(${label})(document.activeElement)`));
+      if (!cycle) { const first = reached.indexOf(reached[i]); if (first !== i) cycle = i; }
+      if (cycle && reached.length >= Math.max(minPresses, cycle * 2)) break;
     }
     console.log('Welcome controls:', JSON.stringify(wanted), 'reached by Tab:', JSON.stringify(reached));
-    for (const w of wanted) expect(reached, `Tab reaches ${w}`).toContain(w);
-    // Recorded finding: Tab also lands on controls of scenes that are not on screen.
-    const leaked = { s0: { violations: [...new Set(reached.filter((r) => !wanted.includes(r)))].map((r) => ({ rule: 'tab-reaches-inactive-scene', selector: r })), checked: 1 } };
-    expect(compareToKnown(leaked)).toEqual([]);
+    // Tab cycles, so the reached list repeats. Every press is kept (no Set). One full cycle must be exactly
+    // the visible controls plus the known leaks, each in order, and the next presses must repeat the cycle
+    // (proves the cycle wrapped and no further leak exists).
+    for (let i = 1; i < reached.length; i++) expect(reached[i], `Tab did not move at press ${i}`).not.toBe(reached[i - 1]);
+    const firstPass = [];
+    for (const r of reached) { if (firstPass.includes(r)) break; firstPass.push(r); }
+    const n = firstPass.length;
+    expect(n, 'Tab cycle wrapped within the presses').toBeLessThan(reached.length);
+    expect(firstPass.filter((r) => wanted.includes(r)), 'visible controls in Tab order').toEqual(wanted.filter((w) => firstPass.includes(w)));
+    expect(firstPass.filter((r) => !wanted.includes(r)), 'leaked controls, exactly the known list, in order').toEqual(leaks);
+    expect([...firstPass].sort(), 'controls reached by one full Tab cycle').toEqual([...wanted, ...leaks].sort());
+    for (let i = n; i < reached.length; i++) expect(reached[i], `press ${i} repeats the cycle`).toBe(firstPass[i % n]);
   });
 });

@@ -21,7 +21,16 @@ const offlineTest = base.extend({
     await freezeClock(page, NOON);
     const seen = collectConsole(page);
     await use(page);
-    expect(seen.problems.filter((p) => !KNOWN_OFFLINE_FAILURES.includes(p)), 'unexpected console problems offline').toEqual([]);
+    // The font URL line is tolerated as often as needed, but the generic console line at most once per
+    // tolerated request URL (one font, so one line).
+    const toleratedUrls = seen.problems.filter((p) => p === KNOWN_OFFLINE_FAILURES[0]).length > 0 ? 1 : 0;
+    let genericLeft = toleratedUrls;
+    const unexpected = seen.problems.filter((p) => {
+      if (p === KNOWN_OFFLINE_FAILURES[0]) return false;
+      if (p === KNOWN_OFFLINE_FAILURES[1] && genericLeft > 0) { genericLeft--; return false; }
+      return true;
+    });
+    expect(unexpected, 'unexpected console problems offline').toEqual([]);
   },
 });
 
