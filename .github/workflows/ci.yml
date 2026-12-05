@@ -122,8 +122,8 @@ jobs:
         run: node tools/guards/authors.mjs
 
   # unit is real (S-8a). e2e, visual and pwa-a11y-perf are stubs. Tickets S-8b, S-8c and S-9 replace them.
-  unit:
-    name: unit (${{ matrix.tz }})
+  unit-tz:
+    name: unit-tz (${{ matrix.tz }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
@@ -146,6 +146,23 @@ jobs:
         run: npm run test:unit
       - name: planted-bug
         run: node tools/ci/planted-bug.mjs
+
+  # One stable check named unit for branch rules. It fails unless every time zone passed.
+  unit:
+    name: unit
+    needs: unit-tz
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: unit
+        env:
+          UNIT_TZ_RESULT: ${{ needs.unit-tz.result }}
+        run: |
+          if [ "$UNIT_TZ_RESULT" != "success" ]; then
+            echo "unit-tz result: $UNIT_TZ_RESULT"
+            exit 1
+          fi
 
   e2e:
     name: e2e
