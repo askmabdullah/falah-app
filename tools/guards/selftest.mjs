@@ -53,7 +53,7 @@ const cases = [
   ['version bump, PR title not chore(version)', 'version', 1, () => { stampAll('2.0.0-2'); commit('x'); }, { BASE_SHA: BASE, PR_TITLE: 'feat: x' }],
   ['version bump, PR title chore(version)', 'version', 0, () => { stampAll('2.0.0-2'); commit('x'); }, { BASE_SHA: BASE, PR_TITLE: 'chore(version): 2.0.0-2' }],
   ['production PR without a version bump', 'version', 1, () => {}, { BASE_SHA: BASE, BASE_REF: 'production' }],
-  ['edit a test and a product file together', 'tests', 1, () => { edit('tools/test.mjs', (s) => s + '\n'); edit('js/boot.js', (s) => s + '\n'); commit('x'); }, { BASE_SHA: BASE }],
+  ['edit a test and a product file together', 'tests', 1, () => { edit('tests/unit/times.test.mjs', (s) => s + '\n'); edit('js/boot.js', (s) => s + '\n'); commit('x'); }, { BASE_SHA: BASE }],
   ['Co-authored-by in a commit', 'authors', 1, () => { write('a.txt', 'a'); sh(['add', '-A']); sh(['commit', '-q', '-m', 'x\n\nCo-authored-by: Someone <s@example.com>']); }, { BASE_SHA: BASE }],
   ['commit by another author email', 'authors', 1, () => { write('a.txt', 'a'); sh(['add', '-A']); sh(['commit', '-q', '-m', 'x'], { GIT_AUTHOR_EMAIL: 'x@example.com' }); }, { BASE_SHA: BASE }],
   // fix round 1 cases
@@ -67,7 +67,7 @@ const cases = [
   ['window.addEventListener is allowed', 'globals', 0, () => edit('js/boot.js', (s) => s + "\nwindow.addEventListener('x',function(){});\n")],
   ['.todo( in a test file', 'tests', 1, () => write('tests/a.test.mjs', "test.todo('x');\n")],
   ['describe.only in a test file', 'tests', 1, () => write('tests/a.test.mjs', "test.describe.only('x', () => {});\n")],
-  ['renamed test file beside a product file', 'tests', 1, () => { sh(['mv', 'tools/test.mjs', 'tools/test2.spec.mjs']); edit('js/boot.js', (s) => s + '\n'); commit('x'); }, { BASE_SHA: BASE }],
+  ['renamed test file beside a product file', 'tests', 1, () => { sh(['mv', 'tests/unit/times.test.mjs', 'tests/unit/times2.spec.mjs']); edit('js/boot.js', (s) => s + '\n'); commit('x'); }, { BASE_SHA: BASE }],
   ['new script tag with current stamp, not a version change', 'version', 0, () => { edit('index.html', (s) => s.replace('<body', '<script src="js/boot.js?v=2.0.0-1"></script><body')); commit('x'); }, { BASE_SHA: BASE, PR_TITLE: 'feat: x' }],
   ['merge commit by another email is not checked', 'authors', 0, () => {
     sh(['checkout', '-q', '-b', 'side']); push('s.txt'); sh(['checkout', '-q', 'main']); push('m.txt');
