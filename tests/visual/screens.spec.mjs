@@ -8,10 +8,35 @@ import { tap, seedState, inApp, walkAll, BASE, NOON, MORNING, FULL_DAY } from '.
 const dir = fileURLToPath(new URL('.', import.meta.url));
 const ALL = !!process.env.VISUAL_ALL;
 const approvedFile = dir + 'APPROVED.md';
-// A line "- <screen id> | <owner name> | <date>" approves a screen. Anything else is ignored.
-const approved = new Set(existsSync(approvedFile)
-  ? readFileSync(approvedFile, 'utf8').split('\n').map((l) => l.match(/^- ([a-z0-9-]+) \| \S.* \| \d{4}-\d{2}-\d{2}\s*$/)).filter(Boolean).map((m) => m[1])
-  : []);
+const ONB = ['welcome', 'name', 'gender', 'dob', 'country', 'city', 'school', 'salah', 'reminders', 'ready', 'signup', 'code'];
+const KNOWN_IDS = [
+  'splash', ...ONB,
+  'today-morning', 'today-noon', 'today-evening',
+  'sheet-prayed', 'sheet-missed',
+  ...['today', 'masjid', 'circle', 'streak', 'more'].map((t) => `tab-brothers-${t}`),
+  ...['today', 'circle', 'days', 'streak', 'more'].map((t) => `tab-sisters-${t}`),
+];
+function parseApproved(text) {
+  const ids = [];
+  const errors = [];
+  for (const [i, raw] of text.split('\n').entries()) {
+    const l = raw.trim();
+    if (!l || l.startsWith('#') || l.startsWith('`') || !l.startsWith('-')) continue;
+    const m = l.match(/^- ([a-z0-9-]+) \| \S.* \| \d{4}-\d{2}-\d{2}$/);
+    if (!m) {
+      errors.push(`tests/visual/APPROVED.md line ${i + 1} is not a valid approval line (want: - <id> | <name> | YYYY-MM-DD): ${l}`);
+      continue;
+    }
+    if (!KNOWN_IDS.includes(m[1])) {
+      errors.push(`tests/visual/APPROVED.md line ${i + 1}: unknown screen id "${m[1]}". Valid ids: ${KNOWN_IDS.join(', ')}`);
+      continue;
+    }
+    ids.push(m[1]);
+  }
+  return { ids, errors };
+}
+const parsed = existsSync(approvedFile) ? parseApproved(readFileSync(approvedFile, 'utf8')) : { ids: [], errors: [] };
+const approved = new Set(parsed.ids);
 const want = (id) => ALL || approved.has(id);
 
 const EVENING = '2026-03-15T18:40:00+05:00';
@@ -28,6 +53,7 @@ const settle = async (page) => { await page.evaluate(() => document.fonts.ready)
 const shot = async (page, id, mask = []) => { await settle(page); await expect(page).toHaveScreenshot(id + '.png', { ...OPTS, mask }); };
 
 test('approved goldens', async () => {
+  if (parsed.errors.length) throw new Error(parsed.errors.join('\n'));
   console.log(ALL
     ? `visual: comparing ALL candidates (VISUAL_ALL or update mode).`
     : approved.size ? `visual: comparing ${approved.size} approved screen(s): ${[...approved].join(', ')}`
@@ -35,14 +61,16 @@ test('approved goldens', async () => {
 });
 
 // ---- splash: Playwright freezes CSS animations at their first frame, so the wave frame is stable ----
+// The full splash runs intro() after 2300 ms (js/boot.js), which adds .gone then .off.
+// Take the shot while #splash is visible and intro() has not started, so a slow runner cannot race the timer.
 if (want('splash')) test('splash', async ({ page }) => {
   await page.goto(BASE + '/');
-  await expect(page.locator('#splash')).toBeVisible();
+  await expect(page.locator('#splash:not(.gone):not(.off)')).toBeVisible();
   await shot(page, 'splash');
+  await expect(page.locator('#splash:not(.gone):not(.off)')).toBeVisible();
 });
 
 // ---- onboarding: one walk with real taps, a screenshot on each wanted step ----
-const ONB = ['welcome', 'name', 'gender', 'dob', 'country', 'city', 'school', 'salah', 'reminders', 'ready', 'signup', 'code'];
 if (ONB.some(want)) test('onboarding screens', async ({ page }) => {
   test.setTimeout(120000);
   await walkAll(page, expect, async (n) => {

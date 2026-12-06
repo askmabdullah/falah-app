@@ -101,6 +101,14 @@ const cases = [
   ['a non-copy string changed in js/app.js', 'locks', 0, () => edit('js/app.js', (s) => s.replace("'translateX(18px)'", "'translateX(19px)'"))],
   ['locks/religious.lock.json missing', 'locks', 1, () => { sh(['rm', '-q', 'locks/religious.lock.json']); }, {}, 'religious.lock.json is missing'],
   ['locks/copy missing', 'locks', 1, () => { sh(['rm', '-rq', 'locks/copy']); }, {}, 'locks/copy/ is missing'],
+  ['a locked app.js string is duplicated', 'locks', 1, () => edit('js/app.js', (s) => s + "\n;void '2 sunnah, then 2 fard';\n"), {}, 'occurrence'],
+  ['one of two copies of a locked app.js string is deleted', 'locks', 1, () => {
+    const lock = JSON.parse(read('locks/religious.lock.json'));
+    const it = lock.items.find((i) => i.file === 'js/app.js' && i.text === '2 sunnah, then 2 fard');
+    if (!it) throw new Error('missing locked rakah string');
+    it.occurrences = (it.occurrences || 1) + 1;
+    write('locks/religious.lock.json', JSON.stringify(lock, null, 1) + '\n');
+  }, {}, 'occurrence'],
 ];
 
 let failed = 0;

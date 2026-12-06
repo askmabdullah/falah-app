@@ -13,15 +13,15 @@ Reviewer and date are filled in by the owner. Builders never write or fix this t
 | dhikr.dz.r[0][1] | dhikr | unknown | pending | | |
 | dhikr.dz.r[1][0] | dhikr | unknown | pending | | |
 | dhikr.dz.r[1][1] | dhikr | unknown | pending | | |
-| dhikr.scr.b.dhikr.b | dhikr | Bukhari 6405 | pending | | |
+| dhikr.scr.b.dhikr.b | dhikr | Bukhari 6405 · Muslim 2702 · Bukhari 6318 | pending | | |
 | dhikr.scr.b.dhikr.h | dhikr | unknown | pending | | |
-| dhikr.scr.r.dhikr.b | dhikr | Bukhari 6405 | pending | | |
+| dhikr.scr.r.dhikr.b | dhikr | Bukhari 6405 · Muslim 2702 · Bukhari 6318 | pending | | |
 | dhikr.scr.r.dhikr.h | dhikr | unknown | pending | | |
 | dhikr.today.dhk.asr | dhikr | Sahih Muslim 591 | pending | | |
 | dhikr.today.dhk.dhuhr | dhikr | Sahih Muslim 597 | pending | | |
 | dhikr.today.dhk.fajr | dhikr | Sahih Muslim 2692 | pending | | |
-| dhikr.today.dhk.isha | dhikr | Jami at-Tirmidhi 2891 · Hasan | pending | | |
-| dhikr.today.dhk.maghrib | dhikr | Sunan Abi Dawud 1529 · Sahih | pending | | |
+| dhikr.today.dhk.isha | dhikr | Jami at-Tirmidhi 2891 | pending | | |
+| dhikr.today.dhk.maghrib | dhikr | Sunan Abi Dawud 1529 | pending | | |
 | dhikr.today.dhkc.isha | dhikr | unknown | pending | | |
 | hadith.app.22bf48ee | hadith | unknown | pending | | |
 | hadith.today.had.asr | hadith | Sahih al-Bukhari 574 | pending | | |
@@ -29,7 +29,7 @@ Reviewer and date are filled in by the owner. Builders never write or fix this t
 | hadith.today.had.done | hadith | Sahih Muslim 656a | pending | | |
 | hadith.today.had.fajr | hadith | Sahih Muslim 656a | pending | | |
 | hadith.today.had.isha | hadith | Sahih Muslim 656a | pending | | |
-| hadith.today.had.maghrib | hadith | Sunan Abi Dawud 418 · Hasan Sahih | pending | | |
+| hadith.today.had.maghrib | hadith | Sunan Abi Dawud 418 | pending | | |
 | qaza.app.0813d5b4 | qaza | unknown | pending | | |
 | qaza.app.08c1ccfc | qaza | unknown | pending | | |
 | qaza.app.44e6f076 | qaza | unknown | pending | | |

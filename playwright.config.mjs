@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
 // Writing candidate goldens compares/writes every screen: workers inherit this env (S-9).
-if (process.argv.includes('--update-snapshots')) process.env.VISUAL_ALL = '1';
+if (process.argv.includes('--update-snapshots') || process.argv.includes('-u')) process.env.VISUAL_ALL = '1';
 
 const PORT = process.env.PW_PORT || '5198';
 
@@ -40,7 +40,9 @@ export default defineConfig({
       name: 'visual',
       testDir: 'tests/visual',
       snapshotPathTemplate: '{testDir}/__screenshots__/{arg}{ext}',
-      use: { ...shared, deviceScaleFactor: 1, reducedMotion: 'reduce', browserName: 'chromium' },
+      // Default look, with Playwright freezing CSS animations (`animations: 'disabled'` in the spec).
+      // No prefers-reduced-motion: that would hide the default motion styles.
+      use: { ...shared, deviceScaleFactor: 1, browserName: 'chromium' },
     },
     { name: 'webkit', use: { ...shared, browserName: 'webkit', userAgent: devices['iPhone 14'].userAgent } },
   ],

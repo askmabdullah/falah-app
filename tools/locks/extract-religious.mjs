@@ -27,6 +27,8 @@ if (WRITE) {
   const by = {}; for (const i of data.items) by[i.kind] = (by[i.kind] || 0) + 1;
   console.log(`religious items: ${data.items.length}`, by); console.log(`unresolved: ${data.unresolved.length}`);
   data.unresolved.forEach((u) => console.log('  - ' + u));
+  console.log(`multi-reference items: ${(data.multiReference || []).length}`);
+  for (const m of data.multiReference || []) console.log('  - ' + m.id + ': ' + m.source);
 } else {
   const problems = [];
   if (!existsSync(LOCK)) problems.push('locks/religious.lock.json is missing');
