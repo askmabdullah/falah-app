@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Dev-only test tooling. The app itself has no build step and no runtime dependency.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test:unit": "node --test \"tests/unit/*.test.mjs\"",
+    "test:e2e": "playwright test --project=chromium",
+    "test:e2e:webkit": "playwright test --project=webkit",
+    "guards": "node tools/guards/strings.mjs && node tools/guards/locks.mjs && node tools/guards/files.mjs && node tools/guards/version.mjs && node tools/guards/tests.mjs && node tools/guards/globals.mjs && node tools/guards/secrets.mjs && node tools/guards/authors.mjs && node tools/guards/production-source.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}
