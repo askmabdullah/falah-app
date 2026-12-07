@@ -23,5 +23,5 @@ for (const p of gitTracked()) {
     for (const [label, re] of PATTERNS) if (re.test(line)) bad.push(`${p}:${i + 1}: looks like a ${label}`);
   });
 }
-console.log('console half: stub until e2e exists (no browser console check yet)');
+console.log('console half: runs in Playwright (tests/pwa/console.spec.mjs, CI job console-and-secrets)');
 finish('secrets', bad);

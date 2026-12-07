@@ -24,3 +24,6 @@ Each one with its test name:
 - [ ] STATUS.md and CHANGELOG.md updated
 - [ ] No secrets
 - [ ] One author per commit
+- [ ] Acceptance tests live in the repo
+- [ ] Touched screens pass visual parity. Zero console errors
+- [ ] Follow-ups are filed as new tickets

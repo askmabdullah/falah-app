@@ -11,3 +11,10 @@
 /vercel.json @APPROVER_GITHUB_USERNAME
 /.vercelignore @APPROVER_GITHUB_USERNAME
 /supabase/ @APPROVER_GITHUB_USERNAME
+# Added in R-2: the tools and files that decide whether a gate passes or a golden or religious item counts as approved.
+/tools/locks/ @APPROVER_GITHUB_USERNAME
+/tools/ci/ @APPROVER_GITHUB_USERNAME
+/tests/visual/APPROVED.md @APPROVER_GITHUB_USERNAME
+/tests/visual/__screenshots__/ @APPROVER_GITHUB_USERNAME
+/tests/pwa/a11y-known.json @APPROVER_GITHUB_USERNAME
+/content/REGISTER.md @APPROVER_GITHUB_USERNAME
