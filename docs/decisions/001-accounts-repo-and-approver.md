@@ -19,3 +19,9 @@ Falah is the owner's personal project. PLAYBOOK law 6 says personal accounts onl
 - Phase 1 and 2 commits written on the laptop carry `Co-Authored-By` and `Claude-Session` lines. Vercel's free plan has blocked deploys for such commits (PLAYBOOK 5.2). Main therefore receives clean copies with identical trees and no trailers (see decision 003).
 
 Owner approval: given in chat on 5 Dec 2026 for points 1 and 2; point 3 awaits his confirmation.
+
+## Addendum 5 Dec 2026, unverified items
+
+- (a) UNVERIFIED: whether Vercel Hobby's "only the account owner's commits deploy" rule applies to a public GitHub repo. The owner checks on the first PR (owner-morning-steps section B).
+- (b) The Claude sign-in on `waniletechnologies@gmail.com` may lapse on 2 Jan 2027. The builder cannot run after that until a new sign-in. The owner must renew before then.
+- (c) The approver account is the owner's pick pending confirmation and is created on 6 Dec 2026. `CODEOWNERS` keeps the placeholder `@APPROVER_GITHUB_USERNAME` until then, so code-owner review protects nothing until it is replaced.

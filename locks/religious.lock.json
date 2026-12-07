@@ -1,0 +1,4757 @@
+{
+ "items": [
+  {
+   "file": "js/app.js",
+   "id": "dhikr.app.a671cf11",
+   "kind": "dhikr",
+   "locator": "string literal",
+   "occurrences": 2,
+   "sha256": "a671cf1169e5096cd196ace6147a09acec84c53bb5b3907c26da57997a93e5d1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "dhikr"
+  },
+  {
+   "file": "js/app.js",
+   "id": "dhikr.app.fe78096c",
+   "kind": "dhikr",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "fe78096cba7e026d6db08f8eb7c3fb8d1e06dcd99ce4360494d72f7d26795669",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhikr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.dz.b[0][1]",
+   "kind": "dhikr",
+   "locator": "FX.dz.b[0][1]",
+   "sha256": "a29f7ed16642757f33e8a89c91c627368914aff5eb670b2b635c492851bec6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "0 of 100"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.dz.b[1][0]",
+   "kind": "dhikr",
+   "locator": "FX.dz.b[1][0]",
+   "sha256": "0d32919ceeb191591f49b3ba1b39b78f6b58e7dd8d7360195c88410507bf4e53",
+   "source": "unknown",
+   "status": "pending",
+   "text": "41 of 100"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.dz.b[1][1]",
+   "kind": "dhikr",
+   "locator": "FX.dz.b[1][1]",
+   "sha256": "a29f7ed16642757f33e8a89c91c627368914aff5eb670b2b635c492851bec6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "0 of 100"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.dz.r[0][1]",
+   "kind": "dhikr",
+   "locator": "FX.dz.r[0][1]",
+   "sha256": "a29f7ed16642757f33e8a89c91c627368914aff5eb670b2b635c492851bec6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "0 of 100"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.dz.r[1][0]",
+   "kind": "dhikr",
+   "locator": "FX.dz.r[1][0]",
+   "sha256": "0d32919ceeb191591f49b3ba1b39b78f6b58e7dd8d7360195c88410507bf4e53",
+   "source": "unknown",
+   "status": "pending",
+   "text": "41 of 100"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.dz.r[1][1]",
+   "kind": "dhikr",
+   "locator": "FX.dz.r[1][1]",
+   "sha256": "a29f7ed16642757f33e8a89c91c627368914aff5eb670b2b635c492851bec6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "0 of 100"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.scr.b.dhikr.b",
+   "kind": "dhikr",
+   "locator": "FX.scr.b.dhikr.b",
+   "sha256": "91d50a66ff6a6724b74e288010be36be371d51813216be506d37e9fb4c5233f2",
+   "source": "Bukhari 6405 · Muslim 2702 · Bukhari 6318",
+   "status": "pending",
+   "text": "After Asr Done today 2 of 5 100 to say now SubhanAllah 33 · then two more, and one Start tasbih Every day Each one names its source SubhanAllahi wa bihamdihi 100 a day · Bukhari 6405 100 Astaghfirullah 100 a day · Muslim 2702 41 of 100 Before sleep 33, 33 and 34 · Bukhari 6318 Tonight Free count · any dhikr, any number"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.scr.b.dhikr.h",
+   "kind": "dhikr",
+   "locator": "FX.scr.b.dhikr.h",
+   "sha256": "fe78096cba7e026d6db08f8eb7c3fb8d1e06dcd99ce4360494d72f7d26795669",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhikr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.scr.r.dhikr.b",
+   "kind": "dhikr",
+   "locator": "FX.scr.r.dhikr.b",
+   "sha256": "91d50a66ff6a6724b74e288010be36be371d51813216be506d37e9fb4c5233f2",
+   "source": "Bukhari 6405 · Muslim 2702 · Bukhari 6318",
+   "status": "pending",
+   "text": "After Asr Done today 2 of 5 100 to say now SubhanAllah 33 · then two more, and one Start tasbih Every day Each one names its source SubhanAllahi wa bihamdihi 100 a day · Bukhari 6405 100 Astaghfirullah 100 a day · Muslim 2702 41 of 100 Before sleep 33, 33 and 34 · Bukhari 6318 Tonight Free count · any dhikr, any number"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.scr.r.dhikr.h",
+   "kind": "dhikr",
+   "locator": "FX.scr.r.dhikr.h",
+   "sha256": "fe78096cba7e026d6db08f8eb7c3fb8d1e06dcd99ce4360494d72f7d26795669",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhikr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.today.dhk.asr",
+   "kind": "dhikr",
+   "locator": "FX.today.dhk.asr",
+   "sha256": "404b781008032523fbded1ba2c8c8024e8248e14a2eb8fcf71f631bcf3d52284",
+   "source": "Sahih Muslim 591",
+   "status": "pending",
+   "text": "After Asr 0 / 3 اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ ذَا الْجَلاَلِ وَالإِكْرَامِ After the prayer the Prophet, peace be upon him, asked forgiveness three times, then said this. Sahih Muslim 591"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.today.dhk.dhuhr",
+   "kind": "dhikr",
+   "locator": "FX.today.dhk.dhuhr",
+   "sha256": "36966c8b607895c5f76b39a43baa3b9aaa3b29167e571c78e09e620167524fa5",
+   "source": "Sahih Muslim 597",
+   "status": "pending",
+   "text": "After Dhuhr 0 / 33 سُبْحَانَ اللَّهِ · الْحَمْدُ لِلَّهِ · اللَّهُ أَكْبَرُ 33 times each after the prayer, then complete the hundred. Sins are forgiven, even if they are like the foam of the sea. Sahih Muslim 597"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.today.dhk.fajr",
+   "kind": "dhikr",
+   "locator": "FX.today.dhk.fajr",
+   "sha256": "80586c897481e3f26e6dccde97596e32e5b8d1d18eab619f7b49db5308cb9405",
+   "source": "Sahih Muslim 2692",
+   "status": "pending",
+   "text": "After Fajr 0 / 100 سُبْحَانَ اللَّهِ وَبِحَمْدِهِ Say it 100 times, morning and evening. On the Day of Resurrection no one will bring anything better, except one who said as much or more. Sahih Muslim 2692"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.today.dhk.isha",
+   "kind": "dhikr",
+   "locator": "FX.today.dhk.isha",
+   "sha256": "ac52f24c14acc422d2e62e9a78fdf29c9312bb90402e831cb95495774e6be42c",
+   "source": "Jami at-Tirmidhi 2891",
+   "status": "pending",
+   "text": "Before you sleep Read سُورَةُ الْمُلْك A surah of thirty ayahs that intercedes for a man until he is forgiven. Jami at-Tirmidhi 2891 · Hasan"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.today.dhk.maghrib",
+   "kind": "dhikr",
+   "locator": "FX.today.dhk.maghrib",
+   "sha256": "417ab5c95ebd6d58c78f1645f9fb72dacdb3d7fbe2c994f37e2f143b94f5ea5c",
+   "source": "Sunan Abi Dawud 1529",
+   "status": "pending",
+   "text": "After Maghrib Said it رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ رَسُولًا Whoever says this, Paradise becomes due for him. Sunan Abi Dawud 1529 · Sahih"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "dhikr.today.dhkc.isha",
+   "kind": "dhikr",
+   "locator": "FX.today.dhkc.isha",
+   "sha256": "3316348dbadfb7b11c7c2ea235949419e23f9fa898ad2c198f999617912a9925",
+   "source": "unknown",
+   "status": "pending",
+   "text": "read"
+  },
+  {
+   "file": "js/app.js",
+   "id": "hadith.app.22bf48ee",
+   "kind": "hadith",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "22bf48eed2c557d72381b81f2919a434c672c165a88d09e9c534bf2303ce85bd",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Share this hadith"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "hadith.today.had.asr",
+   "kind": "hadith",
+   "locator": "FX.today.had.asr",
+   "sha256": "53c64e47fcdc12a9a125cbd3a8082727aa499e933bd0e56ecae4776d4cd3c936",
+   "source": "Sahih al-Bukhari 574",
+   "status": "pending",
+   "text": "Whoever prays the two cool prayers, Fajr and Asr , will enter Paradise. Sahih al-Bukhari 574"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "hadith.today.had.dhuhr",
+   "kind": "hadith",
+   "locator": "FX.today.had.dhuhr",
+   "sha256": "7c767c9573cab373e437d7be6c4326c5aa453d7cbe0c21885f26e07c13224d05",
+   "source": "Sahih al-Bukhari 527",
+   "status": "pending",
+   "text": "The most beloved deed to Allah is prayer on its time. Sahih al-Bukhari 527"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "hadith.today.had.done",
+   "kind": "hadith",
+   "locator": "FX.today.had.done",
+   "sha256": "a6f584827d7f5be199e58f98cf71388334cb0c10bcc3c88cd873e6a5c9ae1d6f",
+   "source": "Sahih Muslim 656a",
+   "status": "pending",
+   "text": "Whoever prays Fajr in congregation , it is as if he prayed the whole night. Sahih Muslim 656a"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "hadith.today.had.fajr",
+   "kind": "hadith",
+   "locator": "FX.today.had.fajr",
+   "sha256": "a6f584827d7f5be199e58f98cf71388334cb0c10bcc3c88cd873e6a5c9ae1d6f",
+   "source": "Sahih Muslim 656a",
+   "status": "pending",
+   "text": "Whoever prays Fajr in congregation , it is as if he prayed the whole night. Sahih Muslim 656a"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "hadith.today.had.isha",
+   "kind": "hadith",
+   "locator": "FX.today.had.isha",
+   "sha256": "20eb0bd4f9f33c24cc83c4f96198fe248d1bc8dd308d82f60dfa28c447016b4b",
+   "source": "Sahih Muslim 656a",
+   "status": "pending",
+   "text": "Whoever prays Isha in congregation , it is as if he prayed half the night. Sahih Muslim 656a"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "hadith.today.had.maghrib",
+   "kind": "hadith",
+   "locator": "FX.today.had.maghrib",
+   "sha256": "f3861f93fd829872c65a1a0dff98078de905c81d566605ed6c11b9df2ec7ec6d",
+   "source": "Sunan Abi Dawud 418",
+   "status": "pending",
+   "text": "My Ummah will stay upon good as long as they do not delay Maghrib until the sky is full of stars. Sunan Abi Dawud 418 · Hasan Sahih"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.0813d5b4",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "0813d5b4459ce48a5be1794c9d03bdd0d0310d479bd439b5d1caf204816559aa",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One qaza"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.08c1ccfc",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "08c1ccfc1e1ee642e20b519c4f9776a1607147af1839c1a2811f68b11fb9d9ad",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not conscious for more than a day and a night"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.44e6f076",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "44e6f07633c83ecc9926a995c27a39c7f62f0f70f15b07f74a58a02bcd389b3e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Answer the Jumu’ah question"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.48562256",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "4856225662ba0a41c4119c4e4a17cdfefa8326892d8e6900d350a9f556110b77",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not an allowed time"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.5b79285b",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "5b79285b01a9a3932ad3de6989383e8eca92b9296e9bf73d6465d1c0ac419ede",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Jumu’ah"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.5db50e96",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "5db50e96e6ffe86826f3fc2d168be6bdd62a9d13eac9702d9b9fdc80423296ca",
+   "source": "unknown",
+   "status": "pending",
+   "text": "It waits in Qaza"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.69c6cdd2",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 8,
+   "sha256": "69c6cdd2b6852bacd49a3a7d20b6df4884b662be95a30fe4f8017737ef354647",
+   "source": "unknown",
+   "status": "pending",
+   "text": "qaza"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.7499b084",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "7499b084dc5591e7f2023d568d72c2926e97736aa7ca36fc25dfaf2d0c0d7dd8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Your Qaza is set up"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.7a2b4a29",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "7a2b4a29db4c2428157262295b14ccd9b4ebb8111da1c31370f904a0e924e824",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rough is fine. Not sure? Pick the lower one."
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.7be8441f",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "7be8441f52f3fd44aa84b073e92670951707dcf7a5e5b61b558882631643342d",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Jumu’ah you went to"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.809c6162",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "809c61626bb9b7d621366f3f54818928f2f25afcb48dd14ba85305110248e88c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.8330fe63",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 2,
+   "sha256": "8330fe63c6dbd9e51847b0f1d758ff30f7ef4127327a2154894ead8ddc020628",
+   "source": "unknown",
+   "status": "pending",
+   "text": "jumuah"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.a5ecbb8f",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "a5ecbb8fc7d34e75221a791a4e395c1e1686f864d69a7726112695b3fc276421",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Answer the Witr question"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.a7400717",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "a7400717de4eca641958f0c3d303dde0a2d6769ac1e8bc55ef3af57aaeda7973",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza, private"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.ac78cb4e",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 2,
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.bffc5bd9",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "bffc5bd9ffbb2b468afbe0c84b69bc658c0e98035f58528d01edad6f2acc1c5d",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Ramadans you prayed"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.cf87e555",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 4,
+   "sha256": "cf87e5550ff249a553ea3e3e81e424c5d9b0dfb255029e49d1343f12ce64ba5e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "witr"
+  },
+  {
+   "file": "js/app.js",
+   "id": "qaza.app.d357daf8",
+   "kind": "qaza",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "d357daf81dc39a205cda5ded03868a6b892cb73f15b2f42467ee561616d4bb02",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Answer the Ramadan question"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.asr.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.asr.dim",
+   "sha256": "bd7aa9382fd7aeb26e851a996729f9add1794fcd7711f64b6c1b199084018cd0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.asr.done",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.asr.done",
+   "sha256": "bd7aa9382fd7aeb26e851a996729f9add1794fcd7711f64b6c1b199084018cd0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.asr.now",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.asr.now",
+   "sha256": "bd7aa9382fd7aeb26e851a996729f9add1794fcd7711f64b6c1b199084018cd0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.asr[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.asr[\"\"]",
+   "sha256": "bd7aa9382fd7aeb26e851a996729f9add1794fcd7711f64b6c1b199084018cd0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.dhuhr.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.dhuhr.dim",
+   "sha256": "2cf8019ab30664b0b58112896350858afb7366e9bcbe1f06ca522596751db9a1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.dhuhr.done",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.dhuhr.done",
+   "sha256": "2cf8019ab30664b0b58112896350858afb7366e9bcbe1f06ca522596751db9a1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.dhuhr.now",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.dhuhr.now",
+   "sha256": "2cf8019ab30664b0b58112896350858afb7366e9bcbe1f06ca522596751db9a1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.dhuhr[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.dhuhr[\"\"]",
+   "sha256": "2cf8019ab30664b0b58112896350858afb7366e9bcbe1f06ca522596751db9a1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.fajr.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.fajr.dim",
+   "sha256": "a239b920a4d6721a04d29ab6cd65a5f1beb21933c4e22482438f2f08a964377b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.fajr.done",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.fajr.done",
+   "sha256": "a239b920a4d6721a04d29ab6cd65a5f1beb21933c4e22482438f2f08a964377b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.fajr.now",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.fajr.now",
+   "sha256": "a239b920a4d6721a04d29ab6cd65a5f1beb21933c4e22482438f2f08a964377b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.fajr[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.fajr[\"\"]",
+   "sha256": "a239b920a4d6721a04d29ab6cd65a5f1beb21933c4e22482438f2f08a964377b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.isha.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.isha.dim",
+   "sha256": "d48047e69d8439149a5bde8d924e59a4549774bf65c02fe0757c3df6bc81a0b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.isha.done",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.isha.done",
+   "sha256": "d48047e69d8439149a5bde8d924e59a4549774bf65c02fe0757c3df6bc81a0b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.isha.now",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.isha.now",
+   "sha256": "d48047e69d8439149a5bde8d924e59a4549774bf65c02fe0757c3df6bc81a0b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.isha[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.isha[\"\"]",
+   "sha256": "d48047e69d8439149a5bde8d924e59a4549774bf65c02fe0757c3df6bc81a0b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.maghrib.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.maghrib.dim",
+   "sha256": "2b43755ded0bf823578a7488cd9ea7b36497ef49984a377c0c2fa706e3148027",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.maghrib.done",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.maghrib.done",
+   "sha256": "2b43755ded0bf823578a7488cd9ea7b36497ef49984a377c0c2fa706e3148027",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.maghrib.now",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.maghrib.now",
+   "sha256": "2b43755ded0bf823578a7488cd9ea7b36497ef49984a377c0c2fa706e3148027",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.maghrib[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.maghrib[\"\"]",
+   "sha256": "2b43755ded0bf823578a7488cd9ea7b36497ef49984a377c0c2fa706e3148027",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.witr.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.witr.dim",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.witr.done",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.witr.done",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.witr.now",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.witr.now",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.chip.witr[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.chip.witr[\"\"]",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.hero",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.hero",
+   "sha256": "bc05237a1ec55c9562df1261f3afa62cf8e7738ba8b7a54213528ef852aa7db5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One at a time Made up @MADE@ @LEFT@ to make up @PK@ · @PACE@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.lab",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.lab",
+   "sha256": "987965527b5736db2b46ed704999d70eb77b622c99f51008ea8c44ec7804c6a7",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Today’s set @STATUS@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.no",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.no",
+   "sha256": "d15dfd163c751f434f06a17f445b007e8008b86ec8512ab014402e0b993b4258",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not now · @N@ of 6"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.ok",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.ok",
+   "sha256": "5db1ac308b718e8e266d891818e41bfaa7b149fa0286cedca4cbc0627ffc26d9",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Allowed now · @N@ of 6"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.recent",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.recent",
+   "sha256": "6e7e4194b50eca1e8586a82a30c08c49c6ae55dcdc6bf21b56b75fb53459f916",
+   "source": "unknown",
+   "status": "pending",
+   "text": "This month · @R@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.recount",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.recount",
+   "sha256": "c69255a803b429a2ac196378c9c20dae8a50bfbb0857bced60f4d99972aa286f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Count again or edit my numbers"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.home.ylab",
+   "kind": "qaza",
+   "locator": "FX.qz.b.home.ylab",
+   "sha256": "db04774836d5b2043a918adbc1720921e2229757147aa9438da723dddf17f5b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Your years @CL@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.dates",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.dates",
+   "sha256": "1dcdeee323ed44069e2d4538d17a6f63e3c27e9db0ce07eeb7d1fd989229b5ce",
+   "source": "unknown",
+   "status": "pending",
+   "text": "From @FROM@ To @TO@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.head",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.head",
+   "sha256": "4c4d7074d07ceb6806c2dcd65a6e1147b1b7d5668d200e9a8484dd17b21dc2a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "@WHEN@ Cancel @TITLE@ @SUB@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.other",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.other",
+   "sha256": "0568bd03b8eb6cca2799770a3cb2b2d342e9ae7a8032e8aac7b948341807d7c4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Or"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.pcap",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.pcap",
+   "sha256": "bb1349da6379440aa8b04cf22f362af678d7422e78023f7ae797915a510d033e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Days in a week you prayed each one. 7 is every day."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.prow.asr",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.prow.asr",
+   "sha256": "d90ab28923ac3340a4ff297a7ea31855f66c42fe5ec5d5c3ec46ec8e67435fac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.prow.dhuhr",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.prow.dhuhr",
+   "sha256": "b732cdfba7f00ed70ecc72950470472841e194d24b33324b7bf74e9993b2d3ab",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.prow.fajr",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.prow.fajr",
+   "sha256": "ecee72930a032824eda57e778a0a1679763e38cc91dc96b2e143015735cfc565",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.prow.isha",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.prow.isha",
+   "sha256": "4e4b6a9cbcdc740f03cd711a7d0be158a07383a87529a9c4879945b67dfd985a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.prow.maghrib",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.prow.maghrib",
+   "sha256": "7e99e6438ed86ef3d8e500609686b786dca73f5981d09572f9f2f841be89230e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.prow.witr",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.prow.witr",
+   "sha256": "d71dbfd24ba8232c45bd64545635dec1dd2161662c6b4a3e9f34b323f73b8e3a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.rm",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.rm",
+   "sha256": "76829cefb6ba82bcdb0b07efe37f75468d5128af2bf6d86fd736b4b6f137154a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Remove this time"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.seg[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.seg[0]",
+   "sha256": "a9631a4bdf07ba2d71dcf7a55d5eb025e4e9b5bdff1d220e811f1788a710bbc4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How many a day Prayer by prayer"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.sh.seg[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.sh.seg[1]",
+   "sha256": "a9631a4bdf07ba2d71dcf7a55d5eb025e4e9b5bdff1d220e811f1788a710bbc4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How many a day Prayer by prayer"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.age",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.age",
+   "sha256": "94c574f24dcea91fd38bf3bdbbc1cf71a75c8ed182ae96d156ee46853c4c15f5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Age you became baligh In lunar years @AGE@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.foot",
+   "sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Continue"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.lab2",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.lab2",
+   "sha256": "43cb58ea8420d0e3abbdd34abb0bf16e58281b0b64d1e3a7efade6454ef17876",
+   "source": "unknown",
+   "status": "pending",
+   "text": "When did prayer become due?"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.opts[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.opts[0][0]",
+   "sha256": "11e18d4ee977d4a5030b0c641bc95f7d79f1b017718543537d8c3afd8e01320a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "I remember the age Pick the age you became baligh"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.opts[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.opts[0][1]",
+   "sha256": "11e18d4ee977d4a5030b0c641bc95f7d79f1b017718543537d8c3afd8e01320a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "I remember the age Pick the age you became baligh"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.opts[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.opts[1][0]",
+   "sha256": "25b22ef934515d96164f47ff4a3171872e46820e3f004281b1a20b0dd6be9934",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not sure 15 lunar years, about 14 and a half. Unsure? Go earlier."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.opts[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.opts[1][1]",
+   "sha256": "25b22ef934515d96164f47ff4a3171872e46820e3f004281b1a20b0dd6be9934",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not sure 15 lunar years, about 14 and a half. Unsure? Go earlier."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.opts[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.opts[2][0]",
+   "sha256": "fb4cb44b123ee3ae2091fca15d551ae8c6252061427d5751f16dbfbf0255ec9a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "I accepted Islam later We count from that day"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.opts[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.opts[2][1]",
+   "sha256": "fb4cb44b123ee3ae2091fca15d551ae8c6252061427d5751f16dbfbf0255ec9a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "I accepted Islam later We count from that day"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.seg[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.seg[0]",
+   "sha256": "f3d12c005a6da4f0a9e5dc24543660e315ed5086f149001c2b7d3e5d967943b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Brother Sister"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.seg[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.seg[1]",
+   "sha256": "f3d12c005a6da4f0a9e5dc24543660e315ed5086f149001c2b7d3e5d967943b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Brother Sister"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.strip",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.strip",
+   "sha256": "ab65c5bf3cec4bb0d670ce366b792dc95053330b4c01ef14a273f0bf4085eba0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Counting starts @START@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v1.top",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v1.top",
+   "sha256": "98a4c27d1f091e9ca68657cb2dffedc857d79485de1453bb338284ff9bc9cd09",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator @STEP@ @SEGS@ Where does your count start? Prayer becomes due at bulugh, so we count from there. Date of birth @DOB@ I am"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.add",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.add",
+   "sha256": "f440ea21d352b7b9ae8cea56cf835d6b3c1e5eb286b835221f60ef0dd2f11e28",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Add a time that was different"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.addnote",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.addnote",
+   "sha256": "bb58c368e8ad96e3930bc5d443a44efd3335b6f15812a9e15f520e0a5ebf9ecc",
+   "source": "unknown",
+   "status": "pending",
+   "text": "A year you prayed everything, or a time you did not pray at all. Add it and it is counted on its own."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.foot",
+   "sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Continue"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.now[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.now[0]",
+   "sha256": "48b7ad00cee71e4436061835df143a20a8760c16fd48bb2392a463ec3dbefaac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Yes Not yet"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.now[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.now[1]",
+   "sha256": "48b7ad00cee71e4436061835df143a20a8760c16fd48bb2392a463ec3dbefaac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Yes Not yet"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.now[2]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.now[2]",
+   "sha256": "48b7ad00cee71e4436061835df143a20a8760c16fd48bb2392a463ec3dbefaac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Yes Not yet"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.ok",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.ok",
+   "sha256": "7c948247dc828c786bf7d6519ecd4fb95546e6eb17416e6595dce8ae9319ce98",
+   "source": "unknown",
+   "status": "pending",
+   "text": "All five since @D@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.pill[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.pill[0]",
+   "sha256": "c7f937836f5d82d53bc507752075f87e25009ec11bc9fd4e282f0b645e47af7c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Choose"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[0][0]",
+   "sha256": "4bbf3e2f5ff0b574a015b9e8d7a06210248e8aa775900ad2d41bce195ee1f566",
+   "source": "unknown",
+   "status": "pending",
+   "text": "1 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[0][1]",
+   "sha256": "4bbf3e2f5ff0b574a015b9e8d7a06210248e8aa775900ad2d41bce195ee1f566",
+   "source": "unknown",
+   "status": "pending",
+   "text": "1 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[1][0]",
+   "sha256": "b6f9714861b39af3b64575ce6ca529a4e83e95aef9ca9dd0b308df9fde980d24",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[1][1]",
+   "sha256": "b6f9714861b39af3b64575ce6ca529a4e83e95aef9ca9dd0b308df9fde980d24",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[2][0]",
+   "sha256": "5c3fba1fffdc0b9b6badf6829e1efcc67239da2547a7097e8262f04b6ccf9aa2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "6 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[2][1]",
+   "sha256": "5c3fba1fffdc0b9b6badf6829e1efcc67239da2547a7097e8262f04b6ccf9aa2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "6 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[3][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[3][0]",
+   "sha256": "69ff908a26cf4da9911208d1ef7b20c47431e666798001a2a680a1bf742e728c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "1 yr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[3][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[3][1]",
+   "sha256": "69ff908a26cf4da9911208d1ef7b20c47431e666798001a2a680a1bf742e728c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "1 yr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[4][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[4][0]",
+   "sha256": "92ffd7923634853f73394de25bf76066959737b0c975b6d6bf9f9cd0df63a6f4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 yr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.q[4][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.q[4][1]",
+   "sha256": "92ffd7923634853f73394de25bf76066959737b0c975b6d6bf9f9cd0df63a6f4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 yr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.slab",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.slab",
+   "sha256": "d4ac18f1b932ff12198d9c164886138290a9bf1a783e265115f62774e6970419",
+   "source": "unknown",
+   "status": "pending",
+   "text": "For about how long?"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.sofar",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.sofar",
+   "sha256": "cc2fb4e410bc4a9ebf620b2fa66ed2153f4d7ac34546c188af2cff052673bc7a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "So far @N@ prayers"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v2.top",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v2.top",
+   "sha256": "f94dae7e71ce61e603ffd9e1a96e8f31874b764d618f12d78203c53669a4c697",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator @STEP@ @SEGS@ How much did you pray? Start with today. Then the time before it. Do you pray all five every day now?"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.jum.open",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.jum.open",
+   "sha256": "99e9a479370e52075f7dc42e24c3df80514dad5addf535d8e9d13f8ed55f010e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Did you go to Jumu’ah? On a Friday you went, Dhuhr is not owed. @E@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.jum.opts[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.jum.opts[0][0]",
+   "sha256": "fc21f888d7ff84e58f707c05e43d1e8941e13ab4b7f693399389a1c97370c211",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Most Fridays"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.jum.opts[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.jum.opts[0][1]",
+   "sha256": "fc21f888d7ff84e58f707c05e43d1e8941e13ab4b7f693399389a1c97370c211",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Most Fridays"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.jum.opts[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.jum.opts[1][0]",
+   "sha256": "44d157f645715104318ba2693d10d505d4b49395b587f967a42963ff84376967",
+   "source": "unknown",
+   "status": "pending",
+   "text": "About half"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.jum.opts[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.jum.opts[1][1]",
+   "sha256": "44d157f645715104318ba2693d10d505d4b49395b587f967a42963ff84376967",
+   "source": "unknown",
+   "status": "pending",
+   "text": "About half"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.jum.opts[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.jum.opts[2][0]",
+   "sha256": "8ab96e2c54f0656a17316cc0e19ffb7b1c23cdbfece62e2c665f0f3c5fed0093",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rarely"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.jum.opts[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.jum.opts[2][1]",
+   "sha256": "8ab96e2c54f0656a17316cc0e19ffb7b1c23cdbfece62e2c665f0f3c5fed0093",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rarely"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.ram.open",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.ram.open",
+   "sha256": "f91fce96c4ffa572ed4d68ca755374cd10d6f63c17c6c3de846bc9ba91123f08",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Was Ramadan different? Many people pray all five in Ramadan. @E@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.ram.opts[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.ram.opts[0][0]",
+   "sha256": "d33e41499765010d6b3d8b969ea3590360cd135a5ea79747ffe7ede42688d3c7",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Prayed all five"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.ram.opts[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.ram.opts[0][1]",
+   "sha256": "d33e41499765010d6b3d8b969ea3590360cd135a5ea79747ffe7ede42688d3c7",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Prayed all five"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.ram.opts[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.ram.opts[1][0]",
+   "sha256": "bf1607d092fbcd9a9ac232b49cbd141344d2d252e92f1b4fc6286f3c91fecca4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Prayed more"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.ram.opts[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.ram.opts[1][1]",
+   "sha256": "bf1607d092fbcd9a9ac232b49cbd141344d2d252e92f1b4fc6286f3c91fecca4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Prayed more"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.ram.opts[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.ram.opts[2][0]",
+   "sha256": "a2f8c819d7d94b8df0d114885391016aa6d91d1ffa447dc5299a3af318110392",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Same as usual"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.ram.opts[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.ram.opts[2][1]",
+   "sha256": "a2f8c819d7d94b8df0d114885391016aa6d91d1ffa447dc5299a3af318110392",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Same as usual"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.witr.open",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.witr.open",
+   "sha256": "c41cb217007064f73d4e070988b9a7e9d0ca9becf7725cf94aeb2e1fa4c9b44b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Did you pray Witr with Isha? Witr is wajib in the Hanafi school. It is made up too. @E@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.witr.opts[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.witr.opts[0][0]",
+   "sha256": "b5fefa23ca0b7cf211c3fe6cd827c487f5004eb49bb3434a1b7f3fe9844360bc",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Every time"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.witr.opts[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.witr.opts[0][1]",
+   "sha256": "b5fefa23ca0b7cf211c3fe6cd827c487f5004eb49bb3434a1b7f3fe9844360bc",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Every time"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.witr.opts[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.witr.opts[1][0]",
+   "sha256": "44d157f645715104318ba2693d10d505d4b49395b587f967a42963ff84376967",
+   "source": "unknown",
+   "status": "pending",
+   "text": "About half"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.witr.opts[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.witr.opts[1][1]",
+   "sha256": "44d157f645715104318ba2693d10d505d4b49395b587f967a42963ff84376967",
+   "source": "unknown",
+   "status": "pending",
+   "text": "About half"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.witr.opts[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.witr.opts[2][0]",
+   "sha256": "8ab96e2c54f0656a17316cc0e19ffb7b1c23cdbfece62e2c665f0f3c5fed0093",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rarely"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.cards.witr.opts[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.cards.witr.opts[2][1]",
+   "sha256": "8ab96e2c54f0656a17316cc0e19ffb7b1c23cdbfece62e2c665f0f3c5fed0093",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rarely"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.foot",
+   "sha256": "074e06d80d2a440ba94509337b62b71c225c990f7b224974e8ac46cd53290d68",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Count it"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.made",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.made",
+   "sha256": "5e67794161f9d87e7a3d5a1260bb14c3f324010f9c3ce000c273981cb16228fc",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Already made up Full days made up so far days"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.nd",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.nd",
+   "sha256": "ce1200243a9d1ba54cf5ea6a588270738039e319db597bd79cb793eea185aaa9",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not conscious for a long time More than a day and a night. No prayer was due."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.sofar",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.sofar",
+   "sha256": "42feec8abf97c3dfedc8247f187e907a63c84a5f693c8131f9c99b86017f1aa3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Your count now @N@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.top",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.top",
+   "sha256": "4618b7bc7af98e3eff7aec06739835e2de128a11f4718c87be6ecb346ab8ee8d",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator @STEP@ @SEGS@ A few more questions. They make the count fair."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v3.trav",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v3.trav",
+   "sha256": "986d86aa14c9a8b50100885aad39112455cfdc3e4e57117ea0b889e7d57fe009",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Missed on journeys Made up as 2 rak’ah days"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.foot",
+   "sha256": "ccc45c6bfb10e0840b715b5a752688109ecf16e2b5efb91b59433db8bd7b6307",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Begin with tawbah. Then one prayer at a time. Make my plan"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.rclose",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.rclose",
+   "sha256": "226500cd2f617c3e8b434d3e67ff2efe4b15ea3aa11b9bbc814a0b929c4a16b9",
+   "source": "unknown",
+   "status": "pending",
+   "text": "An estimate, rounded up. Ask a scholar about your own case."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.ropen",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.ropen",
+   "sha256": "afaf5c9fedf69c359e4d6ce0fcefd63d6ad0c9d4d0436c57e2ea425b7631b1e0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How we counted Change"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.tile.asr",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.tile.asr",
+   "sha256": "d90ab28923ac3340a4ff297a7ea31855f66c42fe5ec5d5c3ec46ec8e67435fac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.tile.dhuhr",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.tile.dhuhr",
+   "sha256": "b732cdfba7f00ed70ecc72950470472841e194d24b33324b7bf74e9993b2d3ab",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.tile.fajr",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.tile.fajr",
+   "sha256": "ecee72930a032824eda57e778a0a1679763e38cc91dc96b2e143015735cfc565",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.tile.isha",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.tile.isha",
+   "sha256": "4e4b6a9cbcdc740f03cd711a7d0be158a07383a87529a9c4879945b67dfd985a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.tile.maghrib",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.tile.maghrib",
+   "sha256": "7e99e6438ed86ef3d8e500609686b786dca73f5981d09572f9f2f841be89230e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.tile.witr",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.tile.witr",
+   "sha256": "d71dbfd24ba8232c45bd64545635dec1dd2161662c6b4a3e9f34b323f73b8e3a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v4.top",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v4.top",
+   "sha256": "34cbc6fb160adf431357c50273fca765e90703e888f06f82ba1cbe138bf9520e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator Your prayers, counted Worth @W@ @TOTAL@ to make up"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.boost[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.boost[0]",
+   "sha256": "6fda8f2f31440c067a8e3a050f0e46e188dc17738cbfc4efbaa3a004df7d89b1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Weekend boost Three sets each on Sat and Sun"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.boost[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.boost[1]",
+   "sha256": "6fda8f2f31440c067a8e3a050f0e46e188dc17738cbfc4efbaa3a004df7d89b1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Weekend boost Three sets each on Sat and Sun"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.foot",
+   "sha256": "d80acc9124961014cf4bf8427f767a239ff63976e367467add1dc5979dc4a001",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Keep your sunnah muakkadah. Qaza takes the time of nafl. Start this plan"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.rules",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.rules",
+   "sha256": "3c44a0a703ec30037e26d87ef1351fe251ae517cd1362f108adfd83f7a866e5f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Only at allowed times Not at sunrise, zawal, or as the sun sets Pause any day Travel, illness or haidh. The date moves."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.seg[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.seg[0]",
+   "sha256": "a60d346ad91cb43089bb2884ad148afc5e55aad4c33fb0b9cb2820f288b65a36",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One qaza Two Three"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.seg[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.seg[1]",
+   "sha256": "a60d346ad91cb43089bb2884ad148afc5e55aad4c33fb0b9cb2820f288b65a36",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One qaza Two Three"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.seg[2]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.seg[2]",
+   "sha256": "a60d346ad91cb43089bb2884ad148afc5e55aad4c33fb0b9cb2820f288b65a36",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One qaza Two Three"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.tog[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.tog[0]",
+   "sha256": "dcaf8409b6ceb20deb3eee46f6ae1fd6f4a81d7111e47ee5e97dc46cad19dc75",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Finish together Free slots go to Witr and Fajr."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.tog[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.tog[1]",
+   "sha256": "dcaf8409b6ceb20deb3eee46f6ae1fd6f4a81d7111e47ee5e97dc46cad19dc75",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Finish together Free slots go to Witr and Fajr."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.v5.top",
+   "kind": "qaza",
+   "locator": "FX.qz.b.v5.top",
+   "sha256": "16f2c2d22778868d7556b2c34c1a38b2576354147b0d14ebfb83bba73c32103e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza plan You finish by Left @LEFT@ @FIN@ InshaAllah With each prayer, pray"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.vn.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.b.vn.foot",
+   "sha256": "4c0ed3af4c2d382826eea0911e429c0cf9b119021a4cfee114658a1c3de1f8ee",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not sure? Take the larger one. Save my numbers"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.b.vn.top",
+   "kind": "qaza",
+   "locator": "FX.qz.b.vn.top",
+   "sha256": "7ea0fd224f0e347aee25f37c99d462034b11d049f8ef567d4d55d7c629bb6b48",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza How many do you owe? Type what you know, prayer by prayer. Fajr Fard Dhuhr Fard Asr Fard Maghrib Fard Isha Fard Witr Wajib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.asr.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.asr.dim",
+   "sha256": "bd7aa9382fd7aeb26e851a996729f9add1794fcd7711f64b6c1b199084018cd0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.asr.done",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.asr.done",
+   "sha256": "bd7aa9382fd7aeb26e851a996729f9add1794fcd7711f64b6c1b199084018cd0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.asr.now",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.asr.now",
+   "sha256": "bd7aa9382fd7aeb26e851a996729f9add1794fcd7711f64b6c1b199084018cd0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.asr[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.asr[\"\"]",
+   "sha256": "bd7aa9382fd7aeb26e851a996729f9add1794fcd7711f64b6c1b199084018cd0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.dhuhr.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.dhuhr.dim",
+   "sha256": "2cf8019ab30664b0b58112896350858afb7366e9bcbe1f06ca522596751db9a1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.dhuhr.done",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.dhuhr.done",
+   "sha256": "2cf8019ab30664b0b58112896350858afb7366e9bcbe1f06ca522596751db9a1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.dhuhr.now",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.dhuhr.now",
+   "sha256": "2cf8019ab30664b0b58112896350858afb7366e9bcbe1f06ca522596751db9a1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.dhuhr[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.dhuhr[\"\"]",
+   "sha256": "2cf8019ab30664b0b58112896350858afb7366e9bcbe1f06ca522596751db9a1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.fajr.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.fajr.dim",
+   "sha256": "a239b920a4d6721a04d29ab6cd65a5f1beb21933c4e22482438f2f08a964377b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.fajr.done",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.fajr.done",
+   "sha256": "a239b920a4d6721a04d29ab6cd65a5f1beb21933c4e22482438f2f08a964377b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.fajr.now",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.fajr.now",
+   "sha256": "a239b920a4d6721a04d29ab6cd65a5f1beb21933c4e22482438f2f08a964377b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.fajr[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.fajr[\"\"]",
+   "sha256": "a239b920a4d6721a04d29ab6cd65a5f1beb21933c4e22482438f2f08a964377b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.isha.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.isha.dim",
+   "sha256": "d48047e69d8439149a5bde8d924e59a4549774bf65c02fe0757c3df6bc81a0b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.isha.done",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.isha.done",
+   "sha256": "d48047e69d8439149a5bde8d924e59a4549774bf65c02fe0757c3df6bc81a0b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.isha.now",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.isha.now",
+   "sha256": "d48047e69d8439149a5bde8d924e59a4549774bf65c02fe0757c3df6bc81a0b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.isha[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.isha[\"\"]",
+   "sha256": "d48047e69d8439149a5bde8d924e59a4549774bf65c02fe0757c3df6bc81a0b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.maghrib.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.maghrib.dim",
+   "sha256": "2b43755ded0bf823578a7488cd9ea7b36497ef49984a377c0c2fa706e3148027",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.maghrib.done",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.maghrib.done",
+   "sha256": "2b43755ded0bf823578a7488cd9ea7b36497ef49984a377c0c2fa706e3148027",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.maghrib.now",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.maghrib.now",
+   "sha256": "2b43755ded0bf823578a7488cd9ea7b36497ef49984a377c0c2fa706e3148027",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.maghrib[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.maghrib[\"\"]",
+   "sha256": "2b43755ded0bf823578a7488cd9ea7b36497ef49984a377c0c2fa706e3148027",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.witr.dim",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.witr.dim",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.witr.done",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.witr.done",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.witr.now",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.witr.now",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.chip.witr[\"\"]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.chip.witr[\"\"]",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.hero",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.hero",
+   "sha256": "bc05237a1ec55c9562df1261f3afa62cf8e7738ba8b7a54213528ef852aa7db5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One at a time Made up @MADE@ @LEFT@ to make up @PK@ · @PACE@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.lab",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.lab",
+   "sha256": "987965527b5736db2b46ed704999d70eb77b622c99f51008ea8c44ec7804c6a7",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Today’s set @STATUS@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.no",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.no",
+   "sha256": "d15dfd163c751f434f06a17f445b007e8008b86ec8512ab014402e0b993b4258",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not now · @N@ of 6"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.ok",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.ok",
+   "sha256": "5db1ac308b718e8e266d891818e41bfaa7b149fa0286cedca4cbc0627ffc26d9",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Allowed now · @N@ of 6"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.recent",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.recent",
+   "sha256": "6e7e4194b50eca1e8586a82a30c08c49c6ae55dcdc6bf21b56b75fb53459f916",
+   "source": "unknown",
+   "status": "pending",
+   "text": "This month · @R@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.recount",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.recount",
+   "sha256": "c69255a803b429a2ac196378c9c20dae8a50bfbb0857bced60f4d99972aa286f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Count again or edit my numbers"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.home.ylab",
+   "kind": "qaza",
+   "locator": "FX.qz.r.home.ylab",
+   "sha256": "db04774836d5b2043a918adbc1720921e2229757147aa9438da723dddf17f5b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Your years @CL@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.dates",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.dates",
+   "sha256": "1dcdeee323ed44069e2d4538d17a6f63e3c27e9db0ce07eeb7d1fd989229b5ce",
+   "source": "unknown",
+   "status": "pending",
+   "text": "From @FROM@ To @TO@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.head",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.head",
+   "sha256": "4c4d7074d07ceb6806c2dcd65a6e1147b1b7d5668d200e9a8484dd17b21dc2a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "@WHEN@ Cancel @TITLE@ @SUB@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.other",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.other",
+   "sha256": "0568bd03b8eb6cca2799770a3cb2b2d342e9ae7a8032e8aac7b948341807d7c4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Or"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.pcap",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.pcap",
+   "sha256": "bb1349da6379440aa8b04cf22f362af678d7422e78023f7ae797915a510d033e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Days in a week you prayed each one. 7 is every day."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.prow.asr",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.prow.asr",
+   "sha256": "d90ab28923ac3340a4ff297a7ea31855f66c42fe5ec5d5c3ec46ec8e67435fac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.prow.dhuhr",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.prow.dhuhr",
+   "sha256": "b732cdfba7f00ed70ecc72950470472841e194d24b33324b7bf74e9993b2d3ab",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.prow.fajr",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.prow.fajr",
+   "sha256": "ecee72930a032824eda57e778a0a1679763e38cc91dc96b2e143015735cfc565",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.prow.isha",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.prow.isha",
+   "sha256": "4e4b6a9cbcdc740f03cd711a7d0be158a07383a87529a9c4879945b67dfd985a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.prow.maghrib",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.prow.maghrib",
+   "sha256": "7e99e6438ed86ef3d8e500609686b786dca73f5981d09572f9f2f841be89230e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.prow.witr",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.prow.witr",
+   "sha256": "d71dbfd24ba8232c45bd64545635dec1dd2161662c6b4a3e9f34b323f73b8e3a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.rm",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.rm",
+   "sha256": "76829cefb6ba82bcdb0b07efe37f75468d5128af2bf6d86fd736b4b6f137154a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Remove this time"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.seg[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.seg[0]",
+   "sha256": "a9631a4bdf07ba2d71dcf7a55d5eb025e4e9b5bdff1d220e811f1788a710bbc4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How many a day Prayer by prayer"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.sh.seg[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.sh.seg[1]",
+   "sha256": "a9631a4bdf07ba2d71dcf7a55d5eb025e4e9b5bdff1d220e811f1788a710bbc4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How many a day Prayer by prayer"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.age",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.age",
+   "sha256": "94c574f24dcea91fd38bf3bdbbc1cf71a75c8ed182ae96d156ee46853c4c15f5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Age you became baligh In lunar years @AGE@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.foot",
+   "sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Continue"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.lab2",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.lab2",
+   "sha256": "43cb58ea8420d0e3abbdd34abb0bf16e58281b0b64d1e3a7efade6454ef17876",
+   "source": "unknown",
+   "status": "pending",
+   "text": "When did prayer become due?"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.opts[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.opts[0][0]",
+   "sha256": "11e18d4ee977d4a5030b0c641bc95f7d79f1b017718543537d8c3afd8e01320a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "I remember the age Pick the age you became baligh"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.opts[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.opts[0][1]",
+   "sha256": "11e18d4ee977d4a5030b0c641bc95f7d79f1b017718543537d8c3afd8e01320a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "I remember the age Pick the age you became baligh"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.opts[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.opts[1][0]",
+   "sha256": "25b22ef934515d96164f47ff4a3171872e46820e3f004281b1a20b0dd6be9934",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not sure 15 lunar years, about 14 and a half. Unsure? Go earlier."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.opts[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.opts[1][1]",
+   "sha256": "25b22ef934515d96164f47ff4a3171872e46820e3f004281b1a20b0dd6be9934",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not sure 15 lunar years, about 14 and a half. Unsure? Go earlier."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.opts[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.opts[2][0]",
+   "sha256": "fb4cb44b123ee3ae2091fca15d551ae8c6252061427d5751f16dbfbf0255ec9a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "I accepted Islam later We count from that day"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.opts[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.opts[2][1]",
+   "sha256": "fb4cb44b123ee3ae2091fca15d551ae8c6252061427d5751f16dbfbf0255ec9a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "I accepted Islam later We count from that day"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.seg[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.seg[0]",
+   "sha256": "f3d12c005a6da4f0a9e5dc24543660e315ed5086f149001c2b7d3e5d967943b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Brother Sister"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.seg[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.seg[1]",
+   "sha256": "f3d12c005a6da4f0a9e5dc24543660e315ed5086f149001c2b7d3e5d967943b2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Brother Sister"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.strip",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.strip",
+   "sha256": "ab65c5bf3cec4bb0d670ce366b792dc95053330b4c01ef14a273f0bf4085eba0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Counting starts @START@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v1.top",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v1.top",
+   "sha256": "98a4c27d1f091e9ca68657cb2dffedc857d79485de1453bb338284ff9bc9cd09",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator @STEP@ @SEGS@ Where does your count start? Prayer becomes due at bulugh, so we count from there. Date of birth @DOB@ I am"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.add",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.add",
+   "sha256": "f440ea21d352b7b9ae8cea56cf835d6b3c1e5eb286b835221f60ef0dd2f11e28",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Add a time that was different"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.addnote",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.addnote",
+   "sha256": "bb58c368e8ad96e3930bc5d443a44efd3335b6f15812a9e15f520e0a5ebf9ecc",
+   "source": "unknown",
+   "status": "pending",
+   "text": "A year you prayed everything, or a time you did not pray at all. Add it and it is counted on its own."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.foot",
+   "sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Continue"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.now[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.now[0]",
+   "sha256": "48b7ad00cee71e4436061835df143a20a8760c16fd48bb2392a463ec3dbefaac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Yes Not yet"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.now[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.now[1]",
+   "sha256": "48b7ad00cee71e4436061835df143a20a8760c16fd48bb2392a463ec3dbefaac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Yes Not yet"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.now[2]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.now[2]",
+   "sha256": "48b7ad00cee71e4436061835df143a20a8760c16fd48bb2392a463ec3dbefaac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Yes Not yet"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.ok",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.ok",
+   "sha256": "7c948247dc828c786bf7d6519ecd4fb95546e6eb17416e6595dce8ae9319ce98",
+   "source": "unknown",
+   "status": "pending",
+   "text": "All five since @D@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.pill[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.pill[0]",
+   "sha256": "c7f937836f5d82d53bc507752075f87e25009ec11bc9fd4e282f0b645e47af7c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Choose"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[0][0]",
+   "sha256": "4bbf3e2f5ff0b574a015b9e8d7a06210248e8aa775900ad2d41bce195ee1f566",
+   "source": "unknown",
+   "status": "pending",
+   "text": "1 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[0][1]",
+   "sha256": "4bbf3e2f5ff0b574a015b9e8d7a06210248e8aa775900ad2d41bce195ee1f566",
+   "source": "unknown",
+   "status": "pending",
+   "text": "1 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[1][0]",
+   "sha256": "b6f9714861b39af3b64575ce6ca529a4e83e95aef9ca9dd0b308df9fde980d24",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[1][1]",
+   "sha256": "b6f9714861b39af3b64575ce6ca529a4e83e95aef9ca9dd0b308df9fde980d24",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[2][0]",
+   "sha256": "5c3fba1fffdc0b9b6badf6829e1efcc67239da2547a7097e8262f04b6ccf9aa2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "6 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[2][1]",
+   "sha256": "5c3fba1fffdc0b9b6badf6829e1efcc67239da2547a7097e8262f04b6ccf9aa2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "6 mo"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[3][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[3][0]",
+   "sha256": "69ff908a26cf4da9911208d1ef7b20c47431e666798001a2a680a1bf742e728c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "1 yr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[3][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[3][1]",
+   "sha256": "69ff908a26cf4da9911208d1ef7b20c47431e666798001a2a680a1bf742e728c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "1 yr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[4][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[4][0]",
+   "sha256": "92ffd7923634853f73394de25bf76066959737b0c975b6d6bf9f9cd0df63a6f4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 yr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.q[4][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.q[4][1]",
+   "sha256": "92ffd7923634853f73394de25bf76066959737b0c975b6d6bf9f9cd0df63a6f4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 yr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.slab",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.slab",
+   "sha256": "d4ac18f1b932ff12198d9c164886138290a9bf1a783e265115f62774e6970419",
+   "source": "unknown",
+   "status": "pending",
+   "text": "For about how long?"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.sofar",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.sofar",
+   "sha256": "cc2fb4e410bc4a9ebf620b2fa66ed2153f4d7ac34546c188af2cff052673bc7a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "So far @N@ prayers"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v2.top",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v2.top",
+   "sha256": "f94dae7e71ce61e603ffd9e1a96e8f31874b764d618f12d78203c53669a4c697",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator @STEP@ @SEGS@ How much did you pray? Start with today. Then the time before it. Do you pray all five every day now?"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.jum.open",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.jum.open",
+   "sha256": "99e9a479370e52075f7dc42e24c3df80514dad5addf535d8e9d13f8ed55f010e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Did you go to Jumu’ah? On a Friday you went, Dhuhr is not owed. @E@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.jum.opts[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.jum.opts[0][0]",
+   "sha256": "fc21f888d7ff84e58f707c05e43d1e8941e13ab4b7f693399389a1c97370c211",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Most Fridays"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.jum.opts[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.jum.opts[0][1]",
+   "sha256": "fc21f888d7ff84e58f707c05e43d1e8941e13ab4b7f693399389a1c97370c211",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Most Fridays"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.jum.opts[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.jum.opts[1][0]",
+   "sha256": "44d157f645715104318ba2693d10d505d4b49395b587f967a42963ff84376967",
+   "source": "unknown",
+   "status": "pending",
+   "text": "About half"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.jum.opts[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.jum.opts[1][1]",
+   "sha256": "44d157f645715104318ba2693d10d505d4b49395b587f967a42963ff84376967",
+   "source": "unknown",
+   "status": "pending",
+   "text": "About half"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.jum.opts[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.jum.opts[2][0]",
+   "sha256": "8ab96e2c54f0656a17316cc0e19ffb7b1c23cdbfece62e2c665f0f3c5fed0093",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rarely"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.jum.opts[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.jum.opts[2][1]",
+   "sha256": "8ab96e2c54f0656a17316cc0e19ffb7b1c23cdbfece62e2c665f0f3c5fed0093",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rarely"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.ram.open",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.ram.open",
+   "sha256": "f91fce96c4ffa572ed4d68ca755374cd10d6f63c17c6c3de846bc9ba91123f08",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Was Ramadan different? Many people pray all five in Ramadan. @E@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.ram.opts[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.ram.opts[0][0]",
+   "sha256": "d33e41499765010d6b3d8b969ea3590360cd135a5ea79747ffe7ede42688d3c7",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Prayed all five"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.ram.opts[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.ram.opts[0][1]",
+   "sha256": "d33e41499765010d6b3d8b969ea3590360cd135a5ea79747ffe7ede42688d3c7",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Prayed all five"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.ram.opts[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.ram.opts[1][0]",
+   "sha256": "bf1607d092fbcd9a9ac232b49cbd141344d2d252e92f1b4fc6286f3c91fecca4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Prayed more"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.ram.opts[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.ram.opts[1][1]",
+   "sha256": "bf1607d092fbcd9a9ac232b49cbd141344d2d252e92f1b4fc6286f3c91fecca4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Prayed more"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.ram.opts[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.ram.opts[2][0]",
+   "sha256": "a2f8c819d7d94b8df0d114885391016aa6d91d1ffa447dc5299a3af318110392",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Same as usual"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.ram.opts[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.ram.opts[2][1]",
+   "sha256": "a2f8c819d7d94b8df0d114885391016aa6d91d1ffa447dc5299a3af318110392",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Same as usual"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.witr.open",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.witr.open",
+   "sha256": "c41cb217007064f73d4e070988b9a7e9d0ca9becf7725cf94aeb2e1fa4c9b44b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Did you pray Witr with Isha? Witr is wajib in the Hanafi school. It is made up too. @E@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.witr.opts[0][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.witr.opts[0][0]",
+   "sha256": "b5fefa23ca0b7cf211c3fe6cd827c487f5004eb49bb3434a1b7f3fe9844360bc",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Every time"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.witr.opts[0][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.witr.opts[0][1]",
+   "sha256": "b5fefa23ca0b7cf211c3fe6cd827c487f5004eb49bb3434a1b7f3fe9844360bc",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Every time"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.witr.opts[1][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.witr.opts[1][0]",
+   "sha256": "44d157f645715104318ba2693d10d505d4b49395b587f967a42963ff84376967",
+   "source": "unknown",
+   "status": "pending",
+   "text": "About half"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.witr.opts[1][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.witr.opts[1][1]",
+   "sha256": "44d157f645715104318ba2693d10d505d4b49395b587f967a42963ff84376967",
+   "source": "unknown",
+   "status": "pending",
+   "text": "About half"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.witr.opts[2][0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.witr.opts[2][0]",
+   "sha256": "8ab96e2c54f0656a17316cc0e19ffb7b1c23cdbfece62e2c665f0f3c5fed0093",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rarely"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.cards.witr.opts[2][1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.cards.witr.opts[2][1]",
+   "sha256": "8ab96e2c54f0656a17316cc0e19ffb7b1c23cdbfece62e2c665f0f3c5fed0093",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Rarely"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.foot",
+   "sha256": "074e06d80d2a440ba94509337b62b71c225c990f7b224974e8ac46cd53290d68",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Count it"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.made",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.made",
+   "sha256": "5e67794161f9d87e7a3d5a1260bb14c3f324010f9c3ce000c273981cb16228fc",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Already made up Full days made up so far days"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.nd",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.nd",
+   "sha256": "ce1200243a9d1ba54cf5ea6a588270738039e319db597bd79cb793eea185aaa9",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not conscious for a long time More than a day and a night. No prayer was due."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.sofar",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.sofar",
+   "sha256": "42feec8abf97c3dfedc8247f187e907a63c84a5f693c8131f9c99b86017f1aa3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Your count now @N@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.top",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.top",
+   "sha256": "4618b7bc7af98e3eff7aec06739835e2de128a11f4718c87be6ecb346ab8ee8d",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator @STEP@ @SEGS@ A few more questions. They make the count fair."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v3.trav",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v3.trav",
+   "sha256": "986d86aa14c9a8b50100885aad39112455cfdc3e4e57117ea0b889e7d57fe009",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Missed on journeys Made up as 2 rak’ah days"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.foot",
+   "sha256": "ccc45c6bfb10e0840b715b5a752688109ecf16e2b5efb91b59433db8bd7b6307",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Begin with tawbah. Then one prayer at a time. Make my plan"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.rclose",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.rclose",
+   "sha256": "226500cd2f617c3e8b434d3e67ff2efe4b15ea3aa11b9bbc814a0b929c4a16b9",
+   "source": "unknown",
+   "status": "pending",
+   "text": "An estimate, rounded up. Ask a scholar about your own case."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.ropen",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.ropen",
+   "sha256": "afaf5c9fedf69c359e4d6ce0fcefd63d6ad0c9d4d0436c57e2ea425b7631b1e0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How we counted Change"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.tile.asr",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.tile.asr",
+   "sha256": "d90ab28923ac3340a4ff297a7ea31855f66c42fe5ec5d5c3ec46ec8e67435fac",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.tile.dhuhr",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.tile.dhuhr",
+   "sha256": "b732cdfba7f00ed70ecc72950470472841e194d24b33324b7bf74e9993b2d3ab",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.tile.fajr",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.tile.fajr",
+   "sha256": "ecee72930a032824eda57e778a0a1679763e38cc91dc96b2e143015735cfc565",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.tile.isha",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.tile.isha",
+   "sha256": "4e4b6a9cbcdc740f03cd711a7d0be158a07383a87529a9c4879945b67dfd985a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.tile.maghrib",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.tile.maghrib",
+   "sha256": "7e99e6438ed86ef3d8e500609686b786dca73f5981d09572f9f2f841be89230e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.tile.witr",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.tile.witr",
+   "sha256": "d71dbfd24ba8232c45bd64545635dec1dd2161662c6b4a3e9f34b323f73b8e3a",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr @V@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v4.top",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v4.top",
+   "sha256": "34cbc6fb160adf431357c50273fca765e90703e888f06f82ba1cbe138bf9520e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator Your prayers, counted Worth @W@ @TOTAL@ to make up"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.boost[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.boost[0]",
+   "sha256": "6fda8f2f31440c067a8e3a050f0e46e188dc17738cbfc4efbaa3a004df7d89b1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Weekend boost Three sets each on Sat and Sun"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.boost[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.boost[1]",
+   "sha256": "6fda8f2f31440c067a8e3a050f0e46e188dc17738cbfc4efbaa3a004df7d89b1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Weekend boost Three sets each on Sat and Sun"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.foot",
+   "sha256": "d80acc9124961014cf4bf8427f767a239ff63976e367467add1dc5979dc4a001",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Keep your sunnah muakkadah. Qaza takes the time of nafl. Start this plan"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.rules",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.rules",
+   "sha256": "3c44a0a703ec30037e26d87ef1351fe251ae517cd1362f108adfd83f7a866e5f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Only at allowed times Not at sunrise, zawal, or as the sun sets Pause any day Travel, illness or haidh. The date moves."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.seg[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.seg[0]",
+   "sha256": "a60d346ad91cb43089bb2884ad148afc5e55aad4c33fb0b9cb2820f288b65a36",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One qaza Two Three"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.seg[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.seg[1]",
+   "sha256": "a60d346ad91cb43089bb2884ad148afc5e55aad4c33fb0b9cb2820f288b65a36",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One qaza Two Three"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.seg[2]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.seg[2]",
+   "sha256": "a60d346ad91cb43089bb2884ad148afc5e55aad4c33fb0b9cb2820f288b65a36",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One qaza Two Three"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.tog[0]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.tog[0]",
+   "sha256": "dcaf8409b6ceb20deb3eee46f6ae1fd6f4a81d7111e47ee5e97dc46cad19dc75",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Finish together Free slots go to Witr and Fajr."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.tog[1]",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.tog[1]",
+   "sha256": "dcaf8409b6ceb20deb3eee46f6ae1fd6f4a81d7111e47ee5e97dc46cad19dc75",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Finish together Free slots go to Witr and Fajr."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.v5.top",
+   "kind": "qaza",
+   "locator": "FX.qz.r.v5.top",
+   "sha256": "16f2c2d22778868d7556b2c34c1a38b2576354147b0d14ebfb83bba73c32103e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza plan You finish by Left @LEFT@ @FIN@ InshaAllah With each prayer, pray"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.vn.foot",
+   "kind": "qaza",
+   "locator": "FX.qz.r.vn.foot",
+   "sha256": "4c0ed3af4c2d382826eea0911e429c0cf9b119021a4cfee114658a1c3de1f8ee",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Not sure? Take the larger one. Save my numbers"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.qz.r.vn.top",
+   "kind": "qaza",
+   "locator": "FX.qz.r.vn.top",
+   "sha256": "7ea0fd224f0e347aee25f37c99d462034b11d049f8ef567d4d55d7c629bb6b48",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza How many do you owe? Type what you know, prayer by prayer. Fajr Fard Dhuhr Fard Asr Fard Maghrib Fard Isha Fard Witr Wajib"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.scr.b.qaza.b",
+   "kind": "qaza",
+   "locator": "FX.scr.b.qaza.b",
+   "sha256": "82e374ec5cc5daeb820e494cdbce606f83124fb061aaa4efd86a295a5587a5a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One at a time Made up 846 16,004 to make up On pace · finish Oct 2031, InshaAllah Today’s set Allowed now · 2 of 6 Fajr Dhuhr Asr Maghrib Isha Witr Hold a prayer to add several. Tap again to undo. Intend: the first Asr I still owe. Your years Cleared to Apr 2013 ’12 ’16 ’20 ’25 This month · 3 recent to make up"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.scr.b.qaza.h",
+   "kind": "qaza",
+   "locator": "FX.scr.b.qaza.h",
+   "sha256": "4a7237670a48f7ca504572e8810c5699e000f606bfe5f16072bb65afe2e17cbe",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza Private"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.scr.b.qstart.b",
+   "kind": "qaza",
+   "locator": "FX.scr.b.qstart.b",
+   "sha256": "6ffeeaebe6daf15fd803ffa6533027a88727ddcd61a64c6355944c9852013e1d",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Start here In 5 short steps Any prayers to make up? Count my missed years We work it out together, step by step. I know my number Type it in, prayer by prayer. Start from today Nothing behind me. New misses add themselves. Start counting Not sure of the number? Take the larger one. Extra prayers are never wasted."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.scr.b.qstart.h",
+   "kind": "qaza",
+   "locator": "FX.scr.b.qstart.h",
+   "sha256": "4a7237670a48f7ca504572e8810c5699e000f606bfe5f16072bb65afe2e17cbe",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza Private"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.scr.r.qaza.b",
+   "kind": "qaza",
+   "locator": "FX.scr.r.qaza.b",
+   "sha256": "82e374ec5cc5daeb820e494cdbce606f83124fb061aaa4efd86a295a5587a5a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "One at a time Made up 846 16,004 to make up On pace · finish Oct 2031, InshaAllah Today’s set Allowed now · 2 of 6 Fajr Dhuhr Asr Maghrib Isha Witr Hold a prayer to add several. Tap again to undo. Intend: the first Asr I still owe. Your years Cleared to Apr 2013 ’12 ’16 ’20 ’25 This month · 3 recent to make up"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.scr.r.qaza.h",
+   "kind": "qaza",
+   "locator": "FX.scr.r.qaza.h",
+   "sha256": "4a7237670a48f7ca504572e8810c5699e000f606bfe5f16072bb65afe2e17cbe",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza Private"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.scr.r.qstart.b",
+   "kind": "qaza",
+   "locator": "FX.scr.r.qstart.b",
+   "sha256": "6ffeeaebe6daf15fd803ffa6533027a88727ddcd61a64c6355944c9852013e1d",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Start here In 5 short steps Any prayers to make up? Count my missed years We work it out together, step by step. I know my number Type it in, prayer by prayer. Start from today Nothing behind me. New misses add themselves. Start counting Not sure of the number? Take the larger one. Extra prayers are never wasted."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.scr.r.qstart.h",
+   "kind": "qaza",
+   "locator": "FX.scr.r.qstart.h",
+   "sha256": "4a7237670a48f7ca504572e8810c5699e000f606bfe5f16072bb65afe2e17cbe",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza Private"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.today.missed",
+   "kind": "qaza",
+   "locator": "FX.today.missed",
+   "sha256": "488733520645480c583742e0e0f3bd87173fac431a0265b5898bd36bb3b71bf0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "! @NM@ · time ended @END@ Close Did you pray @NM@? No judgement. Just keep the record true. Yes, on time I forgot to mark it Yes, but late Counts as made up Not yet It waits in Qaza. Pray it when you can. Owe fewer than six? Then pray it before @NX@. Save"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "qaza.today.missedpre",
+   "kind": "qaza",
+   "locator": "FX.today.missedpre",
+   "sha256": "488733520645480c583742e0e0f3bd87173fac431a0265b5898bd36bb3b71bf0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "! @NM@ · time ended @END@ Close Did you pray @NM@? No judgement. Just keep the record true. Yes, on time I forgot to mark it Yes, but late Counts as made up Not yet It waits in Qaza. Pray it when you can. Owe fewer than six? Then pray it before @NX@. Save"
+  },
+  {
+   "file": "js/app.js",
+   "id": "rakah.app.54883fdf",
+   "kind": "rakah",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "54883fdf6e8473d2c99bc7b22d79da5ef6d1ee70a7e19a1b12c0f620c9a600a5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 fard, then 2 sunnah"
+  },
+  {
+   "file": "js/app.js",
+   "id": "rakah.app.a9232222",
+   "kind": "rakah",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "a9232222e1bd7ae3090d96deeb8901446a9f0c1836d79212b8933045ec7cc4c2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 sunnah, then 4 fard"
+  },
+  {
+   "file": "js/app.js",
+   "id": "rakah.app.bd279eeb",
+   "kind": "rakah",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "bd279eeb55cb7faf60049113fb0042086542f6fee3acda0e8911d43a44974c20",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 sunnah, 4 fard, then 2 sunnah"
+  },
+  {
+   "file": "js/app.js",
+   "id": "rakah.app.eab8455f",
+   "kind": "rakah",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "eab8455f40ad61f1ff5f01adcaa8a875e519d0227b86d99029015fd06c22e157",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 fard, 2 sunnah, then 3 witr"
+  },
+  {
+   "file": "js/app.js",
+   "id": "rakah.app.eccf92fd",
+   "kind": "rakah",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "eccf92fdd0003b48581fb1f2ed94e812d91e68bfdf7a089e7556510ab9d36d4f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On journeys, as 2 rak’ah"
+  },
+  {
+   "file": "js/app.js",
+   "id": "rakah.app.f719574b",
+   "kind": "rakah",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "f719574bca0dd35e233b00c267cc7651a4f58445b0d6be1bfc7e7b4a73bedb42",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 sunnah, then 2 fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.hero.asr.rak",
+   "kind": "rakah",
+   "locator": "FX.today.hero.asr.rak",
+   "sha256": "c737ccf565ce16d369f25bd696847dd23abe884ac380b398f0fbae097da47fb2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr · @RAK@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.hero.dhuhr.rak",
+   "kind": "rakah",
+   "locator": "FX.today.hero.dhuhr.rak",
+   "sha256": "5a6f58bd1f0285c8045cb0b23d5962be70a6b514efab54c77f2011a28625c6f2",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr · @RAK@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.hero.fajr.rak",
+   "kind": "rakah",
+   "locator": "FX.today.hero.fajr.rak",
+   "sha256": "ff6090ff411ad07c4c530b5d0bafa196c156593107e7307c0583175d8c8f7956",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr · @RAK@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.hero.isha.rak",
+   "kind": "rakah",
+   "locator": "FX.today.hero.isha.rak",
+   "sha256": "7c273435b2e04d464b3039c38677256ca7e6e0608ca9e8da825bd7de1b70e01c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha · @RAK@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.hero.maghrib.rak",
+   "kind": "rakah",
+   "locator": "FX.today.hero.maghrib.rak",
+   "sha256": "f3996ef057a4d2398c6b6218dea1d627729947778284fa26c52d5a150a3fee51",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib · @RAK@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.chips[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.chips[0][0]",
+   "sha256": "7408f21846394a694601bfc3520205ec412a8ea3e4ad286b6f99fef51b6be441",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.chips[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.chips[0][1]",
+   "sha256": "7408f21846394a694601bfc3520205ec412a8ea3e4ad286b6f99fef51b6be441",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.chips[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.chips[1][0]",
+   "sha256": "fb6b75d3e5cc8ed71d628caeaaa5e1d427888c33471a607e45775fa006e911ce",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.chips[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.chips[1][1]",
+   "sha256": "fb6b75d3e5cc8ed71d628caeaaa5e1d427888c33471a607e45775fa006e911ce",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.how[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.how[0][0]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.how[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.how[0][1]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.how[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.how[1][0]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.how[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.how[1][1]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.howlab",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.howlab",
+   "sha256": "7470bd3bc2abfe497af32ee4ccf845cb2aba14878d55c970d38d99629ab5d6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.items[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.items[0][1]",
+   "sha256": "5e346c68a65a128bba7d18a3c745e046765ec837cc15df84a185b60d0eefd037",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.items[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.items[1][1]",
+   "sha256": "b9c86a189a08ee11a868883e8c6a9a9375f72afd0198d1188ac94367dee6304e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.asr.sk",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.asr.sk",
+   "sha256": "3cdf039c2edb7f7d10eb831dc3fd124ecf41c959da9d5ca3d7fb8451a44d1ab9",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Asr prayed Skip Alhamdulillah. How did you pray it? @HOW@ What you prayed @TOT@ rak’ahs @CHIPS@ Save · @TOT@ rak’ahs"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.chips[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.chips[0][0]",
+   "sha256": "7408f21846394a694601bfc3520205ec412a8ea3e4ad286b6f99fef51b6be441",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.chips[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.chips[0][1]",
+   "sha256": "7408f21846394a694601bfc3520205ec412a8ea3e4ad286b6f99fef51b6be441",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.chips[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.chips[1][0]",
+   "sha256": "fb6b75d3e5cc8ed71d628caeaaa5e1d427888c33471a607e45775fa006e911ce",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.chips[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.chips[1][1]",
+   "sha256": "fb6b75d3e5cc8ed71d628caeaaa5e1d427888c33471a607e45775fa006e911ce",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.chips[2][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.chips[2][0]",
+   "sha256": "82aacf2677ea07ecdade30b3324d0753a80e2c8a2803d96bb3624b3fa04f06f0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.chips[2][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.chips[2][1]",
+   "sha256": "82aacf2677ea07ecdade30b3324d0753a80e2c8a2803d96bb3624b3fa04f06f0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.chips[3][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.chips[3][0]",
+   "sha256": "ea55e7ecae8056064ee590e6e5e0241abffeef99d6ea4c1da6012cb4abaf3c18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.chips[3][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.chips[3][1]",
+   "sha256": "ea55e7ecae8056064ee590e6e5e0241abffeef99d6ea4c1da6012cb4abaf3c18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.how[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.how[0][0]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.how[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.how[0][1]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.how[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.how[1][0]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.how[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.how[1][1]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.howlab",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.howlab",
+   "sha256": "7470bd3bc2abfe497af32ee4ccf845cb2aba14878d55c970d38d99629ab5d6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.items[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.items[0][1]",
+   "sha256": "5e346c68a65a128bba7d18a3c745e046765ec837cc15df84a185b60d0eefd037",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.items[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.items[1][1]",
+   "sha256": "b9c86a189a08ee11a868883e8c6a9a9375f72afd0198d1188ac94367dee6304e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.items[2][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.items[2][1]",
+   "sha256": "5e346c68a65a128bba7d18a3c745e046765ec837cc15df84a185b60d0eefd037",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.items[3][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.items[3][1]",
+   "sha256": "3cea5b337cc1c2511bfd5c652b1bf4d6c757f536172597cbe7aee09b0fc16ced",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.dhuhr.sk",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.dhuhr.sk",
+   "sha256": "e611eec642d23adb341fbac4c3d81891d70f4c10c811376f38e4c718f1712d7f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Dhuhr prayed Skip Alhamdulillah. How did you pray it? @HOW@ What you prayed @TOT@ rak’ahs @CHIPS@ Save · @TOT@ rak’ahs"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.chips[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.chips[0][0]",
+   "sha256": "82aacf2677ea07ecdade30b3324d0753a80e2c8a2803d96bb3624b3fa04f06f0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.chips[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.chips[0][1]",
+   "sha256": "82aacf2677ea07ecdade30b3324d0753a80e2c8a2803d96bb3624b3fa04f06f0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.chips[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.chips[1][0]",
+   "sha256": "ebb56a450ccd67690bc7c85c21695e00fcb28d2c79809ba9db0c007226c93571",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.chips[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.chips[1][1]",
+   "sha256": "ebb56a450ccd67690bc7c85c21695e00fcb28d2c79809ba9db0c007226c93571",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.how[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.how[0][0]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.how[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.how[0][1]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.how[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.how[1][0]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.how[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.how[1][1]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.howlab",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.howlab",
+   "sha256": "7470bd3bc2abfe497af32ee4ccf845cb2aba14878d55c970d38d99629ab5d6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.items[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.items[0][1]",
+   "sha256": "5e346c68a65a128bba7d18a3c745e046765ec837cc15df84a185b60d0eefd037",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.items[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.items[1][1]",
+   "sha256": "b9c86a189a08ee11a868883e8c6a9a9375f72afd0198d1188ac94367dee6304e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.fajr.sk",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.fajr.sk",
+   "sha256": "c977195108fb0ab6818cf7dd4efb7fb3545739e9b195f53f63ea8b8f6537e1b6",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fajr prayed Skip Alhamdulillah. How did you pray it? @HOW@ What you prayed @TOT@ rak’ahs @CHIPS@ Save · @TOT@ rak’ahs"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[0][0]",
+   "sha256": "7408f21846394a694601bfc3520205ec412a8ea3e4ad286b6f99fef51b6be441",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[0][1]",
+   "sha256": "7408f21846394a694601bfc3520205ec412a8ea3e4ad286b6f99fef51b6be441",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[1][0]",
+   "sha256": "fb6b75d3e5cc8ed71d628caeaaa5e1d427888c33471a607e45775fa006e911ce",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[1][1]",
+   "sha256": "fb6b75d3e5cc8ed71d628caeaaa5e1d427888c33471a607e45775fa006e911ce",
+   "source": "unknown",
+   "status": "pending",
+   "text": "4 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[2][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[2][0]",
+   "sha256": "82aacf2677ea07ecdade30b3324d0753a80e2c8a2803d96bb3624b3fa04f06f0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[2][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[2][1]",
+   "sha256": "82aacf2677ea07ecdade30b3324d0753a80e2c8a2803d96bb3624b3fa04f06f0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[3][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[3][0]",
+   "sha256": "ea55e7ecae8056064ee590e6e5e0241abffeef99d6ea4c1da6012cb4abaf3c18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[3][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[3][1]",
+   "sha256": "ea55e7ecae8056064ee590e6e5e0241abffeef99d6ea4c1da6012cb4abaf3c18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[4][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[4][0]",
+   "sha256": "6633e42fdc9bdbb3c4573b9eb764371c0f0b48009e8b2589076e796f6faba66b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[4][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[4][1]",
+   "sha256": "6633e42fdc9bdbb3c4573b9eb764371c0f0b48009e8b2589076e796f6faba66b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[5][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[5][0]",
+   "sha256": "ea55e7ecae8056064ee590e6e5e0241abffeef99d6ea4c1da6012cb4abaf3c18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.chips[5][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.chips[5][1]",
+   "sha256": "ea55e7ecae8056064ee590e6e5e0241abffeef99d6ea4c1da6012cb4abaf3c18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.how[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.how[0][0]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.how[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.how[0][1]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.how[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.how[1][0]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.how[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.how[1][1]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.howlab",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.howlab",
+   "sha256": "7470bd3bc2abfe497af32ee4ccf845cb2aba14878d55c970d38d99629ab5d6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.items[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.items[0][1]",
+   "sha256": "5e346c68a65a128bba7d18a3c745e046765ec837cc15df84a185b60d0eefd037",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.items[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.items[1][1]",
+   "sha256": "b9c86a189a08ee11a868883e8c6a9a9375f72afd0198d1188ac94367dee6304e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.items[2][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.items[2][1]",
+   "sha256": "5e346c68a65a128bba7d18a3c745e046765ec837cc15df84a185b60d0eefd037",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.items[3][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.items[3][1]",
+   "sha256": "3cea5b337cc1c2511bfd5c652b1bf4d6c757f536172597cbe7aee09b0fc16ced",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.items[4][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.items[4][1]",
+   "sha256": "ac78cb4e146f3afb73128f5334f21b52cfca5888c60ad7b932c353325d2309ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Witr"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.items[5][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.items[5][1]",
+   "sha256": "3cea5b337cc1c2511bfd5c652b1bf4d6c757f536172597cbe7aee09b0fc16ced",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.isha.sk",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.isha.sk",
+   "sha256": "a8b478d40fa2ec41b2476d9e9eb01599eabe5c269abbd68b29bf9290c31224a8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Isha prayed Skip Alhamdulillah. How did you pray it? @HOW@ What you prayed @TOT@ rak’ahs @CHIPS@ Save · @TOT@ rak’ahs"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.chips[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.chips[0][0]",
+   "sha256": "57ee722d8f5360d88c18ea40414193ad9019386f2775b3bdaec69cc059fa1b48",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.chips[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.chips[0][1]",
+   "sha256": "57ee722d8f5360d88c18ea40414193ad9019386f2775b3bdaec69cc059fa1b48",
+   "source": "unknown",
+   "status": "pending",
+   "text": "3 Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.chips[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.chips[1][0]",
+   "sha256": "82aacf2677ea07ecdade30b3324d0753a80e2c8a2803d96bb3624b3fa04f06f0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.chips[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.chips[1][1]",
+   "sha256": "82aacf2677ea07ecdade30b3324d0753a80e2c8a2803d96bb3624b3fa04f06f0",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.chips[2][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.chips[2][0]",
+   "sha256": "ea55e7ecae8056064ee590e6e5e0241abffeef99d6ea4c1da6012cb4abaf3c18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.chips[2][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.chips[2][1]",
+   "sha256": "ea55e7ecae8056064ee590e6e5e0241abffeef99d6ea4c1da6012cb4abaf3c18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "2 Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.how[0][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.how[0][0]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.how[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.how[0][1]",
+   "sha256": "2d777fe089d9960d92871f163fa81e11f1bf37adca1477856aae08f8ab235930",
+   "source": "unknown",
+   "status": "pending",
+   "text": "With jamaat masjid"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.how[1][0]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.how[1][0]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.how[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.how[1][1]",
+   "sha256": "67e8277b18f61cc2721acaf7c241d5a74428b8bc8dc4a8c7a35e7478867a1811",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On my own home, work"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.howlab",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.howlab",
+   "sha256": "7470bd3bc2abfe497af32ee4ccf845cb2aba14878d55c970d38d99629ab5d6a3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "How"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.items[0][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.items[0][1]",
+   "sha256": "b9c86a189a08ee11a868883e8c6a9a9375f72afd0198d1188ac94367dee6304e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Fard"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.items[1][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.items[1][1]",
+   "sha256": "5e346c68a65a128bba7d18a3c745e046765ec837cc15df84a185b60d0eefd037",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Sunnah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.items[2][1]",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.items[2][1]",
+   "sha256": "3cea5b337cc1c2511bfd5c652b1bf4d6c757f536172597cbe7aee09b0fc16ced",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Nafl"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "rakah.today.sheet.maghrib.sk",
+   "kind": "rakah",
+   "locator": "FX.today.sheet.maghrib.sk",
+   "sha256": "7862bf83ec5513b0cf679d2ced54ea0ebcd9f44ddce1eed072b6da43c3493fdd",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Maghrib prayed Skip Alhamdulillah. How did you pray it? @HOW@ What you prayed @TOT@ rak’ahs @CHIPS@ Save · @TOT@ rak’ahs"
+  },
+  {
+   "file": "js/app.js",
+   "id": "sisters.app.621c3330",
+   "kind": "sisters",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "621c33309c6b6383afd81b749512302aab33d69a29c2640ce485f037b054e054",
+   "source": "unknown",
+   "status": "pending",
+   "text": "haidh"
+  },
+  {
+   "file": "js/app.js",
+   "id": "sisters.app.e453cb2d",
+   "kind": "sisters",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "e453cb2dd2d9e832e4319a911447693076e157bf774ac787942d83b079c6756f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "nifas"
+  },
+  {
+   "file": "js/app.js",
+   "id": "sisters.app.fec5c853",
+   "kind": "sisters",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "fec5c853a773b926a364174bf0273c7f942564e795972b444355831014ee8f56",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Haidh and nifas, left out first"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.mi.hero",
+   "kind": "sisters",
+   "locator": "FX.mi.hero",
+   "sha256": "e9c60df22a35f40fe2672f8f6ae008779c4cb90e74ae667327e5f0d39aa10b30",
+   "source": "unknown",
+   "status": "pending",
+   "text": "My days Pauses so far @PN@ No pause now I am not praying these days"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.mi.lab",
+   "kind": "sisters",
+   "locator": "FX.mi.lab",
+   "sha256": "1aaf51d92fd3d49d0b78f162381911b6c0cbb0d0e7a726474be56525689b29ef",
+   "source": "unknown",
+   "status": "pending",
+   "text": "@MON@ A record, not a forecast"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.mi.note",
+   "kind": "sisters",
+   "locator": "FX.mi.note",
+   "sha256": "7b3c789dd12c81059b4179c112003e875d29daadd85efc8fb1cc4efbbf4219fb",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Saved behind your own lock. Never shared."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.mi.on",
+   "kind": "sisters",
+   "locator": "FX.mi.on",
+   "sha256": "b548dabd4591b79999289f16b05323d5f8f1cd269ed61be5fc0340c07f8b1ff5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On pause Since @SINCE@ @DAYN@ of @KIND@ I am praying again"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.mi.psheet",
+   "kind": "sisters",
+   "locator": "FX.mi.psheet",
+   "sha256": "935db1fdd18f178760da6f6aa0de8a66af6705368bc89b0b3e68b844771d7a5f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Private Cancel Not praying these days? We pause the timers and keep your streaks safe. No one sees this, not even your Circle. Haidh We check in gently after 10 days Nifas Up to 40 days Pause"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.mi.row[0]",
+   "kind": "sisters",
+   "locator": "FX.mi.row[0]",
+   "sha256": "7c7836827e0f93b3d7f4f921447fc3b223ca7c71e25700ede0d1cdb52bf6d653",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Earlier · @S@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.mi.row[1]",
+   "kind": "sisters",
+   "locator": "FX.mi.row[1]",
+   "sha256": "7c7836827e0f93b3d7f4f921447fc3b223ca7c71e25700ede0d1cdb52bf6d653",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Earlier · @S@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.pz.card",
+   "kind": "sisters",
+   "locator": "FX.pz.card",
+   "sha256": "fcdb7b393f833dfe5921e0e78a4bebbf17f9ac10f5ab4b5e9b319a32bdbb70d8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Wudu, your prayer place, and a few minutes of dhikr. Recommended in the Hanafi school, so worship keeps its rhythm."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.pz.head",
+   "kind": "sisters",
+   "locator": "FX.pz.head",
+   "sha256": "b85df832a14b5043d32b16bf108f0a4e132979aa652f367b136b4edfcafa0b18",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Today @STR@ kept safe"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.pz.hero",
+   "kind": "sisters",
+   "locator": "FX.pz.hero",
+   "sha256": "1053a16a73beced6ebb7a9375dced4f8096dfc45b80c08a5f5123fad2e284831",
+   "source": "unknown",
+   "status": "pending",
+   "text": "On pause Day @DAY@ @PR@ time sit with dhikr Private · streaks kept safe Open tasbih Praying again"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.pz.pills",
+   "kind": "sisters",
+   "locator": "FX.pz.pills",
+   "sha256": "d3c79c2a1116fadb7c06a58321056589a2449623094d2583d92e3aab10ebfe1b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "SubhanAllah Durood Istighfar"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.qz.b.vs.body",
+   "kind": "sisters",
+   "locator": "FX.qz.b.vs.body",
+   "sha256": "5c675b595c895bb27051a522cad347b17ded547c156291aded9e2d3f22cc39ba",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Days of haidh Your usual habit, 3 to 10 days @H@ Months with no periods Pregnancy and nursing. Prayer was due. @NP@ Births In the years being counted @B@ Days of nifas each Up to 40 days @NF@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.qz.b.vs.foot",
+   "kind": "sisters",
+   "locator": "FX.qz.b.vs.foot",
+   "sha256": "1256b0514129b118b738589a56a451b28ddfd88b15dec2a10c7deb127e088b19",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Only sisters see this step. Count it"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.qz.b.vs.strip",
+   "kind": "sisters",
+   "locator": "FX.qz.b.vs.strip",
+   "sha256": "c4062cde070a36fc20d62ac623f907efdd75d8b8699eb67b339c7581d17d53bb",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Left out of the count: @OUT@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.qz.b.vs.top",
+   "kind": "sisters",
+   "locator": "FX.qz.b.vs.top",
+   "sha256": "3b0ec35a961062d41b61ec7e7c61f66dd43e4d7e5dcf188c19f1995e7fe445cf",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator @STEP@ @SEGS@ Days when no prayer was due. Haidh and nifas are left out before we count."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.qz.r.vs.body",
+   "kind": "sisters",
+   "locator": "FX.qz.r.vs.body",
+   "sha256": "5c675b595c895bb27051a522cad347b17ded547c156291aded9e2d3f22cc39ba",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Days of haidh Your usual habit, 3 to 10 days @H@ Months with no periods Pregnancy and nursing. Prayer was due. @NP@ Births In the years being counted @B@ Days of nifas each Up to 40 days @NF@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.qz.r.vs.foot",
+   "kind": "sisters",
+   "locator": "FX.qz.r.vs.foot",
+   "sha256": "1256b0514129b118b738589a56a451b28ddfd88b15dec2a10c7deb127e088b19",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Only sisters see this step. Count it"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.qz.r.vs.strip",
+   "kind": "sisters",
+   "locator": "FX.qz.r.vs.strip",
+   "sha256": "c4062cde070a36fc20d62ac623f907efdd75d8b8699eb67b339c7581d17d53bb",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Left out of the count: @OUT@"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "sisters.qz.r.vs.top",
+   "kind": "sisters",
+   "locator": "FX.qz.r.vs.top",
+   "sha256": "3b0ec35a961062d41b61ec7e7c61f66dd43e4d7e5dcf188c19f1995e7fe445cf",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Qaza calculator @STEP@ @SEGS@ Days when no prayer was due. Haidh and nifas are left out before we count."
+  },
+  {
+   "file": "js/app.js",
+   "id": "tasbih.app.0b94a641",
+   "kind": "tasbih",
+   "locator": "string literal",
+   "occurrences": 2,
+   "sha256": "0b94a6411f56e5aa715ba601ecbd5a1ac821f5fcc4ca50d5c63e60d07e67115b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Alhamdulillah.</b>"
+  },
+  {
+   "file": "js/app.js",
+   "id": "tasbih.app.17f2ba2a",
+   "kind": "tasbih",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "17f2ba2a5589dbc5556570d26d01f14e6feaf65d4436f40405f9e3fb1fe1d39d",
+   "source": "unknown",
+   "status": "pending",
+   "text": "SubhanAllah 33"
+  },
+  {
+   "file": "js/app.js",
+   "id": "tasbih.app.56672b18",
+   "kind": "tasbih",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "56672b188f2a20f929b65106d0c080cedeb9ceb0f0ba0b63447bc040c3e44721",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Open tasbih"
+  },
+  {
+   "file": "js/app.js",
+   "id": "tasbih.app.9a964941",
+   "kind": "tasbih",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "9a96494122581534a3b15fd250650f4ee20516a32d3122eec15986dc6b56110c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Alhamdulillah"
+  },
+  {
+   "file": "js/app.js",
+   "id": "tasbih.app.cd65894b",
+   "kind": "tasbih",
+   "locator": "string literal",
+   "occurrences": 1,
+   "sha256": "cd65894b2fa8a8ef1bb47dc39705ed022d6fa6737b258ca85d3e1d57fc6aa4ea",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Start tasbih"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.open.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.open.b",
+   "sha256": "ac647cc7d91996355232bf8d4f0e00df8755599edb39618d3d3d473baab2306e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "أَسْتَغْفِرُ اللَّهَ Astaghfirullah I seek forgiveness from Allah 41 of 100 tap anywhere to count Stop at 33 100 No limit Your count is kept if you leave."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.open.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.open.h",
+   "sha256": "3ca54369768edce3f54f98be22bef58af733a2ef3230387ae72f9b08fcc3b6b5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Free count"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tas0.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tas0.b",
+   "sha256": "eb51e002029eaf6ee1f0fecd5790e433d6336f2e54ebcdb39bc514b5f688e96b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "سُبْحَانَ اللَّهِ SubhanAllah Glory be to Allah 0 of 33 tap anywhere to count 33 times Alhamdulillah 33 times Allahu Akbar 1 time La ilaha illallah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tas0.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tas0.h",
+   "sha256": "d86b412c0b4538a69de169cf2ccaaeb9a6c78ed73a01475543c3bc5b21b3537c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 1 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tas1.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tas1.b",
+   "sha256": "3b5751eec287902a7a5d1f9fd5df8eb28b1cc50ae410d59c316dc241a60318e4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "الْحَمْدُ لِلَّهِ Alhamdulillah All praise is for Allah 0 of 33 tap anywhere to count SubhanAllah 33 times Allahu Akbar 1 time La ilaha illallah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tas1.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tas1.h",
+   "sha256": "8ee3e0c5a73f077c39641efa472dfa9328b8f146b5f2af7f67cf46837b882c0f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 2 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tas2.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tas2.b",
+   "sha256": "8941fc2c29d11ffbdd70186199bbf3b5e2f7f7257767f284053cf6fa0443484b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "اللَّهُ أَكْبَرُ Allahu Akbar Allah is the Greatest 0 of 33 tap anywhere to count SubhanAllah Alhamdulillah 1 time La ilaha illallah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tas2.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tas2.h",
+   "sha256": "cf390a2963a1f57e9a077a9d258a71b3bf0e69184957239e37d3905c4b9020c5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 3 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tas3.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tas3.b",
+   "sha256": "88d83dab59f02f9e11674ab627b4c78319591513ef2a763695bc12170c6afbf5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "La ilaha illallah 0 of 1 tap anywhere to count SubhanAllah Alhamdulillah Allahu Akbar"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tas3.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tas3.h",
+   "sha256": "52c0a3257a247c73a283bb4bfaad257afc3bec66ec0b5ed9aaeaf47c6195f848",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 4 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tdone.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tdone.b",
+   "sha256": "a03fdbf1d0cbfdb041c86443bc154b7dbc6b8936750fcfab6c34f645d3fdfeb2",
+   "source": "Sahih Muslim 597",
+   "status": "pending",
+   "text": "Alhamdulillah. All four said. One hundred in total. 100 complete Sins are forgiven, even if they are like the foam of the sea. Sahih Muslim 597 Adhkar · 2 of 5 today Back to Today"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.b.tdone.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.b.tdone.h",
+   "sha256": "52c0a3257a247c73a283bb4bfaad257afc3bec66ec0b5ed9aaeaf47c6195f848",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 4 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.open.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.open.b",
+   "sha256": "ac647cc7d91996355232bf8d4f0e00df8755599edb39618d3d3d473baab2306e",
+   "source": "unknown",
+   "status": "pending",
+   "text": "أَسْتَغْفِرُ اللَّهَ Astaghfirullah I seek forgiveness from Allah 41 of 100 tap anywhere to count Stop at 33 100 No limit Your count is kept if you leave."
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.open.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.open.h",
+   "sha256": "3ca54369768edce3f54f98be22bef58af733a2ef3230387ae72f9b08fcc3b6b5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Free count"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tas0.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tas0.b",
+   "sha256": "eb51e002029eaf6ee1f0fecd5790e433d6336f2e54ebcdb39bc514b5f688e96b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "سُبْحَانَ اللَّهِ SubhanAllah Glory be to Allah 0 of 33 tap anywhere to count 33 times Alhamdulillah 33 times Allahu Akbar 1 time La ilaha illallah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tas0.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tas0.h",
+   "sha256": "d86b412c0b4538a69de169cf2ccaaeb9a6c78ed73a01475543c3bc5b21b3537c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 1 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tas1.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tas1.b",
+   "sha256": "3b5751eec287902a7a5d1f9fd5df8eb28b1cc50ae410d59c316dc241a60318e4",
+   "source": "unknown",
+   "status": "pending",
+   "text": "الْحَمْدُ لِلَّهِ Alhamdulillah All praise is for Allah 0 of 33 tap anywhere to count SubhanAllah 33 times Allahu Akbar 1 time La ilaha illallah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tas1.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tas1.h",
+   "sha256": "8ee3e0c5a73f077c39641efa472dfa9328b8f146b5f2af7f67cf46837b882c0f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 2 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tas2.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tas2.b",
+   "sha256": "8941fc2c29d11ffbdd70186199bbf3b5e2f7f7257767f284053cf6fa0443484b",
+   "source": "unknown",
+   "status": "pending",
+   "text": "اللَّهُ أَكْبَرُ Allahu Akbar Allah is the Greatest 0 of 33 tap anywhere to count SubhanAllah Alhamdulillah 1 time La ilaha illallah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tas2.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tas2.h",
+   "sha256": "cf390a2963a1f57e9a077a9d258a71b3bf0e69184957239e37d3905c4b9020c5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 3 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tas3.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tas3.b",
+   "sha256": "88d83dab59f02f9e11674ab627b4c78319591513ef2a763695bc12170c6afbf5",
+   "source": "unknown",
+   "status": "pending",
+   "text": "La ilaha illallah 0 of 1 tap anywhere to count SubhanAllah Alhamdulillah Allahu Akbar"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tas3.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tas3.h",
+   "sha256": "52c0a3257a247c73a283bb4bfaad257afc3bec66ec0b5ed9aaeaf47c6195f848",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 4 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tdone.b",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tdone.b",
+   "sha256": "a03fdbf1d0cbfdb041c86443bc154b7dbc6b8936750fcfab6c34f645d3fdfeb2",
+   "source": "Sahih Muslim 597",
+   "status": "pending",
+   "text": "Alhamdulillah. All four said. One hundred in total. 100 complete Sins are forgiven, even if they are like the foam of the sea. Sahih Muslim 597 Adhkar · 2 of 5 today Back to Today"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.scr.r.tdone.h",
+   "kind": "tasbih",
+   "locator": "FX.scr.r.tdone.h",
+   "sha256": "52c0a3257a247c73a283bb4bfaad257afc3bec66ec0b5ed9aaeaf47c6195f848",
+   "source": "unknown",
+   "status": "pending",
+   "text": "After Dhuhr 4 of 4"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[0][0]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[0][0]",
+   "sha256": "e2ad109a24a63b56318a2f01d62273d62fd59d1cf8cd5cfdc7c06b2a06a8fef1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "SubhanAllah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[0][1]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[0][1]",
+   "sha256": "a795bdbc60b50cd46594e6ff1eb3df8ac192e8cd9caef15bdda72c950d3fb1cf",
+   "source": "unknown",
+   "status": "pending",
+   "text": "سُبْحَانَ اللَّهِ"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[0][2]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[0][2]",
+   "sha256": "b3fd2078ad722d0c6556147a3fb624a7227f856995df69a1f60ac1585a89c051",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Glory be to Allah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[1][0]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[1][0]",
+   "sha256": "9a96494122581534a3b15fd250650f4ee20516a32d3122eec15986dc6b56110c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Alhamdulillah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[1][1]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[1][1]",
+   "sha256": "c6df3ffabdc45c591e7101ac7c53f06230493bad43b4e78111de42dfb8c8295f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "الْحَمْدُ لِلَّهِ"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[1][2]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[1][2]",
+   "sha256": "b74641481294b7b05fbdad29c6c51a7eed5a767ca317e9b90b360982f29aebaa",
+   "source": "unknown",
+   "status": "pending",
+   "text": "All praise is for Allah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[2][0]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[2][0]",
+   "sha256": "05553e1bd214cb5361b57fe1bf1534040a436e8f4d8ddeefe66fae6c1fddebb3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Allahu Akbar"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[2][1]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[2][1]",
+   "sha256": "38d2a0f6751cf81d31a22e9da30d163873ab436f45f55b645b3dd6ab0c59e665",
+   "source": "unknown",
+   "status": "pending",
+   "text": "اللَّهُ أَكْبَرُ"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[2][2]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[2][2]",
+   "sha256": "09c5719f056b99ca71af2240535b4b4a8e4b17b2fe8b9d669bfc51af3b2e97e8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Allah is the Greatest"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.b.steps[3][0]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.b.steps[3][0]",
+   "sha256": "00922cd47ef53f60b15464f4ed9b4986b5f3623f0b1ed4020e75ef49192585c7",
+   "source": "unknown",
+   "status": "pending",
+   "text": "La ilaha illallah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[0][0]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[0][0]",
+   "sha256": "e2ad109a24a63b56318a2f01d62273d62fd59d1cf8cd5cfdc7c06b2a06a8fef1",
+   "source": "unknown",
+   "status": "pending",
+   "text": "SubhanAllah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[0][1]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[0][1]",
+   "sha256": "a795bdbc60b50cd46594e6ff1eb3df8ac192e8cd9caef15bdda72c950d3fb1cf",
+   "source": "unknown",
+   "status": "pending",
+   "text": "سُبْحَانَ اللَّهِ"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[0][2]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[0][2]",
+   "sha256": "b3fd2078ad722d0c6556147a3fb624a7227f856995df69a1f60ac1585a89c051",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Glory be to Allah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[1][0]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[1][0]",
+   "sha256": "9a96494122581534a3b15fd250650f4ee20516a32d3122eec15986dc6b56110c",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Alhamdulillah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[1][1]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[1][1]",
+   "sha256": "c6df3ffabdc45c591e7101ac7c53f06230493bad43b4e78111de42dfb8c8295f",
+   "source": "unknown",
+   "status": "pending",
+   "text": "الْحَمْدُ لِلَّهِ"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[1][2]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[1][2]",
+   "sha256": "b74641481294b7b05fbdad29c6c51a7eed5a767ca317e9b90b360982f29aebaa",
+   "source": "unknown",
+   "status": "pending",
+   "text": "All praise is for Allah"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[2][0]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[2][0]",
+   "sha256": "05553e1bd214cb5361b57fe1bf1534040a436e8f4d8ddeefe66fae6c1fddebb3",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Allahu Akbar"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[2][1]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[2][1]",
+   "sha256": "38d2a0f6751cf81d31a22e9da30d163873ab436f45f55b645b3dd6ab0c59e665",
+   "source": "unknown",
+   "status": "pending",
+   "text": "اللَّهُ أَكْبَرُ"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[2][2]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[2][2]",
+   "sha256": "09c5719f056b99ca71af2240535b4b4a8e4b17b2fe8b9d669bfc51af3b2e97e8",
+   "source": "unknown",
+   "status": "pending",
+   "text": "Allah is the Greatest"
+  },
+  {
+   "file": "js/screens.js",
+   "id": "tasbih.tasD.r.steps[3][0]",
+   "kind": "tasbih",
+   "locator": "FX.tasD.r.steps[3][0]",
+   "sha256": "00922cd47ef53f60b15464f4ed9b4986b5f3623f0b1ed4020e75ef49192585c7",
+   "source": "unknown",
+   "status": "pending",
+   "text": "La ilaha illallah"
+  }
+ ],
+ "multiReference": [
+  {
+   "id": "dhikr.scr.b.dhikr.b",
+   "source": "Bukhari 6405 · Muslim 2702 · Bukhari 6318"
+  },
+  {
+   "id": "dhikr.scr.r.dhikr.b",
+   "source": "Bukhari 6405 · Muslim 2702 · Bukhari 6318"
+  }
+ ],
+ "note": "Religious text inventory. Status pending = the Hanafi scholar has not reviewed it yet. Generated by tools/locks/extract-religious.mjs; never edit by hand.",
+ "unresolved": [
+  "Allowed-time windows (20 / 10 / 20 min): the app has them only as numbers in code (js/app.js, e.g. sunrise+20/60), not as text. Only the words \"Not at sunrise, zawal, or as the sun sets\" are locked (qaza.*.v5.rules). The owner must say whether the numbers themselves need a lock.",
+  "Bulugh at 15 lunar years and Ramadan as 30/354 of the days: the text \"15 lunar years, about 14 and a half\" is locked (qaza.*.v1.opts), but the numbers 15 and 354.36707 live in code in js/app.js and are not locked.",
+  "Jumu’ah replacing Friday Dhuhr, journeys as 2 rak’ah, \"more than a day and a night\": found as text (qaza.*.v3.*). Their behaviour in code is not covered by any lock.",
+  "Free count default (Astaghfirullah): the tasbih step names are locked (tasbih.tasD.*); the default value of the free count (ST.open: count 0, stop 100) is state in code, not text.",
+  "Sources: items without a reference in their own text have source \"unknown\". The Arabic is locked exactly as shown, including any difference between the Arabic and its English line; a scholar must review it."
+ ]
+}
