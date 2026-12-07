@@ -1,5 +1,8 @@
 import { defineConfig, devices } from '@playwright/test';
 
+// Writing candidate goldens compares/writes every screen: workers inherit this env (S-9).
+if (process.argv.includes('--update-snapshots')) process.env.VISUAL_ALL = '1';
+
 const PORT = process.env.PW_PORT || '5198';
 
 const shared = {
@@ -26,10 +29,19 @@ export default defineConfig({
     url: `http://localhost:${PORT}`,
     reuseExistingServer: false,
   },
+  // Visual goldens never write themselves: only --update-snapshots writes (S-9).
+  updateSnapshots: 'none',
+  expect: { toHaveScreenshot: { maxDiffPixelRatio: 0.002 } },
   use: { baseURL: `http://localhost:${PORT}` },
   projects: [
     { name: 'chromium', use: { ...shared, browserName: 'chromium' } },
     { name: 'pwa', testDir: 'tests/pwa', use: { ...shared, browserName: 'chromium' } },
+    {
+      name: 'visual',
+      testDir: 'tests/visual',
+      snapshotPathTemplate: '{testDir}/__screenshots__/{arg}{ext}',
+      use: { ...shared, deviceScaleFactor: 1, reducedMotion: 'reduce', browserName: 'chromium' },
+    },
     { name: 'webkit', use: { ...shared, browserName: 'webkit', userAgent: devices['iPhone 14'].userAgent } },
   ],
 });

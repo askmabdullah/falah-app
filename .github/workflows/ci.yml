@@ -48,6 +48,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+      - name: install
+        run: npm ci
+      - name: install chromium
+        run: npx playwright install --with-deps chromium
       - name: guard-locks
         run: node tools/guards/locks.mjs
 
@@ -193,7 +198,7 @@ jobs:
   visual:
     name: visual
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -201,8 +206,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+      - name: install
+        run: npm ci
+      - name: install chromium
+        run: npx playwright install --with-deps chromium
       - name: visual
-        run: node tools/ci/stub.mjs visual
+        run: npx playwright test --project=visual
+      - name: upload report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-visual
+          path: playwright-report
+          retention-days: 7
 
   pwa-a11y-perf:
     name: pwa-a11y-perf
