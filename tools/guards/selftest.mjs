@@ -1,6 +1,6 @@
 // Plants one bug at a time in a temp copy of the repo and checks that the right guard exits 1.
 // Never touches the real tree. Usage: node tools/guards/selftest.mjs
-import { mkdtempSync, writeFileSync, readFileSync, rmSync, mkdirSync, copyFileSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, readFileSync, rmSync, mkdirSync, copyFileSync, symlinkSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -10,6 +10,7 @@ const tmp = mkdtempSync(join(tmpdir(), 'falah-selftest-'));
 const sh = (args, env = {}) => spawnSync('git', args, { cwd: tmp, encoding: 'utf8', env: { ...process.env, ...env } });
 const files = gitLines(['ls-files']); // git-tracked files only, never untracked ones
 for (const f of files) { mkdirSync(dirname(join(tmp, f)), { recursive: true }); copyFileSync(join(repoRoot, f), join(tmp, f)); }
+symlinkSync(join(repoRoot, 'node_modules'), join(tmp, 'node_modules')); // untracked; the locks guard needs Playwright
 sh(['init', '-q', '-b', 'main']);
 sh(['config', 'user.name', 'askmabdullah']); sh(['config', 'user.email', 'askmabdullah@users.noreply.github.com']);
 sh(['add', '-A']); sh(['commit', '-q', '-m', 'base']);
@@ -90,12 +91,30 @@ const cases = [
   ['new top-level foo/index.html (not served)', 'files', 0, () => write('foo/index.html', '<html></html>')],
   ['.vercelignore is the old blocklist', 'files', 1, () => write('.vercelignore', 'design-source\nscreenshots\ntools\nnode_modules\n*.md\nredesign\n_old\nfalah-handoff\n')],
   ['.vercelignore allowlist plus !/tools', 'files', 1, () => edit('.vercelignore', (s) => s.replace(/\n*$/, '\n!/tools\n'))],
+  // S-9: copy lock and religious lock
+  ['one word changed in a hadith card', 'locks', 1, () => edit('js/screens.js', (s) => s.replace('prayed half the night', 'prayed half the day')), {}, 'hadith.today.had.isha'],
+  ['one letter changed in an Arabic dhikr line', 'locks', 1, () => edit('js/screens.js', (s) => s.replace('وَبِحَمْدِهِ', 'وَبِحَمْدِهَ')), {}, 'dhikr.today.dhk.fajr'],
+  ['a UI toast string changed in js/app.js', 'locks', 1, () => edit('js/app.js', (s) => s.replace("toast('Not an allowed time')", "toast('Not an allowed times')")), {}, 'extract-copy'],
+  ['a locked rak\u2019ah string deleted from js/app.js', 'locks', 1, () => edit('js/app.js', (s) => s.replace("fajr:'2 sunnah, then 2 fard',", '')), {}, 'rakah.app.f719574b'],
+  ['an onboarding string changed in Urdu', 'locks', 1, () => edit('js/onboarding.js', (s) => s.replace('وقت پر۔', 'وقت پر!')), {}, 'onboarding.ur.json'],
+  ['a CSS change does not fail the locks guard', 'locks', 0, () => edit('css/app.css', (s) => s + '\n.zz{color:red}\n')],
+  ['a non-copy string changed in js/app.js', 'locks', 0, () => edit('js/app.js', (s) => s.replace("'translateX(18px)'", "'translateX(19px)'"))],
+  ['locks/religious.lock.json missing', 'locks', 1, () => { sh(['rm', '-q', 'locks/religious.lock.json']); }, {}, 'religious.lock.json is missing'],
+  ['locks/copy missing', 'locks', 1, () => { sh(['rm', '-rq', 'locks/copy']); }, {}, 'locks/copy/ is missing'],
+  ['a locked app.js string is duplicated', 'locks', 1, () => edit('js/app.js', (s) => s + "\n;void '2 sunnah, then 2 fard';\n"), {}, 'occurrence'],
+  ['one of two copies of a locked app.js string is deleted', 'locks', 1, () => {
+    const lock = JSON.parse(read('locks/religious.lock.json'));
+    const it = lock.items.find((i) => i.file === 'js/app.js' && i.text === '2 sunnah, then 2 fard');
+    if (!it) throw new Error('missing locked rakah string');
+    it.occurrences = (it.occurrences || 1) + 1;
+    write('locks/religious.lock.json', JSON.stringify(lock, null, 1) + '\n');
+  }, {}, 'occurrence'],
 ];
 
 let failed = 0;
 console.log('result  exit  want  guard              case');
 for (const [label, guard, want, mutate, env, mustHave, mustNot] of cases) {
-  sh(['checkout', '-q', '-f', 'main']); sh(['reset', '-q', '--hard', BASE]); sh(['clean', '-qfd']);
+  sh(['checkout', '-q', '-f', 'main']); sh(['reset', '-q', '--hard', BASE]); sh(['clean', '-qfd', '-e', 'node_modules']);
   mutate();
   const r = run(guard, env);
   const got = r.status;

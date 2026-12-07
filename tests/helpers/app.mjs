@@ -128,3 +128,32 @@ export async function closeDobSheet(page, expect) {
   await expect(page.locator('#bsheet.open')).toHaveCount(0);
   await expect.poll(async () => (await page.locator('#bsheet').boundingBox()).y).toBeGreaterThanOrEqual(844);
 }
+
+// ---- Added in S-9: for the visual specs. Nothing above was changed. ----
+
+/**
+ * Walk onboarding with real taps from Welcome to the code step. After arriving on each step n (0..11),
+ * calls `onStep(n)` and waits for it, so a spec can look at every screen in one walk.
+ */
+export async function walkAll(page, expect, onStep, { gender = 'm', name = 'Test', email = 'test@example.com', url = BASE + '/' } = {}) {
+  const at = async (n) => { await expect(page.locator(`#${SCENES[n]}.on`)).toHaveCount(1); await onStep(n); };
+  await page.goto(url);
+  await expect(page.locator('#s0.on')).toHaveCount(1, { timeout: 8000 });
+  await onStep(0);
+  await tap(page, page.locator('#go0')); await at(1);
+  await page.locator('#name').fill(name);
+  await tap(page, page.locator('#go1')); await at(2);
+  await tap(page, page.locator(`.gcard[data-g="${gender}"]`)); await at(3);
+  await expect(page.locator('#bsheet.open')).toHaveCount(1);
+  await closeDobSheet(page, expect);
+  await tap(page, page.locator('#go3')); await at(4);
+  await tap(page, page.locator('#go4')); await at(5);
+  await tap(page, page.locator('#goCity')); await at(6);
+  await tap(page, page.locator('#go5')); await at(7);
+  await tap(page, page.locator('.hcard[data-h="some"]')); await at(8);
+  await tap(page, page.locator('#goRem')); await at(9);
+  await tap(page, page.locator('#go6')); await at(10);
+  await page.locator('#aemail').fill(email);
+  await expect(page.locator('#goAcc')).toBeEnabled();
+  await tap(page, page.locator('#goAcc')); await at(11);
+}

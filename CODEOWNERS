@@ -1,13 +1,20 @@
-# Locked paths of PLAYBOOK section 8, owned by the approver account.
-# Replace APPROVER_GITHUB_USERNAME with the real login when the approver account exists (owner step).
-/.github/ @APPROVER_GITHUB_USERNAME
-/CODEOWNERS @APPROVER_GITHUB_USERNAME
-/locks/ @APPROVER_GITHUB_USERNAME
-/tools/guards/ @APPROVER_GITHUB_USERNAME
-/AGENTS.md @APPROVER_GITHUB_USERNAME
-/CLAUDE.md @APPROVER_GITHUB_USERNAME
-/docs/PLAYBOOK.md @APPROVER_GITHUB_USERNAME
-/js/auth.js @APPROVER_GITHUB_USERNAME
-/vercel.json @APPROVER_GITHUB_USERNAME
-/.vercelignore @APPROVER_GITHUB_USERNAME
-/supabase/ @APPROVER_GITHUB_USERNAME
+# Locked paths of PLAYBOOK section 8, owned by the owner account.
+# Decision 7 Dec 2026: no approver review on PRs; the owner says yes in chat before any production release.
+/.github/ @askmabdullah
+/CODEOWNERS @askmabdullah
+/locks/ @askmabdullah
+/tools/guards/ @askmabdullah
+/AGENTS.md @askmabdullah
+/CLAUDE.md @askmabdullah
+/docs/PLAYBOOK.md @askmabdullah
+/js/auth.js @askmabdullah
+/vercel.json @askmabdullah
+/.vercelignore @askmabdullah
+/supabase/ @askmabdullah
+# Added in R-2: the tools and files that decide whether a gate passes or a golden or religious item counts as approved.
+/tools/locks/ @askmabdullah
+/tools/ci/ @askmabdullah
+/tests/visual/APPROVED.md @askmabdullah
+/tests/visual/__screenshots__/ @askmabdullah
+/tests/pwa/a11y-known.json @askmabdullah
+/content/REGISTER.md @askmabdullah
