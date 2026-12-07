@@ -1,4 +1,5 @@
 // Helpers for the browser tests (S-8b, S-8c). Real taps only, never .click().
+import { setTimeout as sleep } from 'node:timers/promises';
 
 /** Scroll the element into view, then tap the centre of its bounding box with a real touch. */
 export async function tap(page, locator) {
@@ -6,7 +7,7 @@ export async function tap(page, locator) {
   // Wait until the element has stopped moving (screens animate in), then tap its centre.
   let box = await locator.boundingBox();
   for (let i = 0; i < 40; i++) {
-    await page.waitForTimeout(50);
+    await sleep(50);
     const next = await locator.boundingBox();
     const still = box && next && box.x === next.x && box.y === next.y && box.width === next.width && box.height === next.height;
     box = next;

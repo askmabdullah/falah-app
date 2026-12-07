@@ -21,7 +21,7 @@ test('tap scrolls, then taps the centre with the touchscreen and never clicks', 
     click() { throw new Error('click must not be used'); },
   };
   await tap(page, loc);
-  assert.deepEqual(calls, ['scroll', 'box']);
+  assert.deepEqual(calls, ['scroll', 'box', 'box']); // first read, then one settle check (box unchanged)
   assert.deepEqual(page.taps, [[60, 40]]);
 });
 
