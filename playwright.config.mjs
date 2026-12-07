@@ -29,6 +29,7 @@ export default defineConfig({
   use: { baseURL: `http://localhost:${PORT}` },
   projects: [
     { name: 'chromium', use: { ...shared, browserName: 'chromium' } },
+    { name: 'pwa', testDir: 'tests/pwa', use: { ...shared, browserName: 'chromium' } },
     { name: 'webkit', use: { ...shared, browserName: 'webkit', userAgent: devices['iPhone 14'].userAgent } },
   ],
 });

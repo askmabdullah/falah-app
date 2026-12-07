@@ -207,7 +207,7 @@ jobs:
   pwa-a11y-perf:
     name: pwa-a11y-perf
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -215,10 +215,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: pwa-a11y-perf
-        run: node tools/ci/stub.mjs pwa-a11y-perf
+          cache: npm
+      - name: install
+        run: npm ci
+      - name: install chromium
+        run: npx playwright install --with-deps chromium
+      - name: pwa, accessibility, performance, console
+        run: npx playwright test --project=pwa
+      - name: upload report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-pwa
+          path: playwright-report
+          retention-days: 7
 
-  # The secrets half is real. The console half is a stub until e2e exists.
+  # Both halves are real: the secrets guard and the console gate.
   console-and-secrets:
     name: console-and-secrets
     runs-on: ubuntu-latest
@@ -230,8 +242,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: console-and-secrets
+          cache: npm
+      - name: secrets
         run: node tools/guards/secrets.mjs
+      - name: install
+        run: npm ci
+      - name: install chromium
+        run: npx playwright install --with-deps chromium
+      - name: console gate
+        run: npx playwright test --project=pwa tests/pwa/console.spec.mjs
+      - name: upload report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-console
+          path: playwright-report
+          retention-days: 7
 
   pr-title:
     name: pr-title
