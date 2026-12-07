@@ -135,3 +135,5 @@ Do not claim a test passed without running it. Screenshot at 390×844 to check a
 - Competitor analysis: https://claude.ai/artifact/JnMdgUVrJAVKXZHn7VrCj6
 - Research notes: `D:/omen claude/research_notes/Salah app competitor analysis/`
 - The original design: `design-source/index.html` and `design-source/ux-audit.html`
+
+<!-- S-4 rollback drill, 7 Dec 2026. Harmless: .md files are not deployed. -->
