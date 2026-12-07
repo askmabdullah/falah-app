@@ -1,5 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
+const PORT = process.env.PW_PORT || '5198';
+
 const shared = {
   viewport: { width: 390, height: 844 },
   deviceScaleFactor: 3,
@@ -11,16 +13,20 @@ const shared = {
 
 export default defineConfig({
   testDir: 'tests/e2e',
-  timeout: 30000,
+  // 60 s per test: the onboarding walk (12 steps with real taps and animation waits) takes about 30 s
+  // when 4 workers share the machine, so 60 s leaves a 2x margin without hiding a real hang.
+  timeout: 60000,
   retries: 0,
   fullyParallel: false,
+  // CI runners are small: 2 workers avoid load-induced flakiness. Locally Playwright picks its default.
+  workers: process.env.CI ? 2 : undefined,
   reporter: [['list'], ['html', { outputFolder: 'playwright-report', open: 'never' }]],
   webServer: {
-    command: 'node tools/serve.mjs 5198',
-    url: 'http://localhost:5198',
+    command: `node tools/serve.mjs ${PORT}`,
+    url: `http://localhost:${PORT}`,
     reuseExistingServer: false,
   },
-  use: { baseURL: 'http://localhost:5198' },
+  use: { baseURL: `http://localhost:${PORT}` },
   projects: [
     { name: 'chromium', use: { ...shared, browserName: 'chromium' } },
     { name: 'webkit', use: { ...shared, browserName: 'webkit', userAgent: devices['iPhone 14'].userAgent } },
