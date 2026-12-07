@@ -1,0 +1,13 @@
+# Locked paths of PLAYBOOK section 8, owned by the approver account.
+# Replace APPROVER_GITHUB_USERNAME with the real login when the approver account exists (owner step).
+/.github/ @APPROVER_GITHUB_USERNAME
+/CODEOWNERS @APPROVER_GITHUB_USERNAME
+/locks/ @APPROVER_GITHUB_USERNAME
+/tools/guards/ @APPROVER_GITHUB_USERNAME
+/AGENTS.md @APPROVER_GITHUB_USERNAME
+/CLAUDE.md @APPROVER_GITHUB_USERNAME
+/docs/PLAYBOOK.md @APPROVER_GITHUB_USERNAME
+/js/auth.js @APPROVER_GITHUB_USERNAME
+/vercel.json @APPROVER_GITHUB_USERNAME
+/.vercelignore @APPROVER_GITHUB_USERNAME
+/supabase/ @APPROVER_GITHUB_USERNAME

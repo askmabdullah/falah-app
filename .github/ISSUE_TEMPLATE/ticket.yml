@@ -1,0 +1,59 @@
+name: Ticket
+description: A unit of work for one builder session
+labels: [ticket]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: One sentence, a result the user can see.
+    validations:
+      required: true
+  - type: dropdown
+    id: lane
+    attributes:
+      label: Lane
+      options: [green, yellow, red]
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance tests
+      description: Each one is a check a machine can run.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files allowed to change
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: Spec reference
+      description: HANDOFF section and screen names.
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      description: S is under 1 hour, M is half a day.
+      options: [S, M]
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Model tier
+      options: [small, medium, large]
+    validations:
+      required: true

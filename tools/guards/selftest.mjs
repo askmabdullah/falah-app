@@ -37,7 +37,7 @@ const commit = (msg) => { sh(['add', '-A']); sh(['commit', '-q', '-m', msg]); };
 const cases = [
   ['clean tree', 'strings', 0, () => {}], ['clean tree', 'locks', 0, () => {}], ['clean tree', 'version', 0, () => {}],
   ['clean tree', 'tests', 0, () => {}], ['clean tree', 'globals', 0, () => {}], ['clean tree', 'secrets', 0, () => {}],
-  ['clean tree (EXPECTED to fail today: old blocklist .vercelignore)', 'files', 1, () => {}],
+  ['clean tree', 'files', 0, () => {}],
   ['em dash in index.html', 'strings', 1, () => edit('index.html', (s) => s.replace('<body', '<!-- a — b --><body'))],
   ['"Sample data" in js/app.js', 'strings', 1, () => edit('js/app.js', (s) => s + '\n// Sample data\n')],
   ['extra Prototype in js/onboarding.js', 'strings', 1, () => edit('js/onboarding.js', (s) => s + '\n// Prototype\n')],
@@ -49,7 +49,7 @@ const cases = [
   ['?v=9.9.9 on one script tag', 'version', 1, () => edit('index.html', (s) => s.replace('js/boot.js?v=2.0.0-1', 'js/boot.js?v=9.9.9'))],
   ['it.skip in a test file', 'tests', 1, () => write('tests/a.test.mjs', "it.skip('x', () => {});\n")],
   ['fake GitHub token', 'secrets', 1, () => write('notes.txt', 'ghp_' + 'a'.repeat(36) + '\n')],
-  ['tracked .env file', 'secrets', 1, () => write('.env', 'A=1\n')],
+  ['tracked .env file', 'secrets', 1, () => { write('.env', 'A=1\n'); sh(['add', '-f', '.env']); }],
   ['version bump, PR title not chore(version)', 'version', 1, () => { stampAll('2.0.0-2'); commit('x'); }, { BASE_SHA: BASE, PR_TITLE: 'feat: x' }],
   ['version bump, PR title chore(version)', 'version', 0, () => { stampAll('2.0.0-2'); commit('x'); }, { BASE_SHA: BASE, PR_TITLE: 'chore(version): 2.0.0-2' }],
   ['production PR without a version bump', 'version', 1, () => {}, { BASE_SHA: BASE, BASE_REF: 'production' }],
@@ -76,7 +76,7 @@ const cases = [
   ['bad commit above HEAD_SHA is not checked', 'authors', 0, () => { push('a.txt'); const good = sh(['rev-parse', 'HEAD']).stdout.trim(); push('b.txt', 'x@example.com'); writeFileSync(join(tmp, 'sha'), good); }, { BASE_SHA: BASE, get HEAD_SHA() { return readFileSync(join(tmp, 'sha'), 'utf8'); } }],
   ['root HANDOFF.md tracked', 'files', 1, () => write('HANDOFF.md', 'x'), {}, 'tracked handoff file: HANDOFF.md'],
   ['root prototype/ tracked', 'files', 1, () => write('prototype/a.txt', 'x'), {}, 'tracked handoff file: prototype/a.txt'],
-  ['_old/HANDOFF.md and HANDOFF-BUILD.md alone are fine', 'files', 1, () => {}, {}, '', 'tracked handoff file'],
+  ['_old/HANDOFF.md and HANDOFF-BUILD.md alone are fine', 'files', 0, () => {}, {}, '', 'tracked handoff file'],
   ['production PR, same repo, from main', 'production-source', 0, () => event({ full_name: 'o/r' }), prod],
   ['production PR from a fork', 'production-source', 1, () => event({ full_name: 'f/r' }), prod],
   ['production PR, head repo null', 'production-source', 1, () => event(null), prod],
@@ -85,6 +85,11 @@ const cases = [
   ['PR title not conventional', 'pr-title', 1, () => {}, { PR_TITLE: 'Update stuff' }],
   ['PR title conventional', 'pr-title', 0, () => {}, { PR_TITLE: 'fix(app): stuff' }],
   ['production PR from a feature branch', 'production-source', 1, () => {}, { BASE_REF: 'production', HEAD_REF: 'feat/x' }],
+  // S-10 fix round 1: allowlist .vercelignore
+  ['docs/x.html added (not served)', 'files', 0, () => write('docs/x.html', '<html></html>')],
+  ['new top-level foo/index.html (not served)', 'files', 0, () => write('foo/index.html', '<html></html>')],
+  ['.vercelignore is the old blocklist', 'files', 1, () => write('.vercelignore', 'design-source\nscreenshots\ntools\nnode_modules\n*.md\nredesign\n_old\nfalah-handoff\n')],
+  ['.vercelignore allowlist plus !/tools', 'files', 1, () => edit('.vercelignore', (s) => s.replace(/\n*$/, '\n!/tools\n'))],
 ];
 
 let failed = 0;

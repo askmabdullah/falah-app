@@ -4,3 +4,14 @@ screenshots/
 redesign/
 design-source/
 falah-handoff/
+.claude/
+node_modules/
+test-results/
+playwright-report/
+falah-handoff-ref/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store

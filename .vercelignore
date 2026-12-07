@@ -1,8 +1,9 @@
-design-source
-screenshots
-tools
-node_modules
-*.md
-redesign
-_old
-falah-handoff
+# Allowlist: only the deploy set is uploaded or served. Locked path (needs the approver).
+/*
+!/css
+!/fonts
+!/icons
+!/js
+!/index.html
+!/manifest.json
+!/sw.js
